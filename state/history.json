@@ -1,11 +1,6 @@
 {
   "items": [
     {
-      "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008865827&plink=RSSLINK&cooper=RSSREADER",
-      "title": "'고물가 우려' 금리 또 인상…내년 성장률 4.1%",
-      "used_at": "2026-11-26T22:31:53.903804+00:00"
-    },
-    {
       "link": "https://www.yna.co.kr/view/AKR20261127057900017",
       "title": "[테크스냅] 네이버, 연말 '예약N예약' 기획전…최대 50% 할인 쿠폰",
       "used_at": "2026-11-27T09:02:09.091222+00:00"
@@ -34,6 +29,11 @@
       "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008868876&plink=RSSLINK&cooper=RSSREADER",
       "title": "[날씨] 내일 서울 낮 16도…동해안 건조특보 확대",
       "used_at": "2026-11-29T22:31:47.928614+00:00"
+    },
+    {
+      "link": "https://www.yna.co.kr/view/AKR20261130078300002",
+      "title": "전세계약 일찍 끝났다면…\"남은 보증보험료 돌려받으세요\"",
+      "used_at": "2026-11-30T09:01:40.363286+00:00"
     }
   ]
 }
