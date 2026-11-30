@@ -93,7 +93,7 @@
   ],
   "cost_usd": 0.0032428,
   "reel": {
-    "status": "pending",
+    "status": "published",
     "video": "reel.mp4",
     "cover": "reel_cover.jpg",
     "style": "v3",
@@ -126,7 +126,16 @@
         "start": 1.35,
         "match": "full"
       }
-    ]
+    ],
+    "video_url": "https://raw.githubusercontent.com/xka119-cyber/news-bot/media/drafts/today_news/2026-11-30/1800/1/reel.mp4",
+    "cover_url": "https://raw.githubusercontent.com/xka119-cyber/news-bot/media/drafts/today_news/2026-11-30/1800/1/reel_cover.jpg",
+    "publish": {
+      "container_id": "17892851343512661"
+    },
+    "media_id": "17956875705325461",
+    "permalink": "https://www.instagram.com/reel/DgXCZEUiRHc/",
+    "note": "",
+    "recovered": false
   },
   "status": "published",
   "history": [
