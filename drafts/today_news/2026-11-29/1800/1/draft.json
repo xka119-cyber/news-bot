@@ -1,0 +1,174 @@
+{
+  "id": "today_news/20261129-1800-1",
+  "account": "today_news",
+  "slot": "2026-11-29T18:00:00+09:00",
+  "slot_label": "11월 29일(일) 18:00",
+  "number": 1,
+  "format": "carousel",
+  "draft": {
+    "category": "생활",
+    "cover_title": "인터넷우체국 해킹, 11만 명 정보 샜다",
+    "cover_sub": "등기 받는 분 이름·주소·전화번호가 유출됐어요",
+    "points": [
+      {
+        "title": "무슨 일이에요",
+        "lines": [
+          "인터넷우체국이 해킹 공격을 받았어요.",
+          "등기우편 받는 고객 정보가 새어 나갔어요.",
+          "이름, 주소, 전화번호가 포함됐어요."
+        ]
+      },
+      {
+        "title": "얼마나 샜나요",
+        "lines": [
+          "하루치 분석만으로 11만 명 넘게 확인됐어요.",
+          "해커는 8일치 정보를 조회했다고 해요.",
+          "이르면 30일 전체 피해 규모가 공개돼요."
+        ]
+      }
+    ],
+    "why_it_matters": "배달 안내 문자나 전화가 와도 한 번 더 확인해 보세요. 개인정보가 샜다면 사칭 연락이 올 수 있어요.",
+    "caption_intro": "인터넷우체국 해킹, 제 개인정보도 샜을까요?",
+    "hashtags": [
+      "#인터넷우체국",
+      "#개인정보유출",
+      "#등기우편"
+    ],
+    "reel": {
+      "hook": [
+        "등기 받는 분이라면",
+        "전화번호까지 샜어요"
+      ],
+      "beats": [
+        "인터넷우체국 해킹 공격",
+        "하루치만 11만 명 넘어",
+        "해외 IP로 접근해 조회"
+      ],
+      "takeaway": "배달 안내 문자·전화 더 조심하기",
+      "scenes": [
+        {
+          "say": "등기우편 받는 분이라면 꼭 보셔야 해요.",
+          "caption": [
+            "등기 받는 분이라면",
+            "꼭 보세요"
+          ],
+          "search": "woman smartphone"
+        },
+        {
+          "say": "인터넷우체국이 해킹을 당해 정보가 샜어요.",
+          "caption": [
+            "인터넷우체국 해킹",
+            "개인정보 유출"
+          ],
+          "search": "post office"
+        },
+        {
+          "say": "하루치만 11만 명 넘게 피해를 봤어요.",
+          "caption": [
+            "하루치만 11만 명",
+            "넘게 피해"
+          ],
+          "search": "crowd people street"
+        },
+        {
+          "say": "배달 안내 문자와 전화는 한 번 더 확인하세요.",
+          "caption": [
+            "배달 문자·전화",
+            "한 번 더 확인"
+          ],
+          "search": "smartphone message"
+        }
+      ]
+    },
+    "source_name": "동아일보",
+    "source_url": "https://www.donga.com/news/Economy/article/all/20261129/135109631/1",
+    "source_title": "인터넷우체국 해킹으로 개인정보 유출…하루치만 11만 명 넘어",
+    "focus": "money_action"
+  },
+  "caption": "인터넷우체국 해킹, 11만 명 정보 샜다\n인터넷우체국 해킹, 제 개인정보도 샜을까요?\n\n✔ 무슨 일이에요\n✔ 얼마나 샜나요\n💡 배달 안내 문자나 전화가 와도 한 번 더 확인해 보세요. 개인정보가 샜다면 사칭 연락이 올 수 있어요.\n\n📌 저장해 두면 나중에 다시 볼 수 있어요. 궁금해할 친구에게도 보내 주세요.\n\n출처: 동아일보\nAI의 도움을 받아 요약했어요.\n\n#인터넷우체국 #개인정보유출 #등기우편 #3분뉴스 #오늘의뉴스",
+  "warnings": [],
+  "cards": [
+    "card_1.jpg",
+    "card_2.jpg",
+    "card_3.jpg",
+    "card_4.jpg"
+  ],
+  "cost_usd": 0.0062769,
+  "reel": {
+    "status": "published",
+    "video": "reel.mp4",
+    "cover": "reel_cover.jpg",
+    "style": "v3",
+    "clips": [
+      {
+        "id": 38084,
+        "url": "https://cdn.pixabay.com/video/2020/05/04/38084-416330724_medium.mp4",
+        "page": "https://pixabay.com/videos/id-38084/",
+        "start": 1.2,
+        "match": "full"
+      },
+      {
+        "id": 66667,
+        "url": "https://cdn.pixabay.com/video/2021/03/01/66667-519813683_tiny.mp4",
+        "page": "https://pixabay.com/videos/id-66667/",
+        "start": 3.0,
+        "match": "partial"
+      },
+      {
+        "id": 23258,
+        "url": "https://cdn.pixabay.com/video/2019/05/03/23258-334228230_tiny.mp4",
+        "page": "https://pixabay.com/videos/id-23258/",
+        "start": 2.7,
+        "match": "full"
+      },
+      {
+        "id": 168343,
+        "url": "https://cdn.pixabay.com/video/2023/06/22/168343-838892838_tiny.mp4",
+        "page": "https://pixabay.com/videos/id-168343/",
+        "start": 1.65,
+        "match": "full"
+      }
+    ],
+    "video_url": "https://raw.githubusercontent.com/xka119-cyber/news-bot/media/drafts/today_news/2026-11-29/1800/1/reel.mp4",
+    "cover_url": "https://raw.githubusercontent.com/xka119-cyber/news-bot/media/drafts/today_news/2026-11-29/1800/1/reel_cover.jpg",
+    "publish": {
+      "container_id": "17892580038512661"
+    },
+    "media_id": "18201768958386403",
+    "permalink": "https://www.instagram.com/reel/DgUdmU6sOHN/",
+    "note": "",
+    "recovered": false
+  },
+  "status": "published",
+  "history": [
+    {
+      "status": "generated",
+      "at": "2026-11-29T07:31:57.400175+00:00",
+      "note": ""
+    },
+    {
+      "status": "approved",
+      "at": "2026-11-29T09:01:45.620387+00:00",
+      "note": "시간 초과 자동 승인"
+    },
+    {
+      "status": "published",
+      "at": "2026-11-29T09:01:45.620387+00:00",
+      "note": ""
+    }
+  ],
+  "telegram_message_id": 716,
+  "keyboard_message_id": 717,
+  "media_urls": [
+    "https://raw.githubusercontent.com/xka119-cyber/news-bot/media/drafts/today_news/2026-11-29/1800/1/card_1.jpg",
+    "https://raw.githubusercontent.com/xka119-cyber/news-bot/media/drafts/today_news/2026-11-29/1800/1/card_2.jpg",
+    "https://raw.githubusercontent.com/xka119-cyber/news-bot/media/drafts/today_news/2026-11-29/1800/1/card_3.jpg",
+    "https://raw.githubusercontent.com/xka119-cyber/news-bot/media/drafts/today_news/2026-11-29/1800/1/card_4.jpg"
+  ],
+  "publish": {
+    "container_id": "17892579990512661",
+    "recovered": true
+  },
+  "media_id": "18101124503655799",
+  "permalink": "https://www.instagram.com/p/DgUdhrQmkra/"
+}

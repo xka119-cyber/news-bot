@@ -1,0 +1,172 @@
+{
+  "id": "today_news/20261129-0730-1",
+  "account": "today_news",
+  "slot": "2026-11-29T07:30:00+09:00",
+  "slot_label": "11월 29일(일) 07:30",
+  "number": 1,
+  "format": "carousel",
+  "draft": {
+    "category": "생활",
+    "cover_title": "올리브영 어워즈 158개 상품 발표",
+    "cover_sub": "올해 마지막 올영세일도 시작, 뭘 살지 고민이라면?",
+    "points": [
+      {
+        "title": "무슨 일인가요",
+        "lines": [
+          "올리브영이 '2026 올리브영 어워즈' 결과를 발표했어요.",
+          "올해 마지막 '올영세일'도 함께 진행한다고 해요."
+        ]
+      },
+      {
+        "title": "어떤 상품이 뽑혔나",
+        "lines": [
+          "지난 1년간 구매 데이터 1억9000만 건을 분석했어요.",
+          "총 38개 부문에서 158개 상품이 선정됐어요.",
+          "웰니스와 세분화된 뷰티 부문도 새로 생겼어요."
+        ]
+      }
+    ],
+    "why_it_matters": "올영세일 기간에 어워즈 수상 상품부터 살펴보면 고르기 편해요. 세일 전에 필요한 제품을 미리 적어 두세요.",
+    "caption_intro": "올리브영 올영세일, 어워즈 수상 상품은 뭘까요?",
+    "hashtags": [
+      "#올리브영어워즈",
+      "#올영세일",
+      "#수상상품"
+    ],
+    "reel": {
+      "hook": [
+        "올영세일 기다렸다면",
+        "올해 수상템은 뭘까?"
+      ],
+      "beats": [
+        "올리브영 어워즈 결과 발표",
+        "38개 부문 158개 상품 선정",
+        "지난해 7월~올해 6월 구매 분석"
+      ],
+      "takeaway": "올영세일 전에 수상 상품부터 확인하기",
+      "scenes": [
+        {
+          "say": "올영세일 기다렸다면, 뭘 살지 고민이죠?",
+          "caption": [
+            "올영세일 기다렸다면",
+            "뭘 살지 고민?"
+          ],
+          "search": "people shopping"
+        },
+        {
+          "say": "올리브영이 2026 어워즈 결과를 발표했어요.",
+          "caption": [
+            "올리브영 어워즈 발표"
+          ],
+          "search": "shopping bags"
+        },
+        {
+          "say": "38개 부문에서 158개 상품이 뽑혔어요.",
+          "caption": [
+            "158개 상품 선정",
+            "38개 부문"
+          ],
+          "search": "supermarket"
+        },
+        {
+          "say": "세일 전에 수상 상품부터 확인해 보세요.",
+          "caption": [
+            "세일 전 수상 상품",
+            "먼저 확인하기"
+          ],
+          "search": "woman smartphone"
+        }
+      ]
+    },
+    "source_name": "동아일보",
+    "source_url": "https://www.donga.com/news/Economy/article/all/20261127/135105055/1",
+    "source_title": "올리브영, ‘2026 어워즈’ 발표…올해 마지막 올영세일 연다",
+    "focus": "money_action"
+  },
+  "caption": "올리브영 어워즈 158개 상품 발표\n올리브영 올영세일, 어워즈 수상 상품은 뭘까요?\n\n✔ 무슨 일인가요\n✔ 어떤 상품이 뽑혔나\n💡 올영세일 기간에 어워즈 수상 상품부터 살펴보면 고르기 편해요. 세일 전에 필요한 제품을 미리 적어 두세요.\n\n📌 저장해 두면 나중에 다시 볼 수 있어요. 궁금해할 친구에게도 보내 주세요.\n\n출처: 동아일보\nAI의 도움을 받아 요약했어요.\n\n#올리브영어워즈 #올영세일 #수상상품 #3분뉴스 #오늘의뉴스",
+  "warnings": [],
+  "cards": [
+    "card_1.jpg",
+    "card_2.jpg",
+    "card_3.jpg",
+    "card_4.jpg"
+  ],
+  "cost_usd": 0.0059475,
+  "reel": {
+    "status": "published",
+    "video": "reel.mp4",
+    "cover": "reel_cover.jpg",
+    "style": "v3",
+    "clips": [
+      {
+        "id": 24603,
+        "url": "https://cdn.pixabay.com/video/2019/06/23/24603-344986224_tiny.mp4",
+        "page": "https://pixabay.com/videos/id-24603/",
+        "start": 1.35,
+        "match": "full"
+      },
+      {
+        "id": 12876,
+        "url": "https://cdn.pixabay.com/video/2017/11/10/12876-242487530_medium.mp4",
+        "page": "https://pixabay.com/videos/id-12876/",
+        "start": 3.75,
+        "match": "partial"
+      },
+      {
+        "id": 159164,
+        "url": "https://cdn.pixabay.com/video/2023/04/16/159164-818219669_medium.mp4",
+        "page": "https://pixabay.com/videos/id-159164/",
+        "start": 1.2,
+        "match": "full"
+      },
+      {
+        "id": 44860,
+        "url": "https://cdn.pixabay.com/video/2020/07/16/44860-440261070_medium.mp4",
+        "page": "https://pixabay.com/videos/id-44860/",
+        "start": 1.5,
+        "match": "full"
+      }
+    ],
+    "video_url": "https://raw.githubusercontent.com/xka119-cyber/news-bot/media/drafts/today_news/2026-11-29/0730/1/reel.mp4",
+    "cover_url": "https://raw.githubusercontent.com/xka119-cyber/news-bot/media/drafts/today_news/2026-11-29/0730/1/reel_cover.jpg",
+    "publish": {
+      "container_id": "17892479343512661"
+    },
+    "media_id": "18119281819827373",
+    "permalink": "https://www.instagram.com/reel/DgTVhg2NUbw/",
+    "note": "",
+    "recovered": false
+  },
+  "status": "published",
+  "history": [
+    {
+      "status": "generated",
+      "at": "2026-11-28T21:01:51.900040+00:00",
+      "note": ""
+    },
+    {
+      "status": "approved",
+      "at": "2026-11-28T22:31:52.264413+00:00",
+      "note": "시간 초과 자동 승인"
+    },
+    {
+      "status": "published",
+      "at": "2026-11-28T22:31:52.264413+00:00",
+      "note": ""
+    }
+  ],
+  "telegram_message_id": 707,
+  "keyboard_message_id": 708,
+  "media_urls": [
+    "https://raw.githubusercontent.com/xka119-cyber/news-bot/media/drafts/today_news/2026-11-29/0730/1/card_1.jpg",
+    "https://raw.githubusercontent.com/xka119-cyber/news-bot/media/drafts/today_news/2026-11-29/0730/1/card_2.jpg",
+    "https://raw.githubusercontent.com/xka119-cyber/news-bot/media/drafts/today_news/2026-11-29/0730/1/card_3.jpg",
+    "https://raw.githubusercontent.com/xka119-cyber/news-bot/media/drafts/today_news/2026-11-29/0730/1/card_4.jpg"
+  ],
+  "publish": {
+    "container_id": "17892479304512661",
+    "recovered": true
+  },
+  "media_id": "18134755585880727",
+  "permalink": "https://www.instagram.com/p/DgTVcM1iYF-/"
+}
