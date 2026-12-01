@@ -1,16 +1,6 @@
 {
   "items": [
     {
-      "link": "https://www.donga.com/news/Economy/article/all/20261127/135106266/2",
-      "title": "공시가 12억 넘는 아파트 늘어… 왕십리-당산 1주택도 종부세",
-      "used_at": "2026-11-27T22:31:50.415712+00:00"
-    },
-    {
-      "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008867655&plink=RSSLINK&cooper=RSSREADER",
-      "title": "내년 저소득층 국민연금 보험료 지원 대상 98만 5천 명…기준소득 월 100만 원 미만",
-      "used_at": "2026-11-28T09:01:46.186203+00:00"
-    },
-    {
       "link": "https://www.donga.com/news/Economy/article/all/20261127/135105055/1",
       "title": "올리브영, ‘2026 어워즈’ 발표…올해 마지막 올영세일 연다",
       "used_at": "2026-11-28T22:31:52.264413+00:00"
@@ -34,6 +24,11 @@
       "link": "https://www.yna.co.kr/view/AKR20261130152200030",
       "title": "\"장 볼 때 스탬프 쌓아 할인·굿즈로\"…이마트, 'e리워드' 출시",
       "used_at": "2026-11-30T22:31:48.187830+00:00"
+    },
+    {
+      "link": "https://www.etnews.com/20261201000423",
+      "title": "망한 회사가 퇴직금 주겠나…“못 찾은 1710억, 폐업해도 온라인 수령”",
+      "used_at": "2026-12-01T09:01:48.058829+00:00"
     }
   ]
 }

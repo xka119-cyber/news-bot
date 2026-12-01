@@ -128,7 +128,7 @@
       }
     ]
   },
-  "status": "approved",
+  "status": "published",
   "history": [
     {
       "status": "generated",
@@ -139,8 +139,25 @@
       "status": "approved",
       "at": "2026-12-01T09:01:48.058829+00:00",
       "note": "시간 초과 자동 승인"
+    },
+    {
+      "status": "published",
+      "at": "2026-12-01T09:01:48.058829+00:00",
+      "note": ""
     }
   ],
   "telegram_message_id": 762,
-  "keyboard_message_id": 763
+  "keyboard_message_id": 763,
+  "media_urls": [
+    "https://raw.githubusercontent.com/xka119-cyber/news-bot/media/drafts/today_news/2026-12-01/1800/1/card_1.jpg",
+    "https://raw.githubusercontent.com/xka119-cyber/news-bot/media/drafts/today_news/2026-12-01/1800/1/card_2.jpg",
+    "https://raw.githubusercontent.com/xka119-cyber/news-bot/media/drafts/today_news/2026-12-01/1800/1/card_3.jpg",
+    "https://raw.githubusercontent.com/xka119-cyber/news-bot/media/drafts/today_news/2026-12-01/1800/1/card_4.jpg"
+  ],
+  "publish": {
+    "container_id": "17893111038512661",
+    "recovered": true
+  },
+  "media_id": "17989897628892021",
+  "permalink": "https://www.instagram.com/p/DgZnIXbEn_f/"
 }
