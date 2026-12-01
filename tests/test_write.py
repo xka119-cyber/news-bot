@@ -257,6 +257,8 @@ def test_focus_money_action_inserted_before_candidates(tmp_path):
     assert "지금 할 일 1개" in prompt and "{" not in prompt
     assert prompt.index("이번 기간의 고르는 기준") < prompt.index("## 뉴스 후보") < prompt.index("[1] (연합뉴스)")
     assert prompt.count("## 뉴스 후보") == 1
+    # 12-02 실험(H3): 첫 장면은 '대상 + 숫자·때'로 시작하라는 규칙이 같이 들어간다
+    assert "첫 2초에 '나 해당?'" in prompt and "1줄째 = 대상" in prompt
 
     account.write.focus = "general"
     assert "이번 기간의 고르는 기준" not in build_prompt(account, CANDIDATES)

@@ -68,7 +68,7 @@ collect:
 
 write:
   model: claude-haiku-5-5
-  max_output_tokens: 4000         # Haiku 5.5는 생각(thinking)도 출력 토큰에 포함되어 설계서의 2000보다 넉넉히
+  max_output_tokens: 8000         # Haiku 5.5는 생각(thinking)도 출력 토큰에 포함. 4000이면 생각이 긴 날 글이 중간에 끊겨 그 칸이 빠짐(12-02 실측: 4번 중 2번 실패) → 8000
   tone: "친근한 존댓말, 짧고 쉬운 문장"
   monthly_budget_usd: 2.0
   # 2026-11-19 실험: 내 돈·생활 + 지금 할 일 1개인 뉴스를 먼저 고름(prompts/focus_money_action.md). 되돌리기 = general
