@@ -1,11 +1,6 @@
 {
   "items": [
     {
-      "link": "https://www.donga.com/news/Economy/article/all/20261129/135109631/1",
-      "title": "인터넷우체국 해킹으로 개인정보 유출…하루치만 11만 명 넘어",
-      "used_at": "2026-11-29T09:01:45.620387+00:00"
-    },
-    {
       "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008868876&plink=RSSLINK&cooper=RSSREADER",
       "title": "[날씨] 내일 서울 낮 16도…동해안 건조특보 확대",
       "used_at": "2026-11-29T22:31:47.928614+00:00"
@@ -29,6 +24,11 @@
       "link": "https://www.donga.com/news/Society/article/all/20261202/135126036/2",
       "title": "이통 3사 이달부터 ‘더 저렴한 요금제’ 안내 의무화",
       "used_at": "2026-12-01T22:33:03.407148+00:00"
+    },
+    {
+      "link": "https://www.yna.co.kr/view/AKR20261202054600002",
+      "title": "연말정산 간편하게 하려면…회사가 내년 1월 14일까지 등록해야",
+      "used_at": "2026-12-02T09:01:46.983246+00:00"
     }
   ]
 }
