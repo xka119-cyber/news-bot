@@ -129,12 +129,17 @@
       }
     ]
   },
-  "status": "generated",
+  "status": "approved",
   "history": [
     {
       "status": "generated",
       "at": "2026-12-02T07:31:44.911641+00:00",
       "note": ""
+    },
+    {
+      "status": "approved",
+      "at": "2026-12-02T09:01:46.983246+00:00",
+      "note": "시간 초과 자동 승인"
     }
   ],
   "telegram_message_id": 780,
