@@ -58,7 +58,7 @@ def render_cards(
 
     template = template or account.design.template
     env = Environment(
-        loader=FileSystemLoader(TEMPLATES_DIR / account.account_key),
+        loader=FileSystemLoader(TEMPLATES_DIR / (account.design.template_account or account.account_key)),
         autoescape=select_autoescape(["html", "j2"]),
     )
     page_template = env.get_template(f"{template}.html.j2")

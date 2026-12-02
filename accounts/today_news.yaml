@@ -1,6 +1,6 @@
 account_key: today_news
 enabled: true
-brand_name: "오늘의 3분 뉴스"
+brand_name: "오늘의 신기한 사실"   # 2026-12-02 '신기한 사실' 시험(릴스 10개). 되돌리기 = "오늘의 3분 뉴스"
 timezone: Asia/Seoul
 
 secrets:
@@ -28,9 +28,15 @@ reels:
   voice_rate: "+15%"
   clip_judge: true                # Claude가 후보 영상 썸네일을 보고 고름(릴스 1개 약 $0.002). 태그 규칙만으로는 엉뚱한 영상이 섞였음(11-12)
   music: true                     # 코드로 만든 잔잔한 배경음(저작권 무료). 2026-11-09 사용자 선택. false = 무음
-  share_to_feed: false            # 릴스 탭에만. 프로필 격자에 같은 뉴스가 두 번 보이지 않게
+  share_to_feed: true             # 2026-12-02: 릴스만 올리므로 프로필 격자에도 보이게. 뉴스로 되돌리면 false
 
 collect:
+  # 2026-12-02 '신기한 사실' 시험: 뉴스 RSS 대신 collect/fact_topics.tsv 주제 + 영어 위키백과 첫머리.
+  # 판정 기준(고정)은 docs/GROWTH_LOG.md. 뉴스로 되돌리기 = source: rss, 분야 두 줄을 아래 주석의 옛 값으로, write.focus: money_action,
+  # publish.carousel: true, caption.hashtags·brand_name·share_to_feed를 옛 값으로
+  source: wiki
+  facts_per_run: 12
+  history_days: 400               # 한 번 다룬 대상은 1년 넘게 다시 고르지 않는다
   # 2026-11-04 동작 확인 (요약 있음, 최근 12시간 기사 꾸준함) — 균형형
   rss_feeds:
     - { source: 연합뉴스, section: 경제, url: "https://www.yna.co.kr/rss/economy.xml" }
@@ -43,8 +49,8 @@ collect:
     - { source: 전자신문, section: 속보, url: "https://rss.etnews.com/Section901.xml" }
     - { source: ZDNet Korea, section: IT, url: "https://feeds.feedburner.com/zdkorea" }
   lookback_hours: 12
-  include_categories: [경제, 생활, IT, 트렌드, 날씨·교통]
-  exclude_categories: [정치, 선거, 사건사고, 범죄, 연예가십]
+  include_categories: [동물, 자연]              # 뉴스 때: [경제, 생활, IT, 트렌드, 날씨·교통]
+  exclude_categories: [정치, 종교, 사건사고]     # 뉴스 때: [정치, 선거, 사건사고, 범죄, 연예가십]
   # 1차 필터(제목·요약에 들어 있으면 제외). 최종 판단은 M2에서 Claude가 한 번 더 한다.
   exclude_keywords:
     # 정치·선거
@@ -73,7 +79,7 @@ write:
   monthly_budget_usd: 2.0
   # 2026-11-19 실험: 내 돈·생활 + 지금 할 일 1개인 뉴스를 먼저 고름(prompts/focus_money_action.md). 되돌리기 = general
   # 판정 기준은 docs/GROWTH_LOG.md '11-19 개선 검토'에 실험 전에 고정함
-  focus: money_action
+  focus: fun_fact                 # 2026-12-02: 전용 틀 prompts/fun_facts.md + 설명에 없는 숫자가 남으면 올리지 않음. 뉴스 때: money_action
 
 design:
   card_size: [1080, 1350]
@@ -84,7 +90,7 @@ design:
 
 caption:
   # 고정 태그. Claude가 뽑은 기사 주제어 2~3개 뒤에 앞에서부터 채워 최대 5개 (2026-11-05)
-  hashtags: ["#3분뉴스", "#오늘의뉴스", "#경제뉴스", "#뉴스요약", "#출근길뉴스"]
+  hashtags: ["#신기한사실", "#동물상식", "#알쓸신잡", "#상식", "#동물"]   # 뉴스 때: ["#3분뉴스", "#오늘의뉴스", "#경제뉴스", "#뉴스요약", "#출근길뉴스"]
   ai_disclosure: true
   schedule_note: ""               # 수동 승인이라 시간이 달라질 수 있어 비워 둠 (2026-11-04 사용자 결정)
 
@@ -92,3 +98,6 @@ approval:
   required: true
   # 2026-11-18 사용자 요청: 자동 게시. 미리보기는 그대로 오고, ⏭ 건너뛰기를 누르지 않으면 게시 시각에 올라간다
   on_timeout: publish
+
+publish:
+  carousel: false                 # 2026-12-02: 카드뉴스는 올리지 않고 릴스만. 뉴스로 되돌리면 true

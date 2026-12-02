@@ -1,0 +1,65 @@
+# '신기한 사실' 릴스 설정의 PC 시험용 사본 (2026-12-02). 자동 게시는 today_news만 돌고, 12-02에 이 설정을 today_news.yaml로 옮겨 시험을 시작했다.
+# 이 파일은 PC에서 대본·샘플을 만들어 볼 때만 쓴다(enabled: false).
+# 근거와 판정 기준: docs/GROWTH_LOG.md '2026-12-02 궁금증 유발 방향' 절.
+account_key: fun_facts
+enabled: false
+brand_name: "오늘의 신기한 사실"
+timezone: Asia/Seoul
+
+secrets:
+  ig_user_id: IG_USER_ID
+  ig_access_token: IG_ACCESS_TOKEN
+
+slots:
+  - "07:30"
+  - "18:00"
+generate_window_minutes: [30, 90]
+posts_per_slot: 1
+
+reels:
+  enabled: true
+  hook_seconds: 1.5
+  beat_seconds: 2.4
+  end_seconds: 3.3
+  style: v3
+  voice: ko-KR-SunHiNeural
+  voice_rate: "+15%"
+  clip_judge: true
+  music: true
+  share_to_feed: true             # 릴스만 올리므로 프로필 격자에도 보이게 한다
+
+collect:
+  source: wiki                    # 뉴스 RSS 대신 collect/fact_topics.tsv 주제 + 영어 위키백과 첫머리
+  facts_per_run: 12
+  history_days: 400               # 한 번 다룬 대상은 1년 넘게 다시 고르지 않는다
+  lookback_hours: 12              # (wiki에서는 쓰지 않음)
+  include_categories: [동물, 자연]
+  exclude_categories: [정치, 종교, 사건사고]
+  items_per_post: 1
+
+write:
+  model: claude-haiku-5-5
+  max_output_tokens: 8000
+  tone: "친근한 존댓말, 짧고 쉬운 문장"
+  monthly_budget_usd: 2.0
+  focus: fun_fact                 # 전용 틀 prompts/fun_facts.md + 설명에 없는 숫자가 남으면 올리지 않음
+
+design:
+  card_size: [1080, 1350]
+  reel_size: [1080, 1920]
+  colors: { bg: "#FFFFFF", primary: "#1F2A44", accent: "#FFC83D", text: "#111111" }
+  font: Pretendard
+  template: sticker
+  template_account: today_news   # 디자인 틀은 뉴스 계정 것을 빌려 쓴다
+
+caption:
+  hashtags: ["#신기한사실", "#동물상식", "#알쓸신잡", "#상식", "#동물"]
+  ai_disclosure: true
+  schedule_note: ""
+
+approval:
+  required: true
+  on_timeout: publish
+
+publish:
+  carousel: false                 # 카드뉴스는 올리지 않고 릴스만

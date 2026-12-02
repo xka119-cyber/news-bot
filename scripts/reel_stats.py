@@ -66,7 +66,7 @@ def reel_styles() -> dict[str, str]:
             reel = record.get("reel") or {}
             if reel.get("media_id"):
                 focus = (record.get("draft") or {}).get("focus")
-                styles[reel["media_id"]] = reel.get("style", "v1") + ("·돈" if focus == "money_action" else "")
+                styles[reel["media_id"]] = reel.get("style", "v1") + {"money_action": "·돈", "fun_fact": "·사실"}.get(focus, "")
     return styles
 
 

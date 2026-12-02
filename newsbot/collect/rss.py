@@ -45,6 +45,8 @@ class Article:
     summary: str
     link: str
     published: datetime  # UTC
+    hint: str = ""       # (신기한 사실) 이 대상이 나오는 무료 영상 검색어
+    category: str = ""   # (신기한 사실) 주제 목록에 적어 둔 분야
 
     def to_dict(self) -> dict:
         return {
@@ -131,13 +133,13 @@ def exclusion_reason(article: Article, exclude_keywords: list[str]) -> str | Non
     return None
 
 
-def load_history(path: Path, now: datetime) -> list[dict]:
-    """최근 HISTORY_DAYS일 안에 쓴 기사 목록. 파일이 없거나 깨졌으면 빈 목록."""
+def load_history(path: Path, now: datetime, days: int = HISTORY_DAYS) -> list[dict]:
+    """최근 days일 안에 쓴 기사 목록. 파일이 없거나 깨졌으면 빈 목록."""
     try:
         items = json.loads(path.read_text(encoding="utf-8")).get("items", [])
     except (FileNotFoundError, ValueError):
         return []
-    cutoff = now - timedelta(days=HISTORY_DAYS)
+    cutoff = now - timedelta(days=days)
     recent = []
     for item in items:
         try:
@@ -148,9 +150,9 @@ def load_history(path: Path, now: datetime) -> list[dict]:
     return recent
 
 
-def record_used(path: Path, articles: list[Article], now: datetime) -> None:
-    """게시에 쓴 기사를 기록한다(M5 게시 후 호출). 오래된 기록은 정리한다."""
-    items = load_history(path, now)
+def record_used(path: Path, articles: list[Article], now: datetime, days: int = HISTORY_DAYS) -> None:
+    """게시에 쓴 기사를 기록한다(M5 게시 후 호출). days일보다 오래된 기록은 정리한다."""
+    items = load_history(path, now, days)
     items += [{"link": a.link, "title": a.title, "used_at": now.isoformat()} for a in articles]
     path.parent.mkdir(parents=True, exist_ok=True)
     path.write_text(json.dumps({"items": items}, ensure_ascii=False, indent=2), encoding="utf-8")
@@ -181,6 +183,10 @@ def is_priority(article: Article, keywords: list[str]) -> bool:
 def collect(account: AccountConfig, history_path: Path, now: datetime | None = None, fetch=fetch_feed) -> CollectResult:
     now = now or datetime.now(timezone.utc)
     cfg = account.collect
+    if cfg.source == "wiki":   # 신기한 사실 시험(2026-12-02): 뉴스 대신 위키백과 주제 목록에서 후보를 만든다
+        from newsbot.collect.wiki import collect_facts
+
+        return collect_facts(account, history_path, now)
     result = CollectResult(candidates=[])
 
     articles: list[Article] = []
@@ -198,7 +204,7 @@ def collect(account: AccountConfig, history_path: Path, now: datetime | None = N
     articles = [a for a in articles if cutoff <= a.published <= now + timedelta(minutes=10)]
     result.recent = len(articles)
 
-    history = load_history(history_path, now)
+    history = load_history(history_path, now, cfg.history_days)
     used_links = {normalize_link(item["link"]) for item in history}
     used_titles = [item["title"] for item in history]
 

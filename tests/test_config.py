@@ -45,3 +45,13 @@ def test_invalid_settings_are_rejected(raw, change):
     change(broken)
     with pytest.raises(ValidationError):
         AccountConfig.model_validate(broken)
+
+
+def test_live_today_news_runs_fact_trial():
+    """실제 게시 설정이 '신기한 사실' 시험 모드인지(2026-12-02). 뉴스로 되돌리면 이 테스트를 같이 고친다."""
+    from newsbot import config
+
+    account = config.load_account("today_news")   # conftest가 덮어쓰지 않은 실제 설정
+    assert account.collect.source == "wiki" and account.collect.history_days >= 365
+    assert account.write.focus == "fun_fact"
+    assert account.publish.carousel is False and account.reels.share_to_feed is True

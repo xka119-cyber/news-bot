@@ -13,15 +13,42 @@ _SEARCH_RE = re.compile(r"[A-Za-z0-9][A-Za-z0-9 -]{2,39}")   # 영어 낱말(숫
 COPY_RUN = 20  # 공백 빼고 이만큼 똑같이 이어지면 베낀 것으로 본다
 
 _NUMBER_RE = re.compile(r"\d+(?:[.,]\d+)*")
+# 한글로 풀어 쓴 큰 수("스무 시간", "수백 마리")는 숫자 대조를 빠져나간다(12-02 실제 대본: 코알라 '스무 시간') → 엄격 모드에서 다시 쓰게 한다.
+# 열 미만("두 마리")은 원문의 two·three를 옮긴 자연스러운 말이라 그대로 둔다.
+_UNITS = r"(?:시간|년|살|개|마리|배|미터|킬로미터|킬로그램|킬로|톤|분|초|종|번|명|가지)"
+_NATIVE = r"(?:열|스무|스물|서른|마흔|쉰|예순|일흔|여든|아흔)(?:\s?(?:한|두|세|네|다섯|여섯|일곱|여덟|아홉))?"   # 열두, 스물세
+_SINO = (r"(?:(?:수|몇)[십백천만억]+"                                    # 수백, 몇백, 수십억
+         r"|[일이삼사오육칠팔구][십백천만억]+[일이삼사오육칠팔구십백천만억]*"   # 이십, 삼천, 오십이
+         r"|[십백천만억]{2,}[일이삼사오육칠팔구십백천만억]*"                  # 백만, 천만
+         r"|백[일이삼사오육칠팔구]십?)")                                    # 백이십
+_WORD_NUMBER_RE = re.compile(
+    r"(?<![가-힣])(?:(?:" + _NATIVE + "|" + _SINO + r")(?:\s?여)?(?:\s?" + _UNITS + r"|\s도)"
+    # 한 글자 수(백·천·만)는 띄어 쓴 경우만: '만개(활짝 핌)', '만년설', '백조'를 잘못 잡지 않게
+    r"|(?:십|백|천|만|억)\s+" + _UNITS + ")")
 
 
 def _numbers(text: str) -> set[str]:
     return {n.replace(",", "") for n in _NUMBER_RE.findall(text)}
 
 
+# 영어 원문(위키백과)은 작은 수를 낱말로 적는다("up to twenty hours") → 그 수를 아라비아 숫자로 써도 원문에 있는 것으로 본다
+_ENGLISH_NUMBERS = {word: str(n) for n, word in enumerate(
+    "zero one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen seventeen "
+    "eighteen nineteen twenty".split())} | {"thirty": "30", "forty": "40", "fifty": "50", "sixty": "60", "seventy": "70",
+                                            "eighty": "80", "ninety": "90", "hundred": "100", "thousand": "1000"}
+
+
+def _spelled_numbers(text: str) -> set[str]:
+    """one은 뺀다: 문서 첫머리에 늘 있는 'one of the largest' 때문에 지어낸 '1위'·'1마리'가 통과한다(검토 12-02).
+    'two of the', 'three of its'처럼 뒤에 of가 오는 것도 수를 센 말이 아니라서 뺀다."""
+    words = re.findall(r"\b([a-z]+)\b(?!\s+of\b)", text.lower())
+    return {_ENGLISH_NUMBERS[w] for w in words if w in _ENGLISH_NUMBERS and w != "one"}
+
+
 def unknown_numbers(written: str, source: Article) -> set[str]:
     """출력에 있는데 원문 제목·요약에는 없는 숫자."""
-    return _numbers(written) - _numbers(f"{source.title} {source.summary}")
+    original = f"{source.title} {source.summary}"
+    return _numbers(written) - _numbers(original) - _spelled_numbers(original)
 
 
 def longest_copy(written: str, source: Article) -> str:
@@ -98,18 +125,27 @@ def draft_text(draft) -> str:
     return " ".join(parts)
 
 
-def check_draft(draft, source: Article, exclude_keywords: list[str]) -> dict[str, list[str]]:
-    """{'retry': 다시 쓰게 할 문제, 'warn': 사람이 확인할 경고}"""
+def check_draft(draft, source: Article, exclude_keywords: list[str], strict_numbers: bool = False) -> dict[str, list[str]]:
+    """{'retry': 다시 쓰게 할 문제, 'warn': 사람이 확인할 경고, 'block': 다시 써도 남으면 올리지 않을 문제}
+
+    strict_numbers(신기한 사실, 2026-12-02): 원문에 없는 숫자를 경고가 아니라 'block'으로 돌려준다."""
     retry = length_problems(draft)
     warn: list[str] = []
+    block: list[str] = []
     text = draft_text(draft)
+    # 사실 모드: 인스타 캡션에 그대로 올라가는 첫 문장·해시태그도 숫자 검사에 넣는다(검토 12-02). 뉴스 모드는 예전 그대로
+    checked = " ".join([text, draft.caption_intro, *getattr(draft, "hashtags", [])]) if strict_numbers else text
     copied = longest_copy(text, source)
     if len(copied) >= COPY_RUN:
         retry.append(f"원문을 {len(copied)}자 그대로 옮김: '{copied[:25]}…'")
-    missing = unknown_numbers(text, source)
+    missing = unknown_numbers(checked, source)
     if missing:
-        warn.append(f"원문에 없는 숫자: {', '.join(sorted(missing))}")
+        (block if strict_numbers else warn).append(f"원문에 없는 숫자: {', '.join(sorted(missing))}")
+    if strict_numbers:
+        spelled = sorted({m.group(0) for m in _WORD_NUMBER_RE.finditer(checked)})
+        if spelled:
+            block.append(f"한글로 풀어 쓴 수(설명의 숫자를 아라비아 숫자 그대로 쓰기): {', '.join(spelled)}")
     banned = [w for w in exclude_keywords if w in text]
     if banned:
         warn.append(f"제외 단어 포함: {', '.join(banned)}")
-    return {"retry": retry, "warn": warn}
+    return {"retry": retry, "warn": warn, "block": block}

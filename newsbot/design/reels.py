@@ -100,7 +100,7 @@ def render_scenes(draft: dict, account: AccountConfig, scenes: list[dict], work:
     from playwright.sync_api import sync_playwright
 
     width, height = account.design.reel_size
-    env = Environment(loader=FileSystemLoader(TEMPLATES_DIR / account.account_key),
+    env = Environment(loader=FileSystemLoader(TEMPLATES_DIR / (account.design.template_account or account.account_key)),
                       autoescape=select_autoescape(["html", "j2"]))
     template = env.get_template("reel.html.j2")
     images, warnings = [], []

@@ -74,6 +74,11 @@ class Feed(_Strict):
 
 
 class Collect(_Strict):
+    # rss = 뉴스 RSS(기본). wiki = '신기한 사실' 시험(2026-12-02): collect/fact_topics.tsv 주제 + 영어 위키백과 첫머리
+    source: Literal["rss", "wiki"] = "rss"
+    facts_per_run: int = Field(default=12, ge=3, le=20)  # wiki: 한 번에 Claude에게 보여 줄 주제 수
+    # 한 번 쓴 기사·주제를 며칠 동안 다시 안 고를지. 뉴스는 3일, 사실은 길게(같은 동물이 또 나오지 않게)
+    history_days: int = Field(default=3, ge=1, le=730)
     rss_feeds: list[Feed] = Field(default_factory=list)
     lookback_hours: int = Field(gt=0)
     include_categories: list[str]
@@ -92,7 +97,8 @@ class Write(_Strict):
     monthly_budget_usd: float = Field(gt=0)
     # 기사 고르기 초점. general = 예전 기준, money_action = 내 돈·생활 + 지금 할 일 1개(2026-11-19 실험).
     # money_action이면 prompts/focus_money_action.md를 프롬프트에 끼워 넣고, 초안 기록에 focus를 남긴다.
-    focus: Literal["general", "money_action"] = "general"
+    # fun_fact = 신기한 사실 시험(2026-12-02): 프롬프트를 통째로 prompts/fun_facts.md로 바꾸고 숫자 검사를 엄격하게 한다.
+    focus: Literal["general", "money_action", "fun_fact"] = "general"
     # 1백만 토큰당 달러. 공식 가격표가 바뀌면 여기만 고친다(Haiku 5.5, 10만 토큰 이하 요청 기준).
     price_input_per_mtok: float = Field(default=0.10, ge=0)
     price_output_per_mtok: float = Field(default=0.50, ge=0)
@@ -118,6 +124,8 @@ class Design(_Strict):
     colors: Colors
     font: str
     template: str = "sticker"  # design/templates/{account_key}/{template}.html.j2
+    # 다른 계정의 디자인 틀 폴더를 빌려 쓴다(비우면 자기 account_key 폴더). 시험용 설정이 틀을 복사하지 않아도 되게 (2026-12-02)
+    template_account: str | None = Field(default=None, pattern=r"^[a-z][a-z0-9_]*$")
 
 
 class Caption(_Strict):
@@ -143,6 +151,8 @@ class Publish(_Strict):
     graph_host: str = "https://graph.facebook.com"
     api_version: str = Field(default="v26.0", pattern=r"^v\d+\.\d+$")
     media_repo: str = "xka119-cyber/news-bot"  # 카드 이미지를 올릴 공개 저장소(media 브랜치)
+    # false = 카드뉴스는 올리지 않고 릴스만 올린다(2026-12-02 신기한 사실 시험: 카드뉴스 46개 조회 합계 18)
+    carousel: bool = True
 
 
 class AccountConfig(_Strict):

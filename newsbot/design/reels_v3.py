@@ -111,7 +111,8 @@ def pick_file(hit: dict) -> dict | None:
 
 # 검색어에 딱 맞는 영상이 없을 때 쓰는, 분야별로 늘 영상이 많은 넓은 검색어 (2026-11-12 실제 검색으로 확인: 낱말 모두 일치 15~30개)
 FALLBACK_SEARCH = {"경제": "money coins", "생활": "people shopping", "IT": "woman smartphone",
-                   "트렌드": "people walking city", "날씨·교통": "city traffic"}
+                   "트렌드": "people walking city", "날씨·교통": "city traffic",
+                   "동물": "wild animals", "자연": "nature landscape"}
 DEFAULT_FALLBACK = "city buildings"
 _KOREA_TAGS = {"korea", "korean", "seoul", "busan"}
 
@@ -253,13 +254,14 @@ def pick_by_eye(say: str, caption: list[str], candidates: list[dict], account: A
 
 
 def find_clip(query: str, category: str, key: str, need: float, used: set, say: str = "", caption: list[str] = (),
-              account: AccountConfig | None = None) -> tuple[dict, str | None]:
+              account: AccountConfig | None = None, wide: str | None = None) -> tuple[dict, str | None]:
     """한 장면의 배경 영상을 찾는다. (고른 영상, 사람이 확인할 경고 또는 None)
 
     후보 = 검색어 결과 위쪽 6개 + 분야별 넓은 검색어 결과 위쪽 3개. Claude가 썸네일을 보고 고른다(pick_by_eye).
     물어보지 못하면 규칙으로: ① 검색어 낱말이 모두 맞는 영상 → ② 넓은 검색어에서 모두 맞는 영상 → ③ 일부만 맞는 영상.
     ②③과 'Claude가 어울리는 게 없다고 한 경우'는 미리보기에서 확인하라고 경고를 남긴다."""
-    wide = FALLBACK_SEARCH.get(category, DEFAULT_FALLBACK)
+    # wide를 주면(신기한 사실: 그 대상의 기본 검색어) 장면 검색어가 안 맞아도 화면에는 그 대상이 나온다
+    wide = wide or FALLBACK_SEARCH.get(category, DEFAULT_FALLBACK)
     ranked: list[dict] = []
     wide_ranked: list[dict] = []
     try:
@@ -399,7 +401,8 @@ def render(draft: dict, account: AccountConfig, out_dir: Path, clips: list[dict]
                 chosen = dict(clips[n])
             else:
                 chosen, doubt = find_clip(scene["search"].strip(), draft.get("category", ""), key, need, used,
-                                          say=scene["say"].strip(), caption=scene["caption"], account=account)
+                                          say=scene["say"].strip(), caption=scene["caption"], account=account,
+                                          wide=draft.get("clip_hint"))
                 if doubt:
                     warnings.append(f"릴스 {n + 1}번 장면: {doubt}")
             used.add(chosen.get("id"))

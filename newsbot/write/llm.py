@@ -138,13 +138,16 @@ def call_cost(account: AccountConfig, input_tokens: int, output_tokens: int) -> 
 def format_candidates(candidates: list[Article]) -> str:
     lines = []
     for n, a in enumerate(candidates, start=1):
-        lines.append(f"[{n}] ({a.source}) {a.title}\n    요약: {a.summary or '(없음)'}")
+        extra = f"\n    분야: {a.category} / 영상 검색어: {a.hint}" if a.hint else ""
+        lines.append(f"[{n}] ({a.source}) {a.title}{extra}\n    요약: {a.summary or '(없음)'}")
     return "\n".join(lines)
 
 
 def build_prompt(account: AccountConfig, candidates: list[Article], avoid: list[str] = ()) -> str:
     """avoid: 같은 시각에 이미 고른 소식(제목). 같은 주제를 또 고르지 않게 프롬프트 끝에 붙인다."""
-    template = (PROMPTS_DIR / f"{account.account_key}.md").read_text(encoding="utf-8")
+    # fun_fact(신기한 사실 시험, 2026-12-02)는 뉴스용 틀 대신 전용 틀을 통째로 쓴다
+    name = "fun_facts" if account.write.focus == "fun_fact" else account.account_key
+    template = (PROMPTS_DIR / f"{name}.md").read_text(encoding="utf-8")
     c = account.collect
     prompt = template.format(
         brand_name=account.brand_name,
@@ -153,7 +156,7 @@ def build_prompt(account: AccountConfig, candidates: list[Article], avoid: list[
         tone=account.write.tone,
         candidates=format_candidates(candidates),
     )
-    if account.write.focus != "general":
+    if account.write.focus == "money_action":
         # 고르는 기준 실험(2026-11-19~): 후보 목록 바로 앞에 끼워 넣는다
         focus = (PROMPTS_DIR / f"focus_{account.write.focus}.md").read_text(encoding="utf-8").strip()
         marker = "## 뉴스 후보"
@@ -163,7 +166,8 @@ def build_prompt(account: AccountConfig, candidates: list[Article], avoid: list[
         prompt += (
             "\n## 이미 고른 소식 (같은 시각에 함께 올라가거나, 최근에 이미 다룬 소식)\n"
             + "\n".join(f"- {title}" for title in avoid)
-            + "\n위 소식과 같은 사건·주제는 다른 기사라도 고르지 말고, 가능하면 다른 분야의 소식을 고르세요.\n"
+            + ("\n위 대상은 이미 다뤘으니 고르지 마세요.\n" if account.write.focus == "fun_fact" else
+               "\n위 소식과 같은 사건·주제는 다른 기사라도 고르지 말고, 가능하면 다른 분야의 소식을 고르세요.\n")
         )
     return prompt
 
@@ -212,6 +216,8 @@ def to_output(draft: LLMDraft, candidates: list[Article]) -> dict:
         "source_name": source.source,
         "source_url": source.link,
         "source_title": source.title,
+        # 신기한 사실: 장면 검색어에 맞는 영상이 없을 때 그 대상의 기본 검색어로 대신 찾는다(화면에 늘 그 대상이 나오게)
+        **({"clip_hint": source.hint} if source.hint else {}),
     }
 
 
@@ -273,7 +279,9 @@ def write_post(
     result = WriteResult(draft={})
     messages = [{"role": "user", "content": build_prompt(account, candidates, avoid)}]
     draft: LLMDraft | None = None
-    checks: dict[str, list[str]] = {"retry": [], "warn": []}
+    checks: dict[str, list[str]] = {"retry": [], "warn": [], "block": []}
+    # 원문 기사가 없는 '사실'은 틀린 숫자를 걸러 줄 사람이 없다 → 설명에 없는 숫자가 남으면 올리지 않는다
+    strict = account.write.focus == "fun_fact"
 
     for attempt in (1, 2):
         result.attempts = attempt
@@ -288,15 +296,18 @@ def write_post(
 
         problems = [error] if error else structure_problems(draft, account, len(candidates))
         if not problems:
-            checks = check_draft(draft, candidates[draft.candidate_id - 1], account.collect.exclude_keywords)
-            problems = checks["retry"]
+            checks = check_draft(draft, candidates[draft.candidate_id - 1], account.collect.exclude_keywords,
+                                 strict_numbers=strict)
+            problems = checks["retry"] + checks["block"]
         if not problems:
             break
         log.info("작성 %d차 문제: %s", attempt, problems)
         if attempt == 2:
             if error or structure_problems(draft, account, len(candidates)):
                 raise WriteError("두 번 시도했지만 올바른 형식으로 작성하지 못했습니다: " + "; ".join(problems))
-            checks["warn"] = problems + checks["warn"]  # 길이·복사 문제가 남으면 경고로 넘긴다
+            if checks["block"]:
+                raise WriteError("두 번 시도했지만 설명에 없는 숫자가 남아 올리지 않습니다: " + "; ".join(checks["block"]))
+            checks["warn"] = checks["retry"] + checks["warn"]  # 길이·복사 문제가 남으면 경고로 넘긴다
             break
         previous = draft.model_dump_json() if draft else "(형식 오류)"
         messages += [

@@ -1,0 +1,100 @@
+# 신기한 사실 릴스의 주제 목록 (2026-12-02). 한 줄 = 한국어 이름 <탭> 영어 위키백과 문서 제목 <탭> 무료 영상 검색어(영어) <탭> 분야
+# 고른 기준: 누구나 아는 대상 + 무료 영상 창고(Pixabay)에 실제 영상이 있는 것. scripts/check_fact_topics.py로 문서·영상이 있는지 확인한다. (12-02 점검: 영상이 4개 안 되는 13개를 뺌)
+수달	Otter	otter	동물
+문어	Octopus	octopus	동물
+돌고래	Dolphin	dolphin	동물
+상어	Shark	shark	동물
+해파리	Jellyfish	jellyfish	동물
+바다거북	Sea turtle	sea turtle	동물
+펭귄	Penguin	penguin	동물
+북극곰	Polar bear	polar bear	동물
+판다	Giant panda	panda	동물
+코알라	Koala	koala	동물
+캥거루	Kangaroo	kangaroo	동물
+기린	Giraffe	giraffe	동물
+코끼리	Elephant	elephant	동물
+하마	Hippopotamus	hippopotamus	동물
+코뿔소	Rhinoceros	rhinoceros	동물
+얼룩말	Zebra	zebra	동물
+사자	Lion	lion	동물
+호랑이	Tiger	tiger	동물
+치타	Cheetah	cheetah	동물
+표범	Leopard	leopard	동물
+늑대	Wolf	wolf	동물
+여우	Red fox	fox	동물
+미어캣	Meerkat	meerkat	동물
+고릴라	Gorilla	gorilla	동물
+침팬지	Chimpanzee	chimpanzee	동물
+낙타	Camel	camel	동물
+알파카	Alpaca	alpaca	동물
+카피바라	Capybara	capybara	동물
+비버	Beaver	beaver	동물
+다람쥐	Squirrel	squirrel	동물
+고슴도치	Hedgehog	hedgehog	동물
+라쿤	Raccoon	raccoon	동물
+사슴	Deer	deer	동물
+순록	Reindeer	reindeer	동물
+말	Horse	horse running	동물
+소	Cattle	cow	동물
+돼지	Pig	pig	동물
+양	Sheep	sheep	동물
+염소	Goat	goat	동물
+고양이	Cat	cat	동물
+개	Dog	dog	동물
+토끼	Rabbit	rabbit	동물
+햄스터	Hamster	hamster	동물
+독수리	Eagle	eagle	동물
+올빼미	Owl	owl	동물
+벌새	Hummingbird	hummingbird	동물
+홍학	Flamingo	flamingo	동물
+공작	Peafowl	peacock	동물
+앵무새	Parrot	parrot	동물
+까마귀	Crow	crow	동물
+비둘기	Rock dove	pigeon	동물
+백조	Swan	swan	동물
+오리	Duck	duck	동물
+닭	Chicken	chicken	동물
+타조	Common ostrich	ostrich	동물
+딱따구리	Woodpecker	woodpecker	동물
+제비	Swallow	swallow bird	동물
+펠리컨	Pelican	pelican	동물
+갈매기	Gull	seagull	동물
+악어	Crocodile	crocodile	동물
+카멜레온	Chameleon	chameleon	동물
+이구아나	Iguana	iguana	동물
+도마뱀붙이	Gecko	gecko	동물
+거북	Tortoise	tortoise	동물
+개구리	Frog	frog	동물
+뱀	Snake	snake	동물
+꿀벌	Honey bee	honey bee	동물
+나비	Butterfly	butterfly	동물
+개미	Ant	ants	동물
+잠자리	Dragonfly	dragonfly	동물
+사마귀	Mantis	praying mantis	동물
+무당벌레	Coccinellidae	ladybug	동물
+거미	Spider	spider	동물
+달팽이	Snail	snail	동물
+게	Crab	crab	동물
+불가사리	Starfish	starfish	동물
+흰동가리	Clownfish	clownfish	동물
+연어	Salmon	salmon	동물
+바다표범	Pinniped	seal animal	동물
+산호	Coral	coral reef	자연
+번개	Lightning	lightning	자연
+오로라	Aurora	aurora borealis	자연
+화산	Volcano	volcano	자연
+빙하	Glacier	glacier	자연
+폭포	Waterfall	waterfall	자연
+무지개	Rainbow	rainbow	자연
+눈송이	Snowflake	snowflake	자연
+구름	Cloud	clouds	자연
+사막	Desert	desert dunes	자연
+달	Moon	moon	자연
+태양	Sun	sun	자연
+해바라기	Common sunflower	sunflower	자연
+대나무	Bamboo	bamboo forest	자연
+선인장	Cactus	cactus	자연
+버섯	Mushroom	mushroom	자연
+벚꽃	Cherry blossom	cherry blossom	자연
+단풍	Autumn leaf color	autumn leaves	자연
+파도	Wind wave	ocean waves	자연

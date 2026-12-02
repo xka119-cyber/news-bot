@@ -119,6 +119,13 @@ def publish_reel_part(record: dict, account: AccountConfig, root: Path, ig: Inst
 def publish_one(record: dict, account: AccountConfig, root: Path, ig: InstagramClient, tg: TelegramClient,
                 chat_id: int, upload, history_path: Path, now: datetime) -> Outcome:
     draft_id = record["id"]
+    reels_only = not account.publish.carousel and wants_reel(record, account)
+    if record.get("status") != "published" and reels_only:
+        # 릴스만 올리는 설정(2026-12-02): 카드뉴스 단계를 건너뛰고 바로 릴스로 간다. 주제는 여기서 '사용함'으로 적는다
+        drafts.set_status(root, record, "published", now, note="카드뉴스 없이 릴스만")
+        draft = record["draft"]
+        record_used(history_path, [Article(draft["source_name"], draft["source_title"], "", draft["source_url"], now)], now,
+                    account.collect.history_days)
     if record.get("status") != "published":
         try:
             if not record.get("media_urls"):
@@ -142,7 +149,8 @@ def publish_one(record: dict, account: AccountConfig, root: Path, ig: InstagramC
         progress["recovered"] = result.recovered  # 오류 응답 뒤 되찾은 게시인지는 기록에만 남긴다
         drafts.set_status(root, record, "published", now)
         draft = record["draft"]
-        record_used(history_path, [Article(draft["source_name"], draft["source_title"], "", draft["source_url"], now)], now)
+        record_used(history_path, [Article(draft["source_name"], draft["source_title"], "", draft["source_url"], now)], now,
+                    account.collect.history_days)
         reel_next = "\n🎬 릴스는 이어서 올리는 중이에요" if wants_reel(record, account) else ""
         # 11-08: 카드뉴스는 인스타가 매번 '오류'라고 답하고도 정상 게시돼서, 되찾은 경우에도 평소 문구를 쓴다(사용자가 이상하다고 함)
         # 카드 결과는 바로 알린다(릴스 영상 처리 대기가 길어도 먼저 알 수 있게)
@@ -153,10 +161,12 @@ def publish_one(record: dict, account: AccountConfig, root: Path, ig: InstagramC
         outcome.reel_status, outcome.reel_note = publish_reel_part(record, account, root, ig, upload)
         if outcome.reel_status == "published":
             changed = record["reel"].get("render_note")
-            _notify(tg, chat_id, record, f"🎬 릴스도 올라갔어요\n{outcome.reel_note}"
+            _notify(tg, chat_id, record, (f"🎬 릴스가 올라갔어요! {record['draft']['cover_title']}" if reels_only
+                                          else "🎬 릴스도 올라갔어요") + f"\n{outcome.reel_note}"
                     + (f"\n⚠️ 미리보기와 다른 영상이에요. {changed}" if changed else ""))
         else:
-            _notify(tg, chat_id, record, f"⚠️ 릴스는 실패했어요(카드뉴스는 올라감)\n이유: {outcome.reel_note}\n"
+            _notify(tg, chat_id, record, ("⚠️ 릴스를 올리지 못했어요" if reels_only else "⚠️ 릴스는 실패했어요(카드뉴스는 올라감)")
+                    + f"\n이유: {outcome.reel_note}\n"
                                          "Claude에게 '릴스 다시 올려줘'라고 하면 릴스만 다시 올려요.")
     return outcome
 
