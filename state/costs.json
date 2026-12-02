@@ -7,10 +7,18 @@
       "output_tokens": 674429
     },
     "2026-12": {
-      "usd": 0.122086,
-      "calls": 47,
-      "input_tokens": 612226,
-      "output_tokens": 121733
+      "usd": 0.125255,
+      "calls": 48,
+      "input_tokens": 622506,
+      "output_tokens": 126016
+    }
+  },
+  "fun_facts": {
+    "2026-12": {
+      "usd": 0.009776,
+      "calls": 8,
+      "input_tokens": 93338,
+      "output_tokens": 886
     }
   }
 }
