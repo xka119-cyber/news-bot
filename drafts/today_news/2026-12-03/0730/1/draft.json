@@ -1,0 +1,142 @@
+{
+  "id": "today_news/20261203-0730-1",
+  "account": "today_news",
+  "slot": "2026-12-03T07:30:00+09:00",
+  "slot_label": "12월 3일(목) 07:30",
+  "number": 1,
+  "format": "carousel",
+  "draft": {
+    "category": "동물",
+    "cover_title": "코알라는 하루 최대 20시간을 자요",
+    "cover_sub": "먹이는 독성이 있는 유칼립투스 잎이에요",
+    "points": [
+      {
+        "title": "하루 최대 20시간 잠",
+        "lines": [
+          "코알라는 하루 최대 20시간을 자요.",
+          "대부분 나무 위에서 거의 움직이지 않아요."
+        ]
+      },
+      {
+        "title": "독성 있는 유칼립투스 잎",
+        "lines": [
+          "코알라는 주로 유칼립투스 잎을 먹어요.",
+          "이 잎은 영양이 적고 독성 물질도 있어요.",
+          "그래서 대부분의 다른 포유류는 잘 먹지 않아요."
+        ]
+      }
+    ],
+    "why_it_matters": "코알라는 하루 최대 20시간을 자고, 독성이 있는 유칼립투스 잎을 주로 먹어요.",
+    "caption_intro": "코알라는 하루에 얼마나 잘까요? 답이 생각보다 놀라워요.",
+    "hashtags": [
+      "#코알라",
+      "#동물상식"
+    ],
+    "reel": {
+      "hook": [
+        "코알라",
+        "하루 최대 20시간 잠"
+      ],
+      "beats": [
+        "하루 최대 20시간을 자는 코알라",
+        "거의 나무 위에서 움직이지 않아요",
+        "유칼립투스 잎을 주로 먹어요"
+      ],
+      "takeaway": "코알라는 잠이 많고, 독 있는 잎을 먹어요",
+      "scenes": [
+        {
+          "say": "코알라는 하루에 최대 20시간을 자요.",
+          "caption": [
+            "코알라는",
+            "하루 최대 20시간 잠"
+          ],
+          "search": "koala sleeping"
+        },
+        {
+          "say": "코알라는 나무 위에서 거의 안 움직여요.",
+          "caption": [
+            "나무 위에서 지내요",
+            "거의 안 움직여요"
+          ],
+          "search": "koala close"
+        },
+        {
+          "say": "유칼립투스 잎에는 독성 물질이 있어요.",
+          "caption": [
+            "유칼립투스 잎",
+            "독성 물질이 있어요"
+          ],
+          "search": "koala eating"
+        },
+        {
+          "say": "그래서 다른 포유류는 잘 안 먹어요.",
+          "caption": [
+            "다른 포유류는",
+            "잘 안 먹어요"
+          ],
+          "search": "koala baby"
+        }
+      ]
+    },
+    "source_name": "위키백과",
+    "source_url": "https://en.wikipedia.org/wiki/Koala",
+    "source_title": "코알라",
+    "clip_hint": "koala",
+    "focus": "fun_fact"
+  },
+  "caption": "코알라는 하루 최대 20시간을 자요\n코알라는 하루에 얼마나 잘까요? 답이 생각보다 놀라워요.\n\n✔ 하루 최대 20시간 잠\n✔ 독성 있는 유칼립투스 잎\n💡 코알라는 하루 최대 20시간을 자고, 독성이 있는 유칼립투스 잎을 주로 먹어요.\n\n📌 저장해 두면 나중에 다시 볼 수 있어요. 궁금해할 친구에게도 보내 주세요.\n\n출처: 위키백과\nAI의 도움을 받아 요약했어요.\n\n#코알라 #동물상식 #신기한사실 #알쓸신잡 #상식",
+  "warnings": [],
+  "cards": [
+    "card_1.jpg",
+    "card_2.jpg",
+    "card_3.jpg",
+    "card_4.jpg"
+  ],
+  "cost_usd": 0.005106100000000001,
+  "reel": {
+    "status": "pending",
+    "video": "reel.mp4",
+    "cover": "reel_cover.jpg",
+    "style": "v3",
+    "clips": [
+      {
+        "id": 177369,
+        "url": "https://cdn.pixabay.com/video/2023/08/23/177369-857376756_tiny.mp4",
+        "page": "https://pixabay.com/videos/id-177369/",
+        "start": 8.85,
+        "match": "partial"
+      },
+      {
+        "id": 219571,
+        "url": "https://cdn.pixabay.com/video/2024/07/05/219571_medium.mp4",
+        "page": "https://pixabay.com/videos/id-219571/",
+        "start": 2.55,
+        "match": "partial"
+      },
+      {
+        "id": 109720,
+        "url": "https://cdn.pixabay.com/video/2022/03/05/109720-685086317_medium.mp4",
+        "page": "https://pixabay.com/videos/id-109720/",
+        "start": 2.25,
+        "match": "full"
+      },
+      {
+        "id": 217511,
+        "url": "https://cdn.pixabay.com/video/2024/06/20/217511_medium.mp4",
+        "page": "https://pixabay.com/videos/id-217511/",
+        "start": 2.55,
+        "match": "full"
+      }
+    ]
+  },
+  "status": "generated",
+  "history": [
+    {
+      "status": "generated",
+      "at": "2026-12-02T21:02:15.042910+00:00",
+      "note": ""
+    }
+  ],
+  "telegram_message_id": 789,
+  "keyboard_message_id": 790
+}
