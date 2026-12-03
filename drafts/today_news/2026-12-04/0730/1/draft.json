@@ -1,0 +1,145 @@
+{
+  "id": "today_news/20261204-0730-1",
+  "account": "today_news",
+  "slot": "2026-12-04T07:30:00+09:00",
+  "slot_label": "12월 4일(금) 07:30",
+  "number": 1,
+  "format": "carousel",
+  "draft": {
+    "category": "동물",
+    "cover_title": "몸무게로 보면 육지 최대 육식동물",
+    "cover_sub": "북극곰은 바다 포유류로 여겨지기도 해요",
+    "points": [
+      {
+        "title": "곰 중 가장 큰 종",
+        "lines": [
+          "북극곰은 현존하는 곰 중 가장 큰 종이에요.",
+          "수컷은 몸무게가 300kg에서 800kg 사이예요.",
+          "몸무게로 보면 육지 육식동물 중에서도 가장 커요."
+        ]
+      },
+      {
+        "title": "얼음 위에서 사냥해요",
+        "lines": [
+          "북극곰은 주로 바다표범을 잡아먹어요.",
+          "얼음 틈이나 가장자리에서 먹이를 기다려요.",
+          "넓은 발로 얼음 위를 걷고 물에서도 헤엄쳐요."
+        ]
+      }
+    ],
+    "why_it_matters": "북극곰은 바다 얼음에 기대어 살아서 바다 생태계와 깊이 이어진 동물이에요.",
+    "caption_intro": "북극곰은 왜 바다 포유류로 여겨질까요?",
+    "hashtags": [
+      "#북극곰",
+      "#동물상식"
+    ],
+    "reel": {
+      "hook": [
+        "북극곰",
+        "수컷 최대 800kg"
+      ],
+      "beats": [
+        "① 곰 중 가장 큰 종이에요",
+        "② 수컷은 300kg에서 800kg이에요",
+        "③ 얼음 위에서 바다표범을 사냥해요"
+      ],
+      "takeaway": "북극곰은 얼음과 바다에 기대는 큰 곰이에요.",
+      "scenes": [
+        {
+          "say": "북극곰은 곰 중에서 가장 큰 종이에요.",
+          "caption": [
+            "북극곰은",
+            "곰 중 최대"
+          ],
+          "search": "polar bear"
+        },
+        {
+          "say": "수컷은 몸무게가 300kg에서 800kg이에요.",
+          "caption": [
+            "수컷 몸무게",
+            "300kg~800kg"
+          ],
+          "search": "polar bear close"
+        },
+        {
+          "say": "얼음 위에서 바다표범을 기다려 잡아요.",
+          "caption": [
+            "얼음 위 사냥",
+            "바다표범을 잡아요"
+          ],
+          "search": "polar bear water"
+        },
+        {
+          "say": "그래서 북극곰은 바다 포유류로 여겨지기도 해요.",
+          "caption": [
+            "바다 포유류로",
+            "여겨지기도"
+          ],
+          "search": "polar bear swimming"
+        }
+      ]
+    },
+    "source_name": "위키백과",
+    "source_url": "https://en.wikipedia.org/wiki/Polar_bear",
+    "source_title": "북극곰",
+    "clip_hint": "polar bear",
+    "focus": "fun_fact"
+  },
+  "caption": "몸무게로 보면 육지 최대 육식동물\n북극곰은 왜 바다 포유류로 여겨질까요?\n\n✔ 곰 중 가장 큰 종\n✔ 얼음 위에서 사냥해요\n💡 북극곰은 바다 얼음에 기대어 살아서 바다 생태계와 깊이 이어진 동물이에요.\n\n📌 저장해 두면 나중에 다시 볼 수 있어요. 궁금해할 친구에게도 보내 주세요.\n\n출처: 위키백과\nAI의 도움을 받아 요약했어요.\n\n#북극곰 #동물상식 #신기한사실 #알쓸신잡 #상식",
+  "warnings": [
+    "릴스 핵심 2줄 22자 (최대 20자)"
+  ],
+  "cards": [
+    "card_1.jpg",
+    "card_2.jpg",
+    "card_3.jpg",
+    "card_4.jpg"
+  ],
+  "cost_usd": 0.0046597,
+  "reel": {
+    "status": "pending",
+    "video": "reel.mp4",
+    "cover": "reel_cover.jpg",
+    "style": "v3",
+    "clips": [
+      {
+        "id": 387953,
+        "url": "https://cdn.pixabay.com/video/2026/11/09/387953_tiny.mp4",
+        "page": "https://pixabay.com/videos/id-387953/",
+        "start": 1.05,
+        "match": "full"
+      },
+      {
+        "id": 17715,
+        "url": "https://cdn.pixabay.com/video/2018/08/09/17715-284467858_tiny.mp4",
+        "page": "https://pixabay.com/videos/id-17715/",
+        "start": 4.2,
+        "match": "partial"
+      },
+      {
+        "id": 107526,
+        "url": "https://cdn.pixabay.com/video/2022/02/12/107526-678970937_medium.mp4",
+        "page": "https://pixabay.com/videos/id-107526/",
+        "start": 5.1,
+        "match": "full"
+      },
+      {
+        "id": 6643,
+        "url": "https://cdn.pixabay.com/video/2016/12/03/6643-194317668_medium.mp4",
+        "page": "https://pixabay.com/videos/id-6643/",
+        "start": 3.3,
+        "match": "partial"
+      }
+    ]
+  },
+  "status": "generated",
+  "history": [
+    {
+      "status": "generated",
+      "at": "2026-12-03T21:02:10.292471+00:00",
+      "note": ""
+    }
+  ],
+  "telegram_message_id": 805,
+  "keyboard_message_id": 806
+}
