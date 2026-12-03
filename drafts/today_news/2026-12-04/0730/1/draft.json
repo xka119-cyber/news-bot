@@ -132,12 +132,22 @@
       }
     ]
   },
-  "status": "generated",
+  "status": "published",
   "history": [
     {
       "status": "generated",
       "at": "2026-12-03T21:02:10.292471+00:00",
       "note": ""
+    },
+    {
+      "status": "approved",
+      "at": "2026-12-03T22:36:41.680736+00:00",
+      "note": "시간 초과 자동 승인"
+    },
+    {
+      "status": "published",
+      "at": "2026-12-03T22:36:41.680736+00:00",
+      "note": "카드뉴스 없이 릴스만"
     }
   ],
   "telegram_message_id": 805,
