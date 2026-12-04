@@ -1,0 +1,143 @@
+{
+  "id": "today_news/20261205-0730-1",
+  "account": "today_news",
+  "slot": "2026-12-05T07:30:00+09:00",
+  "slot_label": "12월 5일(토) 07:30",
+  "number": 1,
+  "format": "carousel",
+  "draft": {
+    "category": "동물",
+    "cover_title": "하마의 가장 가까운 친척은 고래예요",
+    "cover_sub": "돼지와 닮았지만 혈통은 완전히 달라요",
+    "points": [
+      {
+        "title": "하마의 가까운 친척",
+        "lines": [
+          "하마는 돼지보다 고래와 더 가까워요.",
+          "고래류가 하마의 가장 가까운 친척이에요.",
+          "돼지처럼 생겼지만 혈통은 완전히 달라요."
+        ]
+      },
+      {
+        "title": "물속에서 더위를 식혀요",
+        "lines": [
+          "낮에는 물이나 진흙 속에 머물러요.",
+          "해가 질 무렵에야 나와서 풀을 뜯어요.",
+          "수컷은 물가 구역을 지키며 암컷과 새끼 5~30마리를 거느려요."
+        ]
+      }
+    ],
+    "why_it_matters": "하마는 돼지와 닮았지만 가장 가까운 친척은 고래예요. 낮에는 물에서 몸을 식혀요.",
+    "caption_intro": "하마의 가장 가까운 친척이 고래라면 믿으실 수 있나요?",
+    "hashtags": [
+      "#하마",
+      "#동물상식"
+    ],
+    "reel": {
+      "hook": [
+        "하마",
+        "가까운 친척은 고래"
+      ],
+      "beats": [
+        "하마는 고래와 가까운 친척",
+        "돼지와 닮았지만 전혀 다른 혈통",
+        "물에서 더위를 식히며 살아요"
+      ],
+      "takeaway": "하마는 돼지보다 고래와 가까워요",
+      "scenes": [
+        {
+          "say": "하마의 가장 가까운 친척은 고래예요.",
+          "caption": [
+            "하마의 가까운 친척",
+            "바로 고래예요"
+          ],
+          "search": "hippopotamus water"
+        },
+        {
+          "say": "돼지처럼 생겼지만 혈통은 완전히 달라요.",
+          "caption": [
+            "돼지와 닮았지만",
+            "혈통은 달라요"
+          ],
+          "search": "hippopotamus close"
+        },
+        {
+          "say": "하마는 낮에 물속에서 열을 식혀요.",
+          "caption": [
+            "낮에는 물속에서",
+            "열을 식혀요"
+          ],
+          "search": "hippopotamus swimming"
+        },
+        {
+          "say": "해가 지면 물에서 나와 풀을 뜯어요.",
+          "caption": [
+            "해가 지면",
+            "풀을 뜯어요"
+          ],
+          "search": "hippopotamus night"
+        }
+      ]
+    },
+    "source_name": "위키백과",
+    "source_url": "https://en.wikipedia.org/wiki/Hippopotamus",
+    "source_title": "하마",
+    "clip_hint": "hippopotamus",
+    "focus": "fun_fact"
+  },
+  "caption": "하마의 가장 가까운 친척은 고래예요\n하마의 가장 가까운 친척이 고래라면 믿으실 수 있나요?\n\n✔ 하마의 가까운 친척\n✔ 물속에서 더위를 식혀요\n💡 하마는 돼지와 닮았지만 가장 가까운 친척은 고래예요. 낮에는 물에서 몸을 식혀요.\n\n📌 저장해 두면 나중에 다시 볼 수 있어요. 궁금해할 친구에게도 보내 주세요.\n\n출처: 위키백과\nAI의 도움을 받아 요약했어요.\n\n#하마 #동물상식 #신기한사실 #알쓸신잡 #상식",
+  "warnings": [],
+  "cards": [
+    "card_1.jpg",
+    "card_2.jpg",
+    "card_3.jpg",
+    "card_4.jpg"
+  ],
+  "cost_usd": 0.0052893,
+  "reel": {
+    "status": "pending",
+    "video": "reel.mp4",
+    "cover": "reel_cover.jpg",
+    "style": "v3",
+    "clips": [
+      {
+        "id": 388016,
+        "url": "https://cdn.pixabay.com/video/2026/11/09/388016_tiny.mp4",
+        "page": "https://pixabay.com/videos/id-388016/",
+        "start": 1.05,
+        "match": "full"
+      },
+      {
+        "id": 205541,
+        "url": "https://cdn.pixabay.com/video/2024/03/25/205541-927347755_medium.mp4",
+        "page": "https://pixabay.com/videos/id-205541/",
+        "start": 8.4,
+        "match": "full"
+      },
+      {
+        "id": 215533,
+        "url": "https://cdn.pixabay.com/video/2024/06/06/215533_medium.mp4",
+        "page": "https://pixabay.com/videos/id-215533/",
+        "start": 4.5,
+        "match": "full"
+      },
+      {
+        "id": 109829,
+        "url": "https://cdn.pixabay.com/video/2022/03/06/109829-685694738_medium.mp4",
+        "page": "https://pixabay.com/videos/id-109829/",
+        "start": 3.9,
+        "match": "full"
+      }
+    ]
+  },
+  "status": "generated",
+  "history": [
+    {
+      "status": "generated",
+      "at": "2026-12-04T21:02:18.739616+00:00",
+      "note": ""
+    }
+  ],
+  "telegram_message_id": 821,
+  "keyboard_message_id": 822
+}
