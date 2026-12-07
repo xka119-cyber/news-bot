@@ -1,0 +1,146 @@
+{
+  "id": "today_news/20261207-1800-1",
+  "account": "today_news",
+  "slot": "2026-12-07T18:00:00+09:00",
+  "slot_label": "12월 7일(월) 18:00",
+  "number": 1,
+  "format": "carousel",
+  "draft": {
+    "category": "동물",
+    "cover_title": "미어캣 굴엔 입구가 15개",
+    "cover_sub": "몸무게 0.62~0.97kg 미어캣의 땅속 굴 이야기",
+    "points": [
+      {
+        "title": "굴 입구가 15개",
+        "lines": [
+          "미어캣 굴은 입구가 약 15개예요.",
+          "굴 하나의 지름은 5m나 돼요.",
+          "터널은 2~3층으로 이어져 있어요."
+        ]
+      },
+      {
+        "title": "무리는 2~30마리",
+        "lines": [
+          "미어캣은 2~30마리씩 무리를 이뤄요.",
+          "무리마다 약 5km2 넓이를 써요.",
+          "무리 안에는 우위 개체와 아닌 개체가 있어요."
+        ]
+      }
+    ],
+    "why_it_matters": "몸무게 0.62~0.97kg의 작은 미어캣이 입구만 15개쯤 되는 땅속 굴망을 써요.",
+    "caption_intro": "미어캣 굴에는 입구가 15개쯤 있다는데, 믿기시나요?",
+    "hashtags": [
+      "#미어캣",
+      "#동물상식"
+    ],
+    "reel": {
+      "hook": [
+        "미어캣",
+        "굴 입구는 15개"
+      ],
+      "beats": [
+        "미어캣 굴의 구조 이야기예요",
+        "입구는 약 15개, 지름은 5m",
+        "터널 천장은 높이 7.5cm예요"
+      ],
+      "takeaway": "작은 미어캣이 큰 땅속 굴망을 써요",
+      "scenes": [
+        {
+          "say": "미어캣의 땅속 굴에는 입구가 15개쯤 있어요.",
+          "caption": [
+            "미어캣 굴",
+            "입구가 15개"
+          ],
+          "search": "meerkat close"
+        },
+        {
+          "say": "굴 하나는 지름 5m, 터널은 2~3층이에요.",
+          "caption": [
+            "지름 5m",
+            "2~3층 터널"
+          ],
+          "search": "meerkat group"
+        },
+        {
+          "say": "그런데 터널 천장은 높이가 7.5cm뿐이에요.",
+          "caption": [
+            "천장 7.5cm",
+            "아래는 더 넓어요"
+          ],
+          "search": "meerkat baby"
+        },
+        {
+          "say": "미어캣은 작은 몸으로 좁은 굴을 써요.",
+          "caption": [
+            "몸무게 0.62~0.97kg",
+            "좁은 굴을 써요"
+          ],
+          "search": "meerkat running"
+        }
+      ]
+    },
+    "source_name": "위키백과",
+    "source_url": "https://en.wikipedia.org/wiki/Meerkat",
+    "source_title": "미어캣",
+    "clip_hint": "meerkat",
+    "focus": "fun_fact"
+  },
+  "caption": "미어캣 굴엔 입구가 15개\n미어캣 굴에는 입구가 15개쯤 있다는데, 믿기시나요?\n\n✔ 굴 입구가 15개\n✔ 무리는 2~30마리\n💡 몸무게 0.62~0.97kg의 작은 미어캣이 입구만 15개쯤 되는 땅속 굴망을 써요.\n\n📌 저장해 두면 나중에 다시 볼 수 있어요. 궁금해할 친구에게도 보내 주세요.\n\n출처: 위키백과\nAI의 도움을 받아 요약했어요.\n\n#미어캣 #동물상식 #신기한사실 #알쓸신잡 #상식",
+  "warnings": [
+    "릴스 4번 장면 자막 1줄 15자 (최대 12자)",
+    "릴스가 16초로 깁니다(목표 15초 이내)"
+  ],
+  "cards": [
+    "card_1.jpg",
+    "card_2.jpg",
+    "card_3.jpg",
+    "card_4.jpg"
+  ],
+  "cost_usd": 0.0056813,
+  "reel": {
+    "status": "pending",
+    "video": "reel.mp4",
+    "cover": "reel_cover.jpg",
+    "style": "v3",
+    "clips": [
+      {
+        "id": 120511,
+        "url": "https://cdn.pixabay.com/video/2022/06/16/120511-721286967_tiny.mp4",
+        "page": "https://pixabay.com/videos/id-120511/",
+        "start": 3.75,
+        "match": "partial"
+      },
+      {
+        "id": 91414,
+        "url": "https://cdn.pixabay.com/video/2021/10/09/91414-629589247_medium.mp4",
+        "page": "https://pixabay.com/videos/id-91414/",
+        "start": 6.15,
+        "match": "full"
+      },
+      {
+        "id": 214400,
+        "url": "https://cdn.pixabay.com/video/2024/05/29/214400_tiny.mp4",
+        "page": "https://pixabay.com/videos/id-214400/",
+        "start": 1.2,
+        "match": "full"
+      },
+      {
+        "id": 123476,
+        "url": "https://cdn.pixabay.com/video/2022/07/08/123476-728282962_tiny.mp4",
+        "page": "https://pixabay.com/videos/id-123476/",
+        "start": 2.7,
+        "match": "full"
+      }
+    ]
+  },
+  "status": "generated",
+  "history": [
+    {
+      "status": "generated",
+      "at": "2026-12-07T07:31:45.523698+00:00",
+      "note": ""
+    }
+  ],
+  "telegram_message_id": 861,
+  "keyboard_message_id": 862
+}
