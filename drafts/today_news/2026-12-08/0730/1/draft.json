@@ -1,0 +1,143 @@
+{
+  "id": "today_news/20261208-0730-1",
+  "account": "today_news",
+  "slot": "2026-12-08T07:30:00+09:00",
+  "slot_label": "12월 8일(화) 07:30",
+  "number": 1,
+  "format": "carousel",
+  "draft": {
+    "category": "동물",
+    "cover_title": "설치류 중 가장 큰 동물은 카피바라",
+    "cover_sub": "카피바라는 보통 10~20마리가 무리 지어 살아요",
+    "points": [
+      {
+        "title": "가장 큰 설치류",
+        "lines": [
+          "카피바라는 살아 있는 설치류 중 가장 커요.",
+          "칠레만 빼고 남미 거의 모든 나라에 살아요.",
+          "물가 근처에서 풀과 수생식물을 먹어요."
+        ]
+      },
+      {
+        "title": "무리 지어 사는 동물",
+        "lines": [
+          "보통 10~20마리가 무리를 이뤄 살아요.",
+          "많게는 100마리가 모이기도 해요.",
+          "무리가 함께 있어서 사교적인 동물이에요."
+        ]
+      }
+    ],
+    "why_it_matters": "카피바라는 살아 있는 설치류 중 가장 큰 동물이고, 물가에서 무리 지어 살아요.",
+    "caption_intro": "카피바라는 얼마나 큰 설치류일까요?",
+    "hashtags": [
+      "#카피바라",
+      "#동물상식"
+    ],
+    "reel": {
+      "hook": [
+        "카피바라",
+        "가장 큰 설치류"
+      ],
+      "beats": [
+        "살아 있는 설치류 중 가장 커요",
+        "10~20마리가 무리 지어 살아요",
+        "물가에서 풀과 수생식물을 먹어요"
+      ],
+      "takeaway": "카피바라는 설치류 중 가장 큰 동물이에요",
+      "scenes": [
+        {
+          "say": "카피바라는 살아 있는 설치류 중 가장 커요.",
+          "caption": [
+            "카피바라는",
+            "설치류 중 가장 커요"
+          ],
+          "search": "capybara"
+        },
+        {
+          "say": "보통 10~20마리가 무리 지어 살아요.",
+          "caption": [
+            "10~20마리가",
+            "무리 지어 살아요"
+          ],
+          "search": "capybara group"
+        },
+        {
+          "say": "물가에 살면서 풀과 수생식물을 먹어요.",
+          "caption": [
+            "물가에서 살며",
+            "풀과 수생식물을 먹어요"
+          ],
+          "search": "capybara water"
+        },
+        {
+          "say": "칠레만 빼고 남미 거의 모든 나라에 살아요.",
+          "caption": [
+            "칠레만 빼고",
+            "남미 대부분에 살아요"
+          ],
+          "search": "capybara close"
+        }
+      ]
+    },
+    "source_name": "위키백과",
+    "source_url": "https://en.wikipedia.org/wiki/Capybara",
+    "source_title": "카피바라",
+    "clip_hint": "capybara",
+    "focus": "fun_fact"
+  },
+  "caption": "설치류 중 가장 큰 동물은 카피바라\n카피바라는 얼마나 큰 설치류일까요?\n\n✔ 가장 큰 설치류\n✔ 무리 지어 사는 동물\n💡 카피바라는 살아 있는 설치류 중 가장 큰 동물이고, 물가에서 무리 지어 살아요.\n\n📌 저장해 두면 나중에 다시 볼 수 있어요. 궁금해할 친구에게도 보내 주세요.\n\n출처: 위키백과\nAI의 도움을 받아 요약했어요.\n\n#카피바라 #동물상식 #신기한사실 #알쓸신잡 #상식",
+  "warnings": [],
+  "cards": [
+    "card_1.jpg",
+    "card_2.jpg",
+    "card_3.jpg",
+    "card_4.jpg"
+  ],
+  "cost_usd": 0.0031398,
+  "reel": {
+    "status": "pending",
+    "video": "reel.mp4",
+    "cover": "reel_cover.jpg",
+    "style": "v3",
+    "clips": [
+      {
+        "id": 165176,
+        "url": "https://cdn.pixabay.com/video/2023/05/30/165176-832090901_tiny.mp4",
+        "page": "https://pixabay.com/videos/id-165176/",
+        "start": 1.5,
+        "match": "full"
+      },
+      {
+        "id": 200265,
+        "url": "https://cdn.pixabay.com/video/2024/02/12/200265-912384756_large.mp4",
+        "page": "https://pixabay.com/videos/id-200265/",
+        "start": 10.2,
+        "match": "full"
+      },
+      {
+        "id": 264341,
+        "url": "https://cdn.pixabay.com/video/2025/03/13/264341_medium.mp4",
+        "page": "https://pixabay.com/videos/id-264341/",
+        "start": 2.85,
+        "match": "full"
+      },
+      {
+        "id": 251581,
+        "url": "https://cdn.pixabay.com/video/2025/01/09/251581_medium.mp4",
+        "page": "https://pixabay.com/videos/id-251581/",
+        "start": 1.8,
+        "match": "full"
+      }
+    ]
+  },
+  "status": "generated",
+  "history": [
+    {
+      "status": "generated",
+      "at": "2026-12-07T21:02:05.141574+00:00",
+      "note": ""
+    }
+  ],
+  "telegram_message_id": 869,
+  "keyboard_message_id": 870
+}
