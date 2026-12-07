@@ -1,0 +1,172 @@
+{
+  "id": "today_news/20261130-0730-1",
+  "account": "today_news",
+  "slot": "2026-11-30T07:30:00+09:00",
+  "slot_label": "11월 30일(월) 07:30",
+  "number": 1,
+  "format": "carousel",
+  "draft": {
+    "category": "날씨·교통",
+    "cover_title": "오늘 아침 영하, 내일 낮은 16도",
+    "cover_sub": "추위는 오래 안 가고, 동해안은 건조특보 확대",
+    "points": [
+      {
+        "title": "무슨 일인가요",
+        "lines": [
+          "오늘 아침 서울 기온이 영하로 뚝 떨어졌어요.",
+          "북쪽에서 찬 공기가 다시 내려온 탓이에요."
+        ]
+      },
+      {
+        "title": "내일은 얼마나 따뜻할까",
+        "lines": [
+          "내일 서울 낮 기온은 16도까지 오를 전망이에요.",
+          "추위는 오래 머물지 않지만 동해안은 건조특보가 확대됐어요."
+        ]
+      }
+    ],
+    "why_it_matters": "내일 외출 전 겉옷을 챙기고, 동해안에 간다면 건조특보부터 확인해 보세요.",
+    "caption_intro": "내일 서울 날씨, 낮 16도면 겉옷 필요할까요?",
+    "hashtags": [
+      "#서울날씨",
+      "#건조특보",
+      "#동해안날씨"
+    ],
+    "reel": {
+      "hook": [
+        "아침엔 영하였는데",
+        "낮엔 16도라니"
+      ],
+      "beats": [
+        "오늘 아침 서울 기온 영하",
+        "북쪽 찬 공기가 다시 내려옴",
+        "내일 서울 낮 16도 예보"
+      ],
+      "takeaway": "외출 전 겉옷 챙기고 동해안은 건조 확인",
+      "scenes": [
+        {
+          "say": "아침엔 영하였는데 낮엔 16도래요.",
+          "caption": [
+            "아침은 영하",
+            "낮엔 16도"
+          ],
+          "search": "city sunrise"
+        },
+        {
+          "say": "다시 북쪽 찬 공기가 내려왔어요.",
+          "caption": [
+            "북쪽 찬 공기가",
+            "다시 내려와요"
+          ],
+          "search": "winter city"
+        },
+        {
+          "say": "내일 서울 낮 기온은 16도예요.",
+          "caption": [
+            "내일 서울 낮",
+            "16도 예보"
+          ],
+          "search": "park trees"
+        },
+        {
+          "say": "외출 전 겉옷 챙기고, 동해안은 특보 확인해요.",
+          "caption": [
+            "겉옷 챙기기",
+            "동해안 특보 확인"
+          ],
+          "search": "woman smartphone"
+        }
+      ]
+    },
+    "source_name": "SBS",
+    "source_url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008868876&plink=RSSLINK&cooper=RSSREADER",
+    "source_title": "[날씨] 내일 서울 낮 16도…동해안 건조특보 확대",
+    "focus": "money_action"
+  },
+  "caption": "오늘 아침 영하, 내일 낮은 16도\n내일 서울 날씨, 낮 16도면 겉옷 필요할까요?\n\n✔ 무슨 일인가요\n✔ 내일은 얼마나 따뜻할까\n💡 내일 외출 전 겉옷을 챙기고, 동해안에 간다면 건조특보부터 확인해 보세요.\n\n📌 저장해 두면 나중에 다시 볼 수 있어요. 궁금해할 친구에게도 보내 주세요.\n\n출처: SBS\nAI의 도움을 받아 요약했어요.\n\n#서울날씨 #건조특보 #동해안날씨 #3분뉴스 #오늘의뉴스",
+  "warnings": [],
+  "cards": [
+    "card_1.jpg",
+    "card_2.jpg",
+    "card_3.jpg",
+    "card_4.jpg"
+  ],
+  "cost_usd": 0.0066788,
+  "reel": {
+    "status": "published",
+    "video": "reel.mp4",
+    "cover": "reel_cover.jpg",
+    "style": "v3",
+    "clips": [
+      {
+        "id": 2337,
+        "url": "https://cdn.pixabay.com/video/2016/02/29/2337-157269912_medium.mp4",
+        "page": "https://pixabay.com/videos/id-2337/",
+        "start": 6.6,
+        "match": "full"
+      },
+      {
+        "id": 63970,
+        "url": "https://cdn.pixabay.com/video/2021/02/03/63970-509068415_tiny.mp4",
+        "page": "https://pixabay.com/videos/id-63970/",
+        "start": 4.65,
+        "match": "full"
+      },
+      {
+        "id": 218013,
+        "url": "https://cdn.pixabay.com/video/2024/06/24/218013_tiny.mp4",
+        "page": "https://pixabay.com/videos/id-218013/",
+        "start": 2.4,
+        "match": "full"
+      },
+      {
+        "id": 211636,
+        "url": "https://cdn.pixabay.com/video/2024/05/12/211636_medium.mp4",
+        "page": "https://pixabay.com/videos/id-211636/",
+        "start": 1.5,
+        "match": "full"
+      }
+    ],
+    "video_url": "https://raw.githubusercontent.com/xka119-cyber/news-bot/media/drafts/today_news/2026-11-30/0730/1/reel.mp4",
+    "cover_url": "https://raw.githubusercontent.com/xka119-cyber/news-bot/media/drafts/today_news/2026-11-30/0730/1/reel_cover.jpg",
+    "publish": {
+      "container_id": "17892751266512661"
+    },
+    "media_id": "18026204747938900",
+    "permalink": "https://www.instagram.com/reel/DgV6TdYMU9H/",
+    "note": "",
+    "recovered": false
+  },
+  "status": "published",
+  "history": [
+    {
+      "status": "generated",
+      "at": "2026-11-29T21:11:42.235663+00:00",
+      "note": ""
+    },
+    {
+      "status": "approved",
+      "at": "2026-11-29T22:31:47.928614+00:00",
+      "note": "시간 초과 자동 승인"
+    },
+    {
+      "status": "published",
+      "at": "2026-11-29T22:31:47.928614+00:00",
+      "note": ""
+    }
+  ],
+  "telegram_message_id": 726,
+  "keyboard_message_id": 727,
+  "media_urls": [
+    "https://raw.githubusercontent.com/xka119-cyber/news-bot/media/drafts/today_news/2026-11-30/0730/1/card_1.jpg",
+    "https://raw.githubusercontent.com/xka119-cyber/news-bot/media/drafts/today_news/2026-11-30/0730/1/card_2.jpg",
+    "https://raw.githubusercontent.com/xka119-cyber/news-bot/media/drafts/today_news/2026-11-30/0730/1/card_3.jpg",
+    "https://raw.githubusercontent.com/xka119-cyber/news-bot/media/drafts/today_news/2026-11-30/0730/1/card_4.jpg"
+  ],
+  "publish": {
+    "container_id": "17892751209512661",
+    "recovered": true
+  },
+  "media_id": "17944813884401622",
+  "permalink": "https://www.instagram.com/p/DgV6OmCHdP9/"
+}

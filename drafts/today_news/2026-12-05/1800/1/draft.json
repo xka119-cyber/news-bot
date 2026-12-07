@@ -1,0 +1,162 @@
+{
+  "id": "today_news/20261205-1800-1",
+  "account": "today_news",
+  "slot": "2026-12-05T18:00:00+09:00",
+  "slot_label": "12월 5일(토) 18:00",
+  "number": 1,
+  "format": "carousel",
+  "draft": {
+    "category": "동물",
+    "cover_title": "상어는 17cm부터 18.8m까지",
+    "cover_sub": "작은 것부터 큰 것까지, 같은 상어 집안이에요",
+    "points": [
+      {
+        "title": "크기 차이가 엄청나요",
+        "lines": [
+          "작은 상어는 길이 17cm예요.",
+          "큰 쪽은 고래상어로 18.8m까지 자라요.",
+          "같은 상어 집안이라도 크기 차이가 아주 커요."
+        ]
+      },
+      {
+        "title": "깊은 바다에도 살아요",
+        "lines": [
+          "상어는 수심 2,000m까지 흔하게 살아요.",
+          "모든 바다에서 발견될 만큼 널리 퍼져 있어요.",
+          "상어 몸은 뼈 대신 연골로 이루어져 있어요."
+        ]
+      }
+    ],
+    "why_it_matters": "상어는 17cm 작은 종부터 18.8m 큰 종까지, 모든 바다에 살아요.",
+    "caption_intro": "상어는 몇 cm부터 몇 m까지 있을까요?",
+    "hashtags": [
+      "#상어",
+      "#바다동물"
+    ],
+    "reel": {
+      "hook": [
+        "상어",
+        "17cm와 18.8m"
+      ],
+      "beats": [
+        "작은 상어는 17cm예요",
+        "고래상어는 18.8m까지 자라요",
+        "모든 바다에, 2,000m까지 살아요"
+      ],
+      "takeaway": "상어는 17cm부터 18.8m까지 다양해요",
+      "scenes": [
+        {
+          "say": "상어 중엔 17cm짜리도 있어요.",
+          "caption": [
+            "상어는",
+            "17cm짜리도 있어요"
+          ],
+          "search": "shark"
+        },
+        {
+          "say": "가장 큰 고래상어는 18.8m까지 자라요.",
+          "caption": [
+            "고래상어는",
+            "18.8m까지 자라요"
+          ],
+          "search": "shark swimming"
+        },
+        {
+          "say": "상어는 수심 2,000m까지도 살아요.",
+          "caption": [
+            "수심 2,000m까지",
+            "모든 바다에 살아요"
+          ],
+          "search": "shark water"
+        },
+        {
+          "say": "작은 상어부터 큰 상어까지 정말 다양해요.",
+          "caption": [
+            "크기가 정말",
+            "다양해요"
+          ],
+          "search": "shark close"
+        }
+      ]
+    },
+    "source_name": "위키백과",
+    "source_url": "https://en.wikipedia.org/wiki/Shark",
+    "source_title": "상어",
+    "clip_hint": "shark",
+    "focus": "fun_fact"
+  },
+  "caption": "상어는 17cm부터 18.8m까지\n상어는 몇 cm부터 몇 m까지 있을까요?\n\n✔ 크기 차이가 엄청나요\n✔ 깊은 바다에도 살아요\n💡 상어는 17cm 작은 종부터 18.8m 큰 종까지, 모든 바다에 살아요.\n\n📌 저장해 두면 나중에 다시 볼 수 있어요. 궁금해할 친구에게도 보내 주세요.\n\n출처: 위키백과\nAI의 도움을 받아 요약했어요.\n\n#상어 #바다동물 #신기한사실 #동물상식 #알쓸신잡",
+  "warnings": [],
+  "cards": [
+    "card_1.jpg",
+    "card_2.jpg",
+    "card_3.jpg",
+    "card_4.jpg"
+  ],
+  "cost_usd": 0.0036081,
+  "reel": {
+    "status": "published",
+    "video": "reel.mp4",
+    "cover": "reel_cover.jpg",
+    "style": "v3",
+    "clips": [
+      {
+        "id": 182914,
+        "url": "https://cdn.pixabay.com/video/2023/09/29/182914-869766924_medium.mp4",
+        "page": "https://pixabay.com/videos/id-182914/",
+        "start": 4.65,
+        "match": "full"
+      },
+      {
+        "id": 32451,
+        "url": "https://cdn.pixabay.com/video/2020/02/16/32451-392248983_medium.mp4",
+        "page": "https://pixabay.com/videos/id-32451/",
+        "start": 2.4,
+        "match": "full"
+      },
+      {
+        "id": 114099,
+        "url": "https://cdn.pixabay.com/video/2022/04/16/114099-700074124_medium.mp4",
+        "page": "https://pixabay.com/videos/id-114099/",
+        "start": 3.6,
+        "match": "full"
+      },
+      {
+        "id": 182767,
+        "url": "https://cdn.pixabay.com/video/2023/09/28/182767-869766790_medium.mp4",
+        "page": "https://pixabay.com/videos/id-182767/",
+        "start": 2.7,
+        "match": "full"
+      }
+    ],
+    "video_url": "https://raw.githubusercontent.com/xka119-cyber/news-bot/media/drafts/today_news/2026-12-05/1800/1/reel.mp4",
+    "cover_url": "https://raw.githubusercontent.com/xka119-cyber/news-bot/media/drafts/today_news/2026-12-05/1800/1/reel_cover.jpg",
+    "publish": {
+      "container_id": "17894145192512661"
+    },
+    "media_id": "18212750704367413",
+    "permalink": "https://www.instagram.com/reel/Dgj6XVQqnEi/",
+    "note": "",
+    "recovered": false
+  },
+  "status": "published",
+  "history": [
+    {
+      "status": "generated",
+      "at": "2026-12-05T07:31:54.099834+00:00",
+      "note": ""
+    },
+    {
+      "status": "approved",
+      "at": "2026-12-05T09:02:03.294886+00:00",
+      "note": "시간 초과 자동 승인"
+    },
+    {
+      "status": "published",
+      "at": "2026-12-05T09:02:03.294886+00:00",
+      "note": "카드뉴스 없이 릴스만"
+    }
+  ],
+  "telegram_message_id": 829,
+  "keyboard_message_id": 830
+}

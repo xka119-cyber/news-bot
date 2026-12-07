@@ -1,0 +1,164 @@
+{
+  "id": "today_news/20261206-1800-1",
+  "account": "today_news",
+  "slot": "2026-12-06T18:00:00+09:00",
+  "slot_label": "12월 6일(일) 18:00",
+  "number": 1,
+  "format": "carousel",
+  "draft": {
+    "category": "동물",
+    "cover_title": "치타는 시속 93~104km로 달려요",
+    "cover_sub": "육상 동물 중 가장 빠른 치타 이야기",
+    "points": [
+      {
+        "title": "가장 빠른 육상 동물",
+        "lines": [
+          "치타는 가장 빠른 육상 동물이에요.",
+          "달릴 때 시속 93~104km까지 나와요.",
+          "육지 동물 중 가장 빠른 속도예요."
+        ]
+      },
+      {
+        "title": "빠르게 달리는 몸 구조",
+        "lines": [
+          "치타는 뒷다리 근육이 아주 강해요.",
+          "허리뼈가 길어서 빨리 달리도록 진화했어요.",
+          "속도를 위해 만들어진 몸이라고 할 수 있어요."
+        ]
+      }
+    ],
+    "why_it_matters": "치타는 속도를 위해 진화한 육상 동물이에요. 강한 뒷다리 근육과 긴 허리뼈가 그 비결이에요.",
+    "caption_intro": "치타는 얼마나 빨리 달릴 수 있을까요?",
+    "hashtags": [
+      "#치타",
+      "#동물상식"
+    ],
+    "reel": {
+      "hook": [
+        "치타",
+        "시속 93~104km"
+      ],
+      "beats": [
+        "가장 빠른 육상 동물이에요",
+        "달릴 때 시속 93~104km까지",
+        "뒷다리 근육과 긴 허리뼈 덕분"
+      ],
+      "takeaway": "치타는 속도를 위해 진화한 육상 동물이에요",
+      "scenes": [
+        {
+          "say": "치타는 시속 93~104km로 달려요.",
+          "caption": [
+            "치타는",
+            "시속 93~104km"
+          ],
+          "search": "cheetah running"
+        },
+        {
+          "say": "21~65kg인 치타도 이 속도로 달려요.",
+          "caption": [
+            "몸무게 21~65kg",
+            "이 속도로 달려요"
+          ],
+          "search": "cheetah close"
+        },
+        {
+          "say": "빠르게 달리려고 뒷다리 근육이 아주 강해요.",
+          "caption": [
+            "뒷다리 근육이",
+            "아주 강해요"
+          ],
+          "search": "cheetah group"
+        },
+        {
+          "say": "치타는 속도를 위해 진화한 동물이에요.",
+          "caption": [
+            "속도를 위해",
+            "진화한 동물"
+          ],
+          "search": "cheetah"
+        }
+      ]
+    },
+    "source_name": "위키백과",
+    "source_url": "https://en.wikipedia.org/wiki/Cheetah",
+    "source_title": "치타",
+    "clip_hint": "cheetah",
+    "focus": "fun_fact"
+  },
+  "caption": "치타는 시속 93~104km로 달려요\n치타는 얼마나 빨리 달릴 수 있을까요?\n\n✔ 가장 빠른 육상 동물\n✔ 빠르게 달리는 몸 구조\n💡 치타는 속도를 위해 진화한 육상 동물이에요. 강한 뒷다리 근육과 긴 허리뼈가 그 비결이에요.\n\n📌 저장해 두면 나중에 다시 볼 수 있어요. 궁금해할 친구에게도 보내 주세요.\n\n출처: 위키백과\nAI의 도움을 받아 요약했어요.\n\n#치타 #동물상식 #신기한사실 #알쓸신잡 #상식",
+  "warnings": [
+    "릴스가 16초로 깁니다(목표 15초 이내)"
+  ],
+  "cards": [
+    "card_1.jpg",
+    "card_2.jpg",
+    "card_3.jpg",
+    "card_4.jpg"
+  ],
+  "cost_usd": 0.0033426999999999997,
+  "reel": {
+    "status": "published",
+    "video": "reel.mp4",
+    "cover": "reel_cover.jpg",
+    "style": "v3",
+    "clips": [
+      {
+        "id": 387990,
+        "url": "https://cdn.pixabay.com/video/2026/11/09/387990_medium.mp4",
+        "page": "https://pixabay.com/videos/id-387990/",
+        "start": 1.05,
+        "match": "full"
+      },
+      {
+        "id": 119527,
+        "url": "https://cdn.pixabay.com/video/2022/06/07/119527-718118183_medium.mp4",
+        "page": "https://pixabay.com/videos/id-119527/",
+        "start": 4.5,
+        "match": "full"
+      },
+      {
+        "id": 263735,
+        "url": "https://cdn.pixabay.com/video/2025/03/10/263735_medium.mp4",
+        "page": "https://pixabay.com/videos/id-263735/",
+        "start": 1.35,
+        "match": "full"
+      },
+      {
+        "id": 53486,
+        "url": "https://cdn.pixabay.com/video/2020/10/27/53486-473869656_medium.mp4",
+        "page": "https://pixabay.com/videos/id-53486/",
+        "start": 1.5,
+        "match": "full"
+      }
+    ],
+    "video_url": "https://raw.githubusercontent.com/xka119-cyber/news-bot/media/drafts/today_news/2026-12-06/1800/1/reel.mp4",
+    "cover_url": "https://raw.githubusercontent.com/xka119-cyber/news-bot/media/drafts/today_news/2026-12-06/1800/1/reel_cover.jpg",
+    "publish": {
+      "container_id": "17894437944512661"
+    },
+    "media_id": "18231657475326857",
+    "permalink": "https://www.instagram.com/reel/DgmfQyZpioz/",
+    "note": "",
+    "recovered": false
+  },
+  "status": "published",
+  "history": [
+    {
+      "status": "generated",
+      "at": "2026-12-06T07:32:06.517449+00:00",
+      "note": ""
+    },
+    {
+      "status": "approved",
+      "at": "2026-12-06T09:02:25.257655+00:00",
+      "note": "시간 초과 자동 승인"
+    },
+    {
+      "status": "published",
+      "at": "2026-12-06T09:02:25.257655+00:00",
+      "note": "카드뉴스 없이 릴스만"
+    }
+  ],
+  "telegram_message_id": 845,
+  "keyboard_message_id": 846
+}

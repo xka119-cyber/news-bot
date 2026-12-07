@@ -1,0 +1,172 @@
+{
+  "id": "today_news/20261202-0730-1",
+  "account": "today_news",
+  "slot": "2026-12-02T07:30:00+09:00",
+  "slot_label": "12월 2일(수) 07:30",
+  "number": 1,
+  "format": "carousel",
+  "draft": {
+    "category": "생활",
+    "cover_title": "이통 3사, 더 싼 요금제 먼저 알려야",
+    "cover_sub": "이달부터 통신사가 내 이용량 분석해 안내해요",
+    "points": [
+      {
+        "title": "무엇이 바뀌나",
+        "lines": [
+          "이달부터 이통 3사는 더 싼 요금제를 알려야 해요.",
+          "문자나 모바일 앱으로 안내하는 것이 의무화돼요."
+        ]
+      },
+      {
+        "title": "어떻게 확인하나",
+        "lines": [
+          "최근 6개월 데이터·통화·문자 이용량을 분석해요.",
+          "개통할 때 안면인증 대신 다른 인증도 가능해요."
+        ]
+      }
+    ],
+    "why_it_matters": "통신비 내는 분이라면 이달 안에 문자나 앱 안내를 확인해 보세요.",
+    "caption_intro": "휴대폰 요금제, 더 싼 게 있으면 알려주나요?",
+    "hashtags": [
+      "#휴대폰요금제",
+      "#통신비",
+      "#요금제안내"
+    ],
+    "reel": {
+      "hook": [
+        "통신비 내는데",
+        "더 싼 요금제 있다고?"
+      ],
+      "beats": [
+        "이통 3사, 이달부터 시작",
+        "최근 6개월 이용량 분석",
+        "더 싼 요금제 문자·앱으로 안내"
+      ],
+      "takeaway": "문자나 앱 안내에서 요금제 비교해 보기",
+      "scenes": [
+        {
+          "say": "휴대폰 요금 내는 분, 이달부터 달라져요.",
+          "caption": [
+            "휴대폰 요금 내는 분",
+            "이달부터 달라져요"
+          ],
+          "search": "woman smartphone"
+        },
+        {
+          "say": "이통 3사가 더 싼 요금제를 알려줘야 해요.",
+          "caption": [
+            "이통 3사 의무화",
+            "더 싼 요금제 안내"
+          ],
+          "search": "office workers"
+        },
+        {
+          "say": "최근 6개월 이용량을 분석해서요.",
+          "caption": [
+            "최근 6개월 분석",
+            "데이터·통화·문자"
+          ],
+          "search": "man texting"
+        },
+        {
+          "say": "문자나 앱 안내가 오면 요금제 비교해 보세요.",
+          "caption": [
+            "안내 오면",
+            "요금제 비교하기"
+          ],
+          "search": "city traffic"
+        }
+      ]
+    },
+    "source_name": "동아일보",
+    "source_url": "https://www.donga.com/news/Society/article/all/20261202/135126036/2",
+    "source_title": "이통 3사 이달부터 ‘더 저렴한 요금제’ 안내 의무화",
+    "focus": "money_action"
+  },
+  "caption": "이통 3사, 더 싼 요금제 먼저 알려야\n휴대폰 요금제, 더 싼 게 있으면 알려주나요?\n\n✔ 무엇이 바뀌나\n✔ 어떻게 확인하나\n💡 통신비 내는 분이라면 이달 안에 문자나 앱 안내를 확인해 보세요.\n\n📌 저장해 두면 나중에 다시 볼 수 있어요. 궁금해할 친구에게도 보내 주세요.\n\n출처: 동아일보\nAI의 도움을 받아 요약했어요.\n\n#휴대폰요금제 #통신비 #요금제안내 #3분뉴스 #오늘의뉴스",
+  "warnings": [],
+  "cards": [
+    "card_1.jpg",
+    "card_2.jpg",
+    "card_3.jpg",
+    "card_4.jpg"
+  ],
+  "cost_usd": 0.0040395,
+  "reel": {
+    "status": "published",
+    "video": "reel.mp4",
+    "cover": "reel_cover.jpg",
+    "style": "v3",
+    "clips": [
+      {
+        "id": 38084,
+        "url": "https://cdn.pixabay.com/video/2020/05/04/38084-416330724_medium.mp4",
+        "page": "https://pixabay.com/videos/id-38084/",
+        "start": 1.2,
+        "match": "full"
+      },
+      {
+        "id": 107425,
+        "url": "https://cdn.pixabay.com/video/2022/02/11/107425-678258632_medium.mp4",
+        "page": "https://pixabay.com/videos/id-107425/",
+        "start": 2.4,
+        "match": "full"
+      },
+      {
+        "id": 183448,
+        "url": "https://cdn.pixabay.com/video/2023/10/04/183448-871250596_tiny.mp4",
+        "page": "https://pixabay.com/videos/id-183448/",
+        "start": 3.9,
+        "match": "full"
+      },
+      {
+        "id": 1887,
+        "url": "https://cdn.pixabay.com/video/2016/01/08/1887-151131664_small.mp4",
+        "page": "https://pixabay.com/videos/id-1887/",
+        "start": 1.5,
+        "match": "full"
+      }
+    ],
+    "video_url": "https://raw.githubusercontent.com/xka119-cyber/news-bot/media/drafts/today_news/2026-12-02/0730/1/reel.mp4",
+    "cover_url": "https://raw.githubusercontent.com/xka119-cyber/news-bot/media/drafts/today_news/2026-12-02/0730/1/reel_cover.jpg",
+    "publish": {
+      "container_id": "17893270089512661"
+    },
+    "media_id": "18646124380052260",
+    "permalink": "https://www.instagram.com/reel/DgbEHybsD7W/",
+    "note": "",
+    "recovered": false
+  },
+  "status": "published",
+  "history": [
+    {
+      "status": "generated",
+      "at": "2026-12-01T21:04:13.409904+00:00",
+      "note": ""
+    },
+    {
+      "status": "approved",
+      "at": "2026-12-01T22:33:03.407148+00:00",
+      "note": "시간 초과 자동 승인"
+    },
+    {
+      "status": "published",
+      "at": "2026-12-01T22:33:03.407148+00:00",
+      "note": ""
+    }
+  ],
+  "telegram_message_id": 771,
+  "keyboard_message_id": 772,
+  "media_urls": [
+    "https://raw.githubusercontent.com/xka119-cyber/news-bot/media/drafts/today_news/2026-12-02/0730/1/card_1.jpg",
+    "https://raw.githubusercontent.com/xka119-cyber/news-bot/media/drafts/today_news/2026-12-02/0730/1/card_2.jpg",
+    "https://raw.githubusercontent.com/xka119-cyber/news-bot/media/drafts/today_news/2026-12-02/0730/1/card_3.jpg",
+    "https://raw.githubusercontent.com/xka119-cyber/news-bot/media/drafts/today_news/2026-12-02/0730/1/card_4.jpg"
+  ],
+  "publish": {
+    "container_id": "17893270056512661",
+    "recovered": true
+  },
+  "media_id": "18119519264098180",
+  "permalink": "https://www.instagram.com/p/DgbD-DwAHs9/"
+}

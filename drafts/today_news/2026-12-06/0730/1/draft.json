@@ -1,0 +1,164 @@
+{
+  "id": "today_news/20261206-0730-1",
+  "account": "today_news",
+  "slot": "2026-12-06T07:30:00+09:00",
+  "slot_label": "12월 6일(일) 07:30",
+  "number": 1,
+  "format": "carousel",
+  "draft": {
+    "category": "동물",
+    "cover_title": "개미 무리 무게, 새·포유류 넘을 수도?",
+    "cover_sub": "지구 곳곳에 사는 개미의 놀라운 사실",
+    "points": [
+      {
+        "title": "개미는 어디에나 살아요",
+        "lines": [
+          "개미는 남극과 일부 외딴 섬을 빼고 거의 어디에나 살아요.",
+          "22,000종 중 13,800종 넘게 기록되어 있어요.",
+          "습한 열대 생태계에서 특히 잘 살아요."
+        ]
+      },
+      {
+        "title": "전체 무게가 엄청나요",
+        "lines": [
+          "개미 전체 무게가 야생 새와 포유류를 넘을 수도 있어요.",
+          "여왕개미, 일개미, 병정개미가 역할을 나눠 일해요.",
+          "개미들이 집단을 위해 함께 움직이기 때문이에요."
+        ]
+      }
+    ],
+    "why_it_matters": "개미는 땅 위 거의 모든 곳에 살고, 그 무리 전체 무게는 새와 포유류를 넘을 수도 있어요.",
+    "caption_intro": "개미 무리의 무게가 새와 포유류보다 클 수도 있다면 믿으시겠어요?",
+    "hashtags": [
+      "#개미",
+      "#곤충상식"
+    ],
+    "reel": {
+      "hook": [
+        "개미",
+        "숨은 무게가 엄청나요"
+      ],
+      "beats": [
+        "개미는 거의 모든 땅에 살아요",
+        "13,800종 넘게 기록됐어요",
+        "집단이 하나처럼 움직여요"
+      ],
+      "takeaway": "개미 무리는 하나의 생명체처럼 움직여요",
+      "scenes": [
+        {
+          "say": "개미는 남극 빼면 거의 어디에나 살아요.",
+          "caption": [
+            "개미는",
+            "남극 빼고 어디든"
+          ],
+          "search": "ants"
+        },
+        {
+          "say": "13,800종 넘는 개미 종이 기록됐어요.",
+          "caption": [
+            "13,800종 넘게",
+            "기록됐어요"
+          ],
+          "search": "ants group"
+        },
+        {
+          "say": "개미 무리는 하나의 생명체처럼 함께 움직여요.",
+          "caption": [
+            "하나의 생명체처럼",
+            "함께 움직여요"
+          ],
+          "search": "ants group"
+        },
+        {
+          "say": "개미 전체 무게는 새와 포유류를 넘을 수 있어요.",
+          "caption": [
+            "전체 무게가",
+            "새·포유류 넘을 수도"
+          ],
+          "search": "ants close"
+        }
+      ]
+    },
+    "source_name": "위키백과",
+    "source_url": "https://en.wikipedia.org/wiki/Ant",
+    "source_title": "개미",
+    "clip_hint": "ants",
+    "focus": "fun_fact"
+  },
+  "caption": "개미 무리 무게, 새·포유류 넘을 수도?\n개미 무리의 무게가 새와 포유류보다 클 수도 있다면 믿으시겠어요?\n\n✔ 개미는 어디에나 살아요\n✔ 전체 무게가 엄청나요\n💡 개미는 땅 위 거의 모든 곳에 살고, 그 무리 전체 무게는 새와 포유류를 넘을 수도 있어요.\n\n📌 저장해 두면 나중에 다시 볼 수 있어요. 궁금해할 친구에게도 보내 주세요.\n\n출처: 위키백과\nAI의 도움을 받아 요약했어요.\n\n#개미 #곤충상식 #신기한사실 #동물상식 #알쓸신잡",
+  "warnings": [
+    "릴스 4번 장면 읽는 문장 27자 (최대 26자)"
+  ],
+  "cards": [
+    "card_1.jpg",
+    "card_2.jpg",
+    "card_3.jpg",
+    "card_4.jpg"
+  ],
+  "cost_usd": 0.0059275000000000005,
+  "reel": {
+    "status": "published",
+    "video": "reel.mp4",
+    "cover": "reel_cover.jpg",
+    "style": "v3",
+    "clips": [
+      {
+        "id": 152054,
+        "url": "https://cdn.pixabay.com/video/2023/02/24/152054-802166731_tiny.mp4",
+        "page": "https://pixabay.com/videos/id-152054/",
+        "start": 2.55,
+        "match": "full"
+      },
+      {
+        "id": 111394,
+        "url": "https://cdn.pixabay.com/video/2022/03/20/111394-690743292_medium.mp4",
+        "page": "https://pixabay.com/videos/id-111394/",
+        "start": 7.5,
+        "match": "full"
+      },
+      {
+        "id": 156635,
+        "url": "https://cdn.pixabay.com/video/2023/03/29/156635-813004246_medium.mp4",
+        "page": "https://pixabay.com/videos/id-156635/",
+        "start": 1.2,
+        "match": "full"
+      },
+      {
+        "id": 35564,
+        "url": "https://cdn.pixabay.com/video/2020/04/09/35564-406021916_tiny.mp4",
+        "page": "https://pixabay.com/videos/id-35564/",
+        "start": 3.3,
+        "match": "full"
+      }
+    ],
+    "video_url": "https://raw.githubusercontent.com/xka119-cyber/news-bot/media/drafts/today_news/2026-12-06/0730/1/reel.mp4",
+    "cover_url": "https://raw.githubusercontent.com/xka119-cyber/news-bot/media/drafts/today_news/2026-12-06/0730/1/reel_cover.jpg",
+    "publish": {
+      "container_id": "17894318415512661"
+    },
+    "media_id": "17979378786189876",
+    "permalink": "https://www.instagram.com/reel/DglXGSGN7EO/",
+    "note": "",
+    "recovered": false
+  },
+  "status": "published",
+  "history": [
+    {
+      "status": "generated",
+      "at": "2026-12-05T21:02:08.828201+00:00",
+      "note": ""
+    },
+    {
+      "status": "approved",
+      "at": "2026-12-05T22:32:24.550443+00:00",
+      "note": "시간 초과 자동 승인"
+    },
+    {
+      "status": "published",
+      "at": "2026-12-05T22:32:24.550443+00:00",
+      "note": "카드뉴스 없이 릴스만"
+    }
+  ],
+  "telegram_message_id": 837,
+  "keyboard_message_id": 838
+}

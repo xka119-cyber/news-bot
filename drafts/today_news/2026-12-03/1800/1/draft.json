@@ -1,0 +1,160 @@
+{
+  "id": "today_news/20261203-1800-1",
+  "account": "today_news",
+  "slot": "2026-12-03T18:00:00+09:00",
+  "slot_label": "12월 3일(목) 18:00",
+  "number": 1,
+  "format": "carousel",
+  "draft": {
+    "category": "동물",
+    "cover_title": "돌고래는 물속에서 시속 29km",
+    "cover_sub": "잠깐이지만 9m를 뛰어오르기도 해요",
+    "points": [
+      {
+        "title": "빠른 수영 실력",
+        "lines": [
+          "일부 돌고래는 잠깐 시속 29km로 달릴 수 있어요.",
+          "물 위로 9m를 뛰어오르는 능력도 있어요."
+        ]
+      },
+      {
+        "title": "몸이 빠른 이유",
+        "lines": [
+          "돌고래 몸은 물고기처럼 매끈하게 생겼어요.",
+          "꼬리가 가로로 펼쳐져 물을 세게 밀어내요."
+        ]
+      }
+    ],
+    "why_it_matters": "돌고래는 매끈한 몸과 넓은 꼬리 덕분에 물속에서 빠르게 움직여요.",
+    "caption_intro": "돌고래는 물속에서 얼마나 빠를까요? 잠깐 시속 29km까지 달려요.",
+    "hashtags": [
+      "#돌고래",
+      "#동물상식"
+    ],
+    "reel": {
+      "hook": [
+        "돌고래",
+        "잠깐 시속 29km"
+      ],
+      "beats": [
+        "돌고래는 잠깐 빠르게 달려요",
+        "시속 29km로 달리고 9m를 뛰어요",
+        "몸이 매끈해서 물에서 빨라요"
+      ],
+      "takeaway": "돌고래는 물속에서 빠르게 움직여요",
+      "scenes": [
+        {
+          "say": "돌고래는 잠깐 시속 29킬로미터로 달려요.",
+          "caption": [
+            "돌고래는",
+            "시속 29km"
+          ],
+          "search": "dolphin swimming"
+        },
+        {
+          "say": "물 위로 9미터를 뛰어오를 수도 있어요.",
+          "caption": [
+            "물 위로 9m 점프",
+            "뛰어오를 수 있어요"
+          ],
+          "search": "dolphin jumping"
+        },
+        {
+          "say": "몸이 매끈해서 물에서 빠르게 움직여요.",
+          "caption": [
+            "몸이 매끈해요",
+            "물속에서 빨라요"
+          ],
+          "search": "dolphin close"
+        },
+        {
+          "say": "돌고래는 빠르게 움직이는 물고기도 잡아요.",
+          "caption": [
+            "빠른 물고기도",
+            "잡아먹어요"
+          ],
+          "search": "dolphin group water"
+        }
+      ]
+    },
+    "source_name": "위키백과",
+    "source_url": "https://en.wikipedia.org/wiki/Dolphin",
+    "source_title": "돌고래",
+    "clip_hint": "dolphin",
+    "focus": "fun_fact"
+  },
+  "caption": "돌고래는 물속에서 시속 29km\n돌고래는 물속에서 얼마나 빠를까요? 잠깐 시속 29km까지 달려요.\n\n✔ 빠른 수영 실력\n✔ 몸이 빠른 이유\n💡 돌고래는 매끈한 몸과 넓은 꼬리 덕분에 물속에서 빠르게 움직여요.\n\n📌 저장해 두면 나중에 다시 볼 수 있어요. 궁금해할 친구에게도 보내 주세요.\n\n출처: 위키백과\nAI의 도움을 받아 요약했어요.\n\n#돌고래 #동물상식 #신기한사실 #알쓸신잡 #상식",
+  "warnings": [],
+  "cards": [
+    "card_1.jpg",
+    "card_2.jpg",
+    "card_3.jpg",
+    "card_4.jpg"
+  ],
+  "cost_usd": 0.003238,
+  "reel": {
+    "status": "published",
+    "video": "reel.mp4",
+    "cover": "reel_cover.jpg",
+    "style": "v3",
+    "clips": [
+      {
+        "id": 378772,
+        "url": "https://cdn.pixabay.com/video/2026/09/25/378772_tiny.mp4",
+        "page": "https://pixabay.com/videos/id-378772/",
+        "start": 4.35,
+        "match": "full"
+      },
+      {
+        "id": 375458,
+        "url": "https://cdn.pixabay.com/video/2026/09/10/375458_medium.mp4",
+        "page": "https://pixabay.com/videos/id-375458/",
+        "start": 1.65,
+        "match": "full"
+      },
+      {
+        "id": 30968,
+        "url": "https://cdn.pixabay.com/video/2020/01/06/30968-384234019_medium.mp4",
+        "page": "https://pixabay.com/videos/id-30968/",
+        "start": 1.65,
+        "match": "partial"
+      },
+      {
+        "id": 372241,
+        "url": "https://cdn.pixabay.com/video/2026/08/23/372241_tiny.mp4",
+        "page": "https://pixabay.com/videos/id-372241/",
+        "start": 3.75,
+        "match": "full"
+      }
+    ],
+    "video_url": "https://raw.githubusercontent.com/xka119-cyber/news-bot/media/drafts/today_news/2026-12-03/1800/1/reel.mp4",
+    "cover_url": "https://raw.githubusercontent.com/xka119-cyber/news-bot/media/drafts/today_news/2026-12-03/1800/1/reel_cover.jpg",
+    "publish": {
+      "container_id": "17893636329512661"
+    },
+    "media_id": "18028953569927866",
+    "permalink": "https://www.instagram.com/reel/Dgew22FsWlV/",
+    "note": "",
+    "recovered": false
+  },
+  "status": "published",
+  "history": [
+    {
+      "status": "generated",
+      "at": "2026-12-03T07:32:18.316680+00:00",
+      "note": ""
+    },
+    {
+      "status": "approved",
+      "at": "2026-12-03T09:01:54.090303+00:00",
+      "note": "시간 초과 자동 승인"
+    },
+    {
+      "status": "published",
+      "at": "2026-12-03T09:01:54.090303+00:00",
+      "note": "카드뉴스 없이 릴스만"
+    }
+  ],
+  "telegram_message_id": 797,
+  "keyboard_message_id": 798
+}

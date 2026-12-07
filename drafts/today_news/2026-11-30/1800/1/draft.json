@@ -1,0 +1,172 @@
+{
+  "id": "today_news/20261130-1800-1",
+  "account": "today_news",
+  "slot": "2026-11-30T18:00:00+09:00",
+  "slot_label": "11월 30일(월) 18:00",
+  "number": 1,
+  "format": "carousel",
+  "draft": {
+    "category": "생활",
+    "cover_title": "전세 일찍 끝났다면 보험료 확인",
+    "cover_sub": "남은 보증보험료, 잊지 말고 돌려받으세요",
+    "points": [
+      {
+        "title": "무엇이 바뀌나",
+        "lines": [
+          "전세계약이 일찍 끝나면 보증보험료가 남아요.",
+          "소비자 안내가 강화돼 찾아가라고 알리고 있어요."
+        ]
+      },
+      {
+        "title": "어떤 경우인가",
+        "lines": [
+          "보증 대상이 되는 계약이 효력을 잃으면 해당돼요.",
+          "남은 보험료를 잊지 않고 찾아가는 게 핵심이에요."
+        ]
+      }
+    ],
+    "why_it_matters": "전세가 일찍 끝났다면 남은 보증보험료가 있을 수 있어요. 해당되는지 확인해 찾아가 보세요.",
+    "caption_intro": "보증보험료, 전세 일찍 끝나도 돌려받을 수 있나요?",
+    "hashtags": [
+      "#보증보험료",
+      "#전세보증보험",
+      "#전세계약"
+    ],
+    "reel": {
+      "hook": [
+        "전세 일찍 끝났는데",
+        "보험료 못 찾았죠?"
+      ],
+      "beats": [
+        "전세계약이 일찍 끝나면",
+        "남은 보증보험료가 생겨요",
+        "잊지 말고 찾아가라고 안내"
+      ],
+      "takeaway": "계약 끝나면 남은 보험료부터 확인",
+      "scenes": [
+        {
+          "say": "전세 일찍 끝났다면 돈 돌려받을 수 있어요.",
+          "caption": [
+            "전세 일찍 끝났다면",
+            "남은 보험료 돌려받기"
+          ],
+          "search": "apartment buildings"
+        },
+        {
+          "say": "보증 대상 계약이 끝나면 남은 보험료가 생겨요.",
+          "caption": [
+            "계약 끝나면",
+            "남은 보험료 생김"
+          ],
+          "search": "apartment interior"
+        },
+        {
+          "say": "잊기 쉬운데 소비자 안내도 강화됐어요.",
+          "caption": [
+            "잊기 쉬운 보험료",
+            "안내도 강화"
+          ],
+          "search": "woman smartphone"
+        },
+        {
+          "say": "계약 끝나면 남은 보험료 꼭 확인하세요.",
+          "caption": [
+            "계약 끝나면",
+            "남은 보험료 확인"
+          ],
+          "search": "money coins"
+        }
+      ]
+    },
+    "source_name": "연합뉴스",
+    "source_url": "https://www.yna.co.kr/view/AKR20261130078300002",
+    "source_title": "전세계약 일찍 끝났다면…\"남은 보증보험료 돌려받으세요\"",
+    "focus": "money_action"
+  },
+  "caption": "전세 일찍 끝났다면 보험료 확인\n보증보험료, 전세 일찍 끝나도 돌려받을 수 있나요?\n\n✔ 무엇이 바뀌나\n✔ 어떤 경우인가\n💡 전세가 일찍 끝났다면 남은 보증보험료가 있을 수 있어요. 해당되는지 확인해 찾아가 보세요.\n\n📌 저장해 두면 나중에 다시 볼 수 있어요. 궁금해할 친구에게도 보내 주세요.\n\n출처: 연합뉴스\nAI의 도움을 받아 요약했어요.\n\n#보증보험료 #전세보증보험 #전세계약 #3분뉴스 #오늘의뉴스",
+  "warnings": [],
+  "cards": [
+    "card_1.jpg",
+    "card_2.jpg",
+    "card_3.jpg",
+    "card_4.jpg"
+  ],
+  "cost_usd": 0.0032428,
+  "reel": {
+    "status": "published",
+    "video": "reel.mp4",
+    "cover": "reel_cover.jpg",
+    "style": "v3",
+    "clips": [
+      {
+        "id": 61193,
+        "url": "https://cdn.pixabay.com/video/2021/01/05/61193-497862950_tiny.mp4",
+        "page": "https://pixabay.com/videos/id-61193/",
+        "start": 1.95,
+        "match": "full"
+      },
+      {
+        "id": 268447,
+        "url": "https://cdn.pixabay.com/video/2025/03/29/268447_tiny.mp4",
+        "page": "https://pixabay.com/videos/id-268447/",
+        "start": 5.4,
+        "match": "full"
+      },
+      {
+        "id": 211636,
+        "url": "https://cdn.pixabay.com/video/2024/05/12/211636_medium.mp4",
+        "page": "https://pixabay.com/videos/id-211636/",
+        "start": 1.5,
+        "match": "full"
+      },
+      {
+        "id": 93550,
+        "url": "https://cdn.pixabay.com/video/2021/10/27/93550-640240281_tiny.mp4",
+        "page": "https://pixabay.com/videos/id-93550/",
+        "start": 1.35,
+        "match": "full"
+      }
+    ],
+    "video_url": "https://raw.githubusercontent.com/xka119-cyber/news-bot/media/drafts/today_news/2026-11-30/1800/1/reel.mp4",
+    "cover_url": "https://raw.githubusercontent.com/xka119-cyber/news-bot/media/drafts/today_news/2026-11-30/1800/1/reel_cover.jpg",
+    "publish": {
+      "container_id": "17892851343512661"
+    },
+    "media_id": "17956875705325461",
+    "permalink": "https://www.instagram.com/reel/DgXCZEUiRHc/",
+    "note": "",
+    "recovered": false
+  },
+  "status": "published",
+  "history": [
+    {
+      "status": "generated",
+      "at": "2026-11-30T07:51:41.620729+00:00",
+      "note": ""
+    },
+    {
+      "status": "approved",
+      "at": "2026-11-30T09:01:40.363286+00:00",
+      "note": "시간 초과 자동 승인"
+    },
+    {
+      "status": "published",
+      "at": "2026-11-30T09:01:40.363286+00:00",
+      "note": ""
+    }
+  ],
+  "telegram_message_id": 737,
+  "keyboard_message_id": 738,
+  "media_urls": [
+    "https://raw.githubusercontent.com/xka119-cyber/news-bot/media/drafts/today_news/2026-11-30/1800/1/card_1.jpg",
+    "https://raw.githubusercontent.com/xka119-cyber/news-bot/media/drafts/today_news/2026-11-30/1800/1/card_2.jpg",
+    "https://raw.githubusercontent.com/xka119-cyber/news-bot/media/drafts/today_news/2026-11-30/1800/1/card_3.jpg",
+    "https://raw.githubusercontent.com/xka119-cyber/news-bot/media/drafts/today_news/2026-11-30/1800/1/card_4.jpg"
+  ],
+  "publish": {
+    "container_id": "17892851157512661",
+    "recovered": true
+  },
+  "media_id": "18436264552147630",
+  "permalink": "https://www.instagram.com/p/DgXCTkBDajD/"
+}

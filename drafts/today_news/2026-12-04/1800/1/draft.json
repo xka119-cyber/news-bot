@@ -1,0 +1,162 @@
+{
+  "id": "today_news/20261204-1800-1",
+  "account": "today_news",
+  "slot": "2026-12-04T18:00:00+09:00",
+  "slot_label": "12월 4일(금) 18:00",
+  "number": 1,
+  "format": "carousel",
+  "draft": {
+    "category": "자연",
+    "cover_title": "번개 칠 때 공기는 30,000°C",
+    "cover_sub": "번쩍하는 순간 생기는 놀라운 열기",
+    "points": [
+      {
+        "title": "공기가 순식간에 뜨거워져요",
+        "lines": [
+          "번개가 치면 주변 공기가 30,000°C까지 뜨거워져요.",
+          "뜨거운 기체가 갑자기 압력을 키워 천둥소리가 나요.",
+          "그 순간 빛이 번쩍이는 것도 같은 현상이에요."
+        ]
+      },
+      {
+        "title": "왜 이렇게 뜨거울까요?",
+        "lines": [
+          "번개는 대기 속 두 전하 영역이 순식간에 방전되는 현상이에요.",
+          "그 짧은 순간 엄청난 에너지가 한꺼번에 풀려요.",
+          "그래서 빛, 열, 소리가 함께 생기는 거예요."
+        ]
+      }
+    ],
+    "why_it_matters": "번개는 순간적으로 공기를 30,000°C까지 달궈요. 빛과 천둥도 바로 그 열과 압력에서 나와요.",
+    "caption_intro": "번개는 얼마나 뜨거운지 궁금하지 않나요?",
+    "hashtags": [
+      "#번개",
+      "#자연상식"
+    ],
+    "reel": {
+      "hook": [
+        "번개",
+        "공기 30,000°C"
+      ],
+      "beats": [
+        "번개는 공기를 순식간에 달궈요",
+        "공기 온도 30,000°C까지 올라요",
+        "열기가 팽창해 천둥소리가 나요"
+      ],
+      "takeaway": "번개는 공기를 30,000°C까지 달궈요",
+      "scenes": [
+        {
+          "say": "번개는 공기를 약 30,000도까지 달궈요.",
+          "caption": [
+            "번개는",
+            "공기 30,000도"
+          ],
+          "search": "lightning night"
+        },
+        {
+          "say": "번개 한 번에 엄청난 에너지가 짧게 풀려요.",
+          "caption": [
+            "에너지가 짧게",
+            "순간에 풀려요"
+          ],
+          "search": "lightning close"
+        },
+        {
+          "say": "그래서 빛이 번쩍이고 천둥소리도 함께 나요.",
+          "caption": [
+            "빛과 천둥",
+            "함께 생겨요"
+          ],
+          "search": "lightning water"
+        },
+        {
+          "say": "이 모든 일이 아주 짧은 순간에 일어나요.",
+          "caption": [
+            "짧은 순간에",
+            "모두 일어나요"
+          ],
+          "search": "lightning"
+        }
+      ]
+    },
+    "source_name": "위키백과",
+    "source_url": "https://en.wikipedia.org/wiki/Lightning",
+    "source_title": "번개",
+    "clip_hint": "lightning",
+    "focus": "fun_fact"
+  },
+  "caption": "번개 칠 때 공기는 30,000°C\n번개는 얼마나 뜨거운지 궁금하지 않나요?\n\n✔ 공기가 순식간에 뜨거워져요\n✔ 왜 이렇게 뜨거울까요?\n💡 번개는 순간적으로 공기를 30,000°C까지 달궈요. 빛과 천둥도 바로 그 열과 압력에서 나와요.\n\n📌 저장해 두면 나중에 다시 볼 수 있어요. 궁금해할 친구에게도 보내 주세요.\n\n출처: 위키백과\nAI의 도움을 받아 요약했어요.\n\n#번개 #자연상식 #신기한사실 #동물상식 #알쓸신잡",
+  "warnings": [],
+  "cards": [
+    "card_1.jpg",
+    "card_2.jpg",
+    "card_3.jpg",
+    "card_4.jpg"
+  ],
+  "cost_usd": 0.0039281,
+  "reel": {
+    "status": "published",
+    "video": "reel.mp4",
+    "cover": "reel_cover.jpg",
+    "style": "v3",
+    "clips": [
+      {
+        "id": 88492,
+        "url": "https://cdn.pixabay.com/video/2021/09/13/88492-606079592_medium.mp4",
+        "page": "https://pixabay.com/videos/id-88492/",
+        "start": 1.35,
+        "match": "full"
+      },
+      {
+        "id": 88491,
+        "url": "https://cdn.pixabay.com/video/2021/09/13/88491-606079589_medium.mp4",
+        "page": "https://pixabay.com/videos/id-88491/",
+        "start": 0.9,
+        "match": "partial"
+      },
+      {
+        "id": 283428,
+        "url": "https://cdn.pixabay.com/video/2025/06/03/283428_tiny.mp4",
+        "page": "https://pixabay.com/videos/id-283428/",
+        "start": 8.4,
+        "match": "full"
+      },
+      {
+        "id": 283737,
+        "url": "https://cdn.pixabay.com/video/2025/06/05/283737_tiny.mp4",
+        "page": "https://pixabay.com/videos/id-283737/",
+        "start": 7.95,
+        "match": "full"
+      }
+    ],
+    "video_url": "https://raw.githubusercontent.com/xka119-cyber/news-bot/media/drafts/today_news/2026-12-04/1800/1/reel.mp4",
+    "cover_url": "https://raw.githubusercontent.com/xka119-cyber/news-bot/media/drafts/today_news/2026-12-04/1800/1/reel_cover.jpg",
+    "publish": {
+      "container_id": "17893885977512661"
+    },
+    "media_id": "17924395071462694",
+    "permalink": "https://www.instagram.com/reel/DghVhkkyuIK/",
+    "note": "",
+    "recovered": false
+  },
+  "status": "published",
+  "history": [
+    {
+      "status": "generated",
+      "at": "2026-12-04T07:31:53.406074+00:00",
+      "note": ""
+    },
+    {
+      "status": "approved",
+      "at": "2026-12-04T09:01:57.221289+00:00",
+      "note": "시간 초과 자동 승인"
+    },
+    {
+      "status": "published",
+      "at": "2026-12-04T09:01:57.221289+00:00",
+      "note": "카드뉴스 없이 릴스만"
+    }
+  ],
+  "telegram_message_id": 813,
+  "keyboard_message_id": 814
+}

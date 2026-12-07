@@ -1,0 +1,172 @@
+{
+  "id": "today_news/20261201-1800-1",
+  "account": "today_news",
+  "slot": "2026-12-01T18:00:00+09:00",
+  "slot_label": "12월 1일(화) 18:00",
+  "number": 1,
+  "format": "carousel",
+  "draft": {
+    "category": "경제",
+    "cover_title": "못 찾은 퇴직연금 1710억",
+    "cover_sub": "과거 회사 퇴직연금, 온라인으로 찾아갈 수 있어요",
+    "points": [
+      {
+        "title": "무슨 일인가요",
+        "lines": [
+          "회사가 망해 주인을 못 찾은 퇴직연금이 있어요.",
+          "9월 말 기준 1710억3000만원이 남아 있어요."
+        ]
+      },
+      {
+        "title": "어떻게 찾나요",
+        "lines": [
+          "폐업이나 도산 뒤 아직 청구되지 않은 돈이에요.",
+          "온라인으로도 간편하게 청구할 수 있다고 해요."
+        ]
+      }
+    ],
+    "why_it_matters": "과거 다녔던 회사에서 받지 못한 퇴직연금이 있는지 확인해 보세요. 온라인 청구도 가능해요.",
+    "caption_intro": "퇴직연금, 과거 회사에서 못 받은 돈이 있을까요?",
+    "hashtags": [
+      "#퇴직연금",
+      "#미청구퇴직연금",
+      "#퇴직금조회"
+    ],
+    "reel": {
+      "hook": [
+        "예전 회사 퇴직연금",
+        "아직 안 찾았을 수도"
+      ],
+      "beats": [
+        "회사 폐업 후 못 찾은 돈",
+        "9월 말 기준 1710억3000만원",
+        "이달부터 안내 캠페인 시작"
+      ],
+      "takeaway": "과거 회사 퇴직연금, 온라인 확인",
+      "scenes": [
+        {
+          "say": "예전 회사 퇴직연금, 찾아가셨나요?",
+          "caption": [
+            "예전 회사 퇴직연금",
+            "찾아가셨나요?"
+          ],
+          "search": "office workers"
+        },
+        {
+          "say": "회사가 망하면서 주인 못 찾은 돈이 있어요.",
+          "caption": [
+            "회사 폐업 후",
+            "주인 못 찾은 돈"
+          ],
+          "search": "empty office building"
+        },
+        {
+          "say": "9월 말 기준 1710억 3000만 원이에요.",
+          "caption": [
+            "9월 말 기준",
+            "1710억3000만원"
+          ],
+          "search": "money coins"
+        },
+        {
+          "say": "이달부터 온라인으로 찾아볼 수 있어요.",
+          "caption": [
+            "온라인으로 청구",
+            "과거 회사부터 확인"
+          ],
+          "search": "woman smartphone"
+        }
+      ]
+    },
+    "source_name": "전자신문",
+    "source_url": "https://www.etnews.com/20261201000423",
+    "source_title": "망한 회사가 퇴직금 주겠나…“못 찾은 1710억, 폐업해도 온라인 수령”",
+    "focus": "money_action"
+  },
+  "caption": "못 찾은 퇴직연금 1710억\n퇴직연금, 과거 회사에서 못 받은 돈이 있을까요?\n\n✔ 무슨 일인가요\n✔ 어떻게 찾나요\n💡 과거 다녔던 회사에서 받지 못한 퇴직연금이 있는지 확인해 보세요. 온라인 청구도 가능해요.\n\n📌 저장해 두면 나중에 다시 볼 수 있어요. 궁금해할 친구에게도 보내 주세요.\n\n출처: 전자신문\nAI의 도움을 받아 요약했어요.\n\n#퇴직연금 #미청구퇴직연금 #퇴직금조회 #3분뉴스 #오늘의뉴스",
+  "warnings": [],
+  "cards": [
+    "card_1.jpg",
+    "card_2.jpg",
+    "card_3.jpg",
+    "card_4.jpg"
+  ],
+  "cost_usd": 0.0030447,
+  "reel": {
+    "status": "published",
+    "video": "reel.mp4",
+    "cover": "reel_cover.jpg",
+    "style": "v3",
+    "clips": [
+      {
+        "id": 12564,
+        "url": "https://cdn.pixabay.com/video/2017/10/22/12564-240358890_medium.mp4",
+        "page": "https://pixabay.com/videos/id-12564/",
+        "start": 3.3,
+        "match": "full"
+      },
+      {
+        "id": 93550,
+        "url": "https://cdn.pixabay.com/video/2021/10/27/93550-640240281_tiny.mp4",
+        "page": "https://pixabay.com/videos/id-93550/",
+        "start": 1.35,
+        "match": "full"
+      },
+      {
+        "id": 138315,
+        "url": "https://cdn.pixabay.com/video/2022/11/09/138315-769163810_medium.mp4",
+        "page": "https://pixabay.com/videos/id-138315/",
+        "start": 4.05,
+        "match": "full"
+      },
+      {
+        "id": 211636,
+        "url": "https://cdn.pixabay.com/video/2024/05/12/211636_medium.mp4",
+        "page": "https://pixabay.com/videos/id-211636/",
+        "start": 1.5,
+        "match": "full"
+      }
+    ],
+    "video_url": "https://raw.githubusercontent.com/xka119-cyber/news-bot/media/drafts/today_news/2026-12-01/1800/1/reel.mp4",
+    "cover_url": "https://raw.githubusercontent.com/xka119-cyber/news-bot/media/drafts/today_news/2026-12-01/1800/1/reel_cover.jpg",
+    "publish": {
+      "container_id": "17893111137512661"
+    },
+    "media_id": "17902680123680153",
+    "permalink": "https://www.instagram.com/reel/DgZnNk-SOwx/",
+    "note": "",
+    "recovered": false
+  },
+  "status": "published",
+  "history": [
+    {
+      "status": "generated",
+      "at": "2026-12-01T08:12:20.908789+00:00",
+      "note": ""
+    },
+    {
+      "status": "approved",
+      "at": "2026-12-01T09:01:48.058829+00:00",
+      "note": "시간 초과 자동 승인"
+    },
+    {
+      "status": "published",
+      "at": "2026-12-01T09:01:48.058829+00:00",
+      "note": ""
+    }
+  ],
+  "telegram_message_id": 762,
+  "keyboard_message_id": 763,
+  "media_urls": [
+    "https://raw.githubusercontent.com/xka119-cyber/news-bot/media/drafts/today_news/2026-12-01/1800/1/card_1.jpg",
+    "https://raw.githubusercontent.com/xka119-cyber/news-bot/media/drafts/today_news/2026-12-01/1800/1/card_2.jpg",
+    "https://raw.githubusercontent.com/xka119-cyber/news-bot/media/drafts/today_news/2026-12-01/1800/1/card_3.jpg",
+    "https://raw.githubusercontent.com/xka119-cyber/news-bot/media/drafts/today_news/2026-12-01/1800/1/card_4.jpg"
+  ],
+  "publish": {
+    "container_id": "17893111038512661",
+    "recovered": true
+  },
+  "media_id": "17989897628892021",
+  "permalink": "https://www.instagram.com/p/DgZnIXbEn_f/"
+}
