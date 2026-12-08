@@ -1,0 +1,144 @@
+{
+  "id": "today_news/20261208-1800-1",
+  "account": "today_news",
+  "slot": "2026-12-08T18:00:00+09:00",
+  "slot_label": "12월 8일(화) 18:00",
+  "number": 1,
+  "format": "carousel",
+  "draft": {
+    "category": "동물",
+    "cover_title": "팔이 잘려도 다시 자라는 불가사리",
+    "cover_sub": "위험하면 팔을 스스로 떼어내고 다시 키워요",
+    "points": [
+      {
+        "title": "팔이 잘려도 다시 자라요",
+        "lines": [
+          "불가사리는 팔을 잃어도 다시 자랄 수 있어요.",
+          "대부분의 종이 손상된 부분도 되살려요.",
+          "위험하면 팔을 스스로 떼어내 몸을 지켜요."
+        ]
+      },
+      {
+        "title": "1,900종이 살아요",
+        "lines": [
+          "불가사리는 약 1,900종이 있어요.",
+          "얕은 바다부터 6,000m 깊이까지 살아요.",
+          "따뜻한 바다부터 극지방까지 퍼져 있어요."
+        ]
+      }
+    ],
+    "why_it_matters": "불가사리는 팔을 잃어도 다시 자라고, 위험하면 스스로 팔을 떼어내 몸을 지켜요.",
+    "caption_intro": "불가사리는 팔이 잘려도 정말 다시 자랄까요?",
+    "hashtags": [
+      "#불가사리",
+      "#바다동물",
+      "#동물상식"
+    ],
+    "reel": {
+      "hook": [
+        "불가사리",
+        "팔이 잘려도 자라요"
+      ],
+      "beats": [
+        "잃은 팔이 다시 자라요",
+        "약 1,900종, 6,000m까지",
+        "팔을 떼어내 몸을 지켜요"
+      ],
+      "takeaway": "잘려도 다시 자라는 바다별이에요",
+      "scenes": [
+        {
+          "say": "불가사리는 팔을 잃어도 다시 자라요.",
+          "caption": [
+            "팔을 잃어도",
+            "다시 자라요"
+          ],
+          "search": "starfish underwater"
+        },
+        {
+          "say": "위험하면 팔을 스스로 떼어내요.",
+          "caption": [
+            "위험하면",
+            "팔을 떼어내요"
+          ],
+          "search": "starfish water"
+        },
+        {
+          "say": "약 1,900종이 바다 곳곳에 살아요.",
+          "caption": [
+            "약 1,900종",
+            "바다 곳곳"
+          ],
+          "search": "starfish close"
+        },
+        {
+          "say": "6,000m 깊이 바닥에도 살아요.",
+          "caption": [
+            "6,000m 깊이",
+            "바닥에도 살아요"
+          ],
+          "search": "starfish night"
+        }
+      ]
+    },
+    "source_name": "위키백과",
+    "source_url": "https://en.wikipedia.org/wiki/Starfish",
+    "source_title": "불가사리",
+    "clip_hint": "starfish",
+    "focus": "fun_fact"
+  },
+  "caption": "팔이 잘려도 다시 자라는 불가사리\n불가사리는 팔이 잘려도 정말 다시 자랄까요?\n\n✔ 팔이 잘려도 다시 자라요\n✔ 1,900종이 살아요\n💡 불가사리는 팔을 잃어도 다시 자라고, 위험하면 스스로 팔을 떼어내 몸을 지켜요.\n\n📌 저장해 두면 나중에 다시 볼 수 있어요. 궁금해할 친구에게도 보내 주세요.\n\n출처: 위키백과\nAI의 도움을 받아 요약했어요.\n\n#불가사리 #바다동물 #동물상식 #신기한사실 #알쓸신잡",
+  "warnings": [],
+  "cards": [
+    "card_1.jpg",
+    "card_2.jpg",
+    "card_3.jpg",
+    "card_4.jpg"
+  ],
+  "cost_usd": 0.0032035,
+  "reel": {
+    "status": "pending",
+    "video": "reel.mp4",
+    "cover": "reel_cover.jpg",
+    "style": "v3",
+    "clips": [
+      {
+        "id": 234721,
+        "url": "https://cdn.pixabay.com/video/2024/10/04/234721_tiny.mp4",
+        "page": "https://pixabay.com/videos/id-234721/",
+        "start": 8.85,
+        "match": "full"
+      },
+      {
+        "id": 350693,
+        "url": "https://cdn.pixabay.com/video/2026/05/05/350693_small.mp4",
+        "page": "https://pixabay.com/videos/id-350693/",
+        "start": 1.5,
+        "match": "full"
+      },
+      {
+        "id": 32140,
+        "url": "https://cdn.pixabay.com/video/2020/02/09/32140-390688083_medium.mp4",
+        "page": "https://pixabay.com/videos/id-32140/",
+        "start": 2.85,
+        "match": "full"
+      },
+      {
+        "id": 908,
+        "url": "https://cdn.pixabay.com/video/2015/10/08/908-141851680_medium.mp4",
+        "page": "https://pixabay.com/videos/id-908/",
+        "start": 11.55,
+        "match": "full"
+      }
+    ]
+  },
+  "status": "generated",
+  "history": [
+    {
+      "status": "generated",
+      "at": "2026-12-08T07:31:53.721610+00:00",
+      "note": ""
+    }
+  ],
+  "telegram_message_id": 877,
+  "keyboard_message_id": 878
+}
