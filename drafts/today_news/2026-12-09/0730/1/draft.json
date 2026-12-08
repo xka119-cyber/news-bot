@@ -1,0 +1,143 @@
+{
+  "id": "today_news/20261209-0730-1",
+  "account": "today_news",
+  "slot": "2026-12-09T07:30:00+09:00",
+  "slot_label": "12월 9일(수) 07:30",
+  "number": 1,
+  "format": "carousel",
+  "draft": {
+    "category": "동물",
+    "cover_title": "눈을 깜빡이지 못하는 도마뱀붙이",
+    "cover_sub": "눈꺼풀 없이 혀로 눈을 핥아 닦아요",
+    "points": [
+      {
+        "title": "밤에 잘 보는 눈",
+        "lines": [
+          "도마뱀붙이는 대부분 밤에 활동해요.",
+          "어두운 곳에서 색 감각이 사람 눈보다 350배 예민해요.",
+          "이 생활은 낮에 살던 조상에게서 진화했어요."
+        ]
+      },
+      {
+        "title": "눈을 혀로 핥아 닦아요",
+        "lines": [
+          "대부분의 도마뱀붙이는 눈꺼풀이 없어요.",
+          "눈 겉면은 얇고 투명한 막으로 덮여 있어요.",
+          "깜빡일 수 없어서 혀로 핥아 먼지와 때를 닦아요."
+        ]
+      }
+    ],
+    "why_it_matters": "도마뱀붙이는 눈을 깜빡일 수 없어서 혀로 닦고, 어두운 곳에서 잘 보도록 진화했어요.",
+    "caption_intro": "도마뱀붙이는 눈을 깜빡이지 않는데 어떻게 눈을 닦을까요?",
+    "hashtags": [
+      "#도마뱀붙이",
+      "#동물상식"
+    ],
+    "reel": {
+      "hook": [
+        "도마뱀붙이",
+        "눈꺼풀이 없어요"
+      ],
+      "beats": [
+        "대부분 눈꺼풀이 없어요",
+        "어두운 곳 색 감각 350배",
+        "혀로 핥아서 눈을 닦아요"
+      ],
+      "takeaway": "눈을 깜빡이지 못해 혀로 닦아요",
+      "scenes": [
+        {
+          "say": "대부분의 도마뱀붙이는 눈을 깜빡이지 못해요.",
+          "caption": [
+            "도마뱀붙이는",
+            "눈을 못 깜빡여요"
+          ],
+          "search": "gecko"
+        },
+        {
+          "say": "그래서 혀로 눈을 핥아 먼지와 때를 닦아요.",
+          "caption": [
+            "혀로 눈을 핥아요",
+            "먼지와 때를 닦아요"
+          ],
+          "search": "gecko water"
+        },
+        {
+          "say": "어두운 곳에서 색을 사람보다 350배 잘 봐요.",
+          "caption": [
+            "어두운 곳 색 감각",
+            "사람보다 350배"
+          ],
+          "search": "gecko night"
+        },
+        {
+          "say": "눈 닦기와 밤눈, 참 신기한 재주예요.",
+          "caption": [
+            "밤눈과 눈 닦기",
+            "신기한 재주예요"
+          ],
+          "search": "gecko close"
+        }
+      ]
+    },
+    "source_name": "위키백과",
+    "source_url": "https://en.wikipedia.org/wiki/Gecko",
+    "source_title": "도마뱀붙이",
+    "clip_hint": "gecko",
+    "focus": "fun_fact"
+  },
+  "caption": "눈을 깜빡이지 못하는 도마뱀붙이\n도마뱀붙이는 눈을 깜빡이지 않는데 어떻게 눈을 닦을까요?\n\n✔ 밤에 잘 보는 눈\n✔ 눈을 혀로 핥아 닦아요\n💡 도마뱀붙이는 눈을 깜빡일 수 없어서 혀로 닦고, 어두운 곳에서 잘 보도록 진화했어요.\n\n📌 저장해 두면 나중에 다시 볼 수 있어요. 궁금해할 친구에게도 보내 주세요.\n\n출처: 위키백과\nAI의 도움을 받아 요약했어요.\n\n#도마뱀붙이 #동물상식 #신기한사실 #알쓸신잡 #상식",
+  "warnings": [],
+  "cards": [
+    "card_1.jpg",
+    "card_2.jpg",
+    "card_3.jpg",
+    "card_4.jpg"
+  ],
+  "cost_usd": 0.0045007,
+  "reel": {
+    "status": "pending",
+    "video": "reel.mp4",
+    "cover": "reel_cover.jpg",
+    "style": "v3",
+    "clips": [
+      {
+        "id": 50041,
+        "url": "https://cdn.pixabay.com/video/2020/09/15/50041-459802303_tiny.mp4",
+        "page": "https://pixabay.com/videos/id-50041/",
+        "start": 3.6,
+        "match": "full"
+      },
+      {
+        "id": 263302,
+        "url": "https://cdn.pixabay.com/video/2025/03/08/263302_tiny.mp4",
+        "page": "https://pixabay.com/videos/id-263302/",
+        "start": 4.2,
+        "match": "partial"
+      },
+      {
+        "id": 72382,
+        "url": "https://cdn.pixabay.com/video/2021/04/27/72382-542491335_tiny.mp4",
+        "page": "https://pixabay.com/videos/id-72382/",
+        "start": 2.85,
+        "match": "partial"
+      },
+      {
+        "id": 25573,
+        "url": "https://cdn.pixabay.com/video/2019/07/27/25573-351374209_medium.mp4",
+        "page": "https://pixabay.com/videos/id-25573/",
+        "start": 1.05,
+        "match": "full"
+      }
+    ]
+  },
+  "status": "generated",
+  "history": [
+    {
+      "status": "generated",
+      "at": "2026-12-08T21:01:39.183726+00:00",
+      "note": ""
+    }
+  ],
+  "telegram_message_id": 885,
+  "keyboard_message_id": 886
+}
