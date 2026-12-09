@@ -1,0 +1,141 @@
+{
+  "id": "today_news/20261209-1800-1",
+  "account": "today_news",
+  "slot": "2026-12-09T18:00:00+09:00",
+  "slot_label": "12월 9일(수) 18:00",
+  "number": 1,
+  "format": "carousel",
+  "draft": {
+    "category": "동물",
+    "cover_title": "카멜레온의 두 눈은 따로 움직여요",
+    "cover_sub": "눈 두 개가 제각각 움직이는 이유",
+    "points": [
+      {
+        "title": "두 눈이 따로 움직여요",
+        "lines": [
+          "카멜레온은 두 눈을 따로따로 움직일 수 있어요.",
+          "두 눈이 각자 다른 방향을 볼 수 있어요."
+        ]
+      },
+      {
+        "title": "먹이 앞에선 눈이 모여요",
+        "lines": [
+          "먹이를 찾으면 두 눈이 앞을 향해 모여요.",
+          "두 눈으로 보는 입체 시야가 생겨요."
+        ]
+      }
+    ],
+    "why_it_matters": "카멜레온은 두 눈을 따로 써서 주변을 동시에 살펴요. 먹이를 잡을 때는 두 눈을 모아 입체로 봅니다.",
+    "caption_intro": "카멜레온은 왜 두 눈을 따로 움직일까요?",
+    "hashtags": [
+      "#카멜레온",
+      "#동물상식"
+    ],
+    "reel": {
+      "hook": [
+        "카멜레온",
+        "두 눈이 따로 움직여요"
+      ],
+      "beats": [
+        "① 두 눈이 따로 움직여요",
+        "② 두 눈이 각각 다른 장면을 봐요",
+        "③ 먹이 앞에선 두 눈이 모여요"
+      ],
+      "takeaway": "두 눈은 따로, 뇌는 두 장면을 분석해요",
+      "scenes": [
+        {
+          "say": "카멜레온은 두 눈을 따로 움직여요.",
+          "caption": [
+            "두 눈이",
+            "따로 움직여요"
+          ],
+          "search": "chameleon close"
+        },
+        {
+          "say": "눈마다 다른 장면을 뇌가 따로 분석해요.",
+          "caption": [
+            "뇌가 따로",
+            "장면을 분석해요"
+          ],
+          "search": "chameleon"
+        },
+        {
+          "say": "먹이를 발견하면 두 눈이 앞을 향해 모여요.",
+          "caption": [
+            "먹이를 보면",
+            "두 눈이 모여요"
+          ],
+          "search": "chameleon eating"
+        },
+        {
+          "say": "두 눈으로 주변을 동시에 살피는 셈이에요.",
+          "caption": [
+            "주변을 동시에",
+            "살펴요"
+          ],
+          "search": "chameleon baby"
+        }
+      ]
+    },
+    "source_name": "위키백과",
+    "source_url": "https://en.wikipedia.org/wiki/Chameleon",
+    "source_title": "카멜레온",
+    "clip_hint": "chameleon",
+    "focus": "fun_fact"
+  },
+  "caption": "카멜레온의 두 눈은 따로 움직여요\n카멜레온은 왜 두 눈을 따로 움직일까요?\n\n✔ 두 눈이 따로 움직여요\n✔ 먹이 앞에선 눈이 모여요\n💡 카멜레온은 두 눈을 따로 써서 주변을 동시에 살펴요. 먹이를 잡을 때는 두 눈을 모아 입체로 봅니다.\n\n📌 저장해 두면 나중에 다시 볼 수 있어요. 궁금해할 친구에게도 보내 주세요.\n\n출처: 위키백과\nAI의 도움을 받아 요약했어요.\n\n#카멜레온 #동물상식 #신기한사실 #알쓸신잡 #상식",
+  "warnings": [],
+  "cards": [
+    "card_1.jpg",
+    "card_2.jpg",
+    "card_3.jpg",
+    "card_4.jpg"
+  ],
+  "cost_usd": 0.0048342,
+  "reel": {
+    "status": "pending",
+    "video": "reel.mp4",
+    "cover": "reel_cover.jpg",
+    "style": "v3",
+    "clips": [
+      {
+        "id": 219153,
+        "url": "https://cdn.pixabay.com/video/2024/07/02/219153_tiny.mp4",
+        "page": "https://pixabay.com/videos/id-219153/",
+        "start": 1.05,
+        "match": "full"
+      },
+      {
+        "id": 72394,
+        "url": "https://cdn.pixabay.com/video/2021/04/27/72394-542491353_tiny.mp4",
+        "page": "https://pixabay.com/videos/id-72394/",
+        "start": 2.85,
+        "match": "full"
+      },
+      {
+        "id": 67502,
+        "url": "https://cdn.pixabay.com/video/2021/03/09/67502-522170679_tiny.mp4",
+        "page": "https://pixabay.com/videos/id-67502/",
+        "start": 4.8,
+        "match": "full"
+      },
+      {
+        "id": 2019,
+        "url": "https://cdn.pixabay.com/video/2016/01/30/2019-153661858_medium.mp4",
+        "page": "https://pixabay.com/videos/id-2019/",
+        "start": 3.3,
+        "match": "full"
+      }
+    ]
+  },
+  "status": "generated",
+  "history": [
+    {
+      "status": "generated",
+      "at": "2026-12-09T07:31:46.337499+00:00",
+      "note": ""
+    }
+  ],
+  "telegram_message_id": 893,
+  "keyboard_message_id": 894
+}
