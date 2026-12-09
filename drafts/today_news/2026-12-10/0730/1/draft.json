@@ -1,0 +1,143 @@
+{
+  "id": "today_news/20261210-0730-1",
+  "account": "today_news",
+  "slot": "2026-12-10T07:30:00+09:00",
+  "slot_label": "12월 10일(목) 07:30",
+  "number": 1,
+  "format": "carousel",
+  "draft": {
+    "category": "동물",
+    "cover_title": "거북은 땅에서 가장 오래 사는 동물이에요",
+    "cover_sub": "추정 255년을 산 거북도 있었대요",
+    "points": [
+      {
+        "title": "육지에서 가장 오래 살아요",
+        "lines": [
+          "거북은 땅에 사는 동물 가운데 가장 오래 살아요.",
+          "갈라파고스 거북은 150년 넘게 산다고 알려졌어요."
+        ]
+      },
+      {
+        "title": "255년 산 거북도 있어요",
+        "lines": [
+          "어떤 거북은 추정 255년을 살았을지도 몰라요.",
+          "대부분의 거북은 80~150년을 살 수 있어요.",
+          "거북은 느리게 움직이고 등껍질이 단단해요."
+        ]
+      }
+    ],
+    "why_it_matters": "거북은 느리고 조용해 보여도 땅에서 가장 오래 사는 동물이에요.",
+    "caption_intro": "거북은 얼마나 오래 살 수 있을까요? 궁금하면 끝까지 보세요.",
+    "hashtags": [
+      "#거북",
+      "#동물상식",
+      "#신기한사실"
+    ],
+    "reel": {
+      "hook": [
+        "거북",
+        "육지 최장수 동물"
+      ],
+      "beats": [
+        "거북은 육지 최장수 동물이에요",
+        "갈라파고스 거북은 150년 넘게",
+        "느리게 움직이고 등껍질이 단단해요"
+      ],
+      "takeaway": "거북은 땅에서 가장 오래 사는 동물이에요",
+      "scenes": [
+        {
+          "say": "거북은 땅에서 가장 오래 사는 동물이에요.",
+          "caption": [
+            "거북은 땅에서",
+            "가장 오래 살아요"
+          ],
+          "search": "tortoise"
+        },
+        {
+          "say": "갈라파고스 거북은 150년 넘게 살아요.",
+          "caption": [
+            "갈라파고스 거북",
+            "150년 넘게 산대요"
+          ],
+          "search": "tortoise close"
+        },
+        {
+          "say": "어떤 거북은 255년을 살았을지도 몰라요.",
+          "caption": [
+            "추정 255년을",
+            "산 거북이 있대요"
+          ],
+          "search": "tortoise water"
+        },
+        {
+          "say": "거북은 느리지만 오래 버티는 동물이에요.",
+          "caption": [
+            "느리지만",
+            "오래 사는 동물"
+          ],
+          "search": "tortoise eating"
+        }
+      ]
+    },
+    "source_name": "위키백과",
+    "source_url": "https://en.wikipedia.org/wiki/Tortoise",
+    "source_title": "거북",
+    "clip_hint": "tortoise",
+    "focus": "fun_fact"
+  },
+  "caption": "거북은 땅에서 가장 오래 사는 동물이에요\n거북은 얼마나 오래 살 수 있을까요? 궁금하면 끝까지 보세요.\n\n✔ 육지에서 가장 오래 살아요\n✔ 255년 산 거북도 있어요\n💡 거북은 느리고 조용해 보여도 땅에서 가장 오래 사는 동물이에요.\n\n📌 저장해 두면 나중에 다시 볼 수 있어요. 궁금해할 친구에게도 보내 주세요.\n\n출처: 위키백과\nAI의 도움을 받아 요약했어요.\n\n#거북 #동물상식 #신기한사실 #알쓸신잡 #상식",
+  "warnings": [],
+  "cards": [
+    "card_1.jpg",
+    "card_2.jpg",
+    "card_3.jpg",
+    "card_4.jpg"
+  ],
+  "cost_usd": 0.0036847,
+  "reel": {
+    "status": "pending",
+    "video": "reel.mp4",
+    "cover": "reel_cover.jpg",
+    "style": "v3",
+    "clips": [
+      {
+        "id": 164820,
+        "url": "https://cdn.pixabay.com/video/2023/05/28/164820-831084971_tiny.mp4",
+        "page": "https://pixabay.com/videos/id-164820/",
+        "start": 1.5,
+        "match": "full"
+      },
+      {
+        "id": 90154,
+        "url": "https://cdn.pixabay.com/video/2021/09/29/90154-620258531_tiny.mp4",
+        "page": "https://pixabay.com/videos/id-90154/",
+        "start": 4.35,
+        "match": "full"
+      },
+      {
+        "id": 185711,
+        "url": "https://cdn.pixabay.com/video/2023/10/19/185711-876210645_medium.mp4",
+        "page": "https://pixabay.com/videos/id-185711/",
+        "start": 4.35,
+        "match": "full"
+      },
+      {
+        "id": 244754,
+        "url": "https://cdn.pixabay.com/video/2024/12/03/244754_small.mp4",
+        "page": "https://pixabay.com/videos/id-244754/",
+        "start": 4.5,
+        "match": "partial"
+      }
+    ]
+  },
+  "status": "generated",
+  "history": [
+    {
+      "status": "generated",
+      "at": "2026-12-09T21:07:48.514047+00:00",
+      "note": ""
+    }
+  ],
+  "telegram_message_id": 901,
+  "keyboard_message_id": 902
+}
