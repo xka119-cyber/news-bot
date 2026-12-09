@@ -128,12 +128,22 @@
       }
     ]
   },
-  "status": "generated",
+  "status": "published",
   "history": [
     {
       "status": "generated",
       "at": "2026-12-09T07:31:46.337499+00:00",
       "note": ""
+    },
+    {
+      "status": "approved",
+      "at": "2026-12-09T09:01:37.606831+00:00",
+      "note": "시간 초과 자동 승인"
+    },
+    {
+      "status": "published",
+      "at": "2026-12-09T09:01:37.606831+00:00",
+      "note": "카드뉴스 없이 릴스만"
     }
   ],
   "telegram_message_id": 893,
