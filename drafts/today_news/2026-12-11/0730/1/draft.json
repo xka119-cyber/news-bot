@@ -1,0 +1,143 @@
+{
+  "id": "today_news/20261211-0730-1",
+  "account": "today_news",
+  "slot": "2026-12-11T07:30:00+09:00",
+  "slot_label": "12월 11일(금) 07:30",
+  "number": 1,
+  "format": "carousel",
+  "draft": {
+    "category": "동물",
+    "cover_title": "날지 못해도 시속 55km로 달려요",
+    "cover_sub": "두 발 동물 중 땅에서 가장 빠른 새",
+    "points": [
+      {
+        "title": "땅에서 제일 빠른 두 발",
+        "lines": [
+          "타조는 날개가 있어도 날지 못하는 새예요.",
+          "그래도 오래 달릴 수 있고, 시속 55km예요.",
+          "잠깐은 시속 70km까지 올라가요."
+        ]
+      },
+      {
+        "title": "두 발 동물 최고 속도",
+        "lines": [
+          "목과 다리가 길고 생김새가 독특해요.",
+          "두 발로 달리는 동물 중 땅에서 가장 빨라요.",
+          "날지 못하는 새 중에서도 눈에 띄는 모습이에요."
+        ]
+      }
+    ],
+    "why_it_matters": "날지 못하는 타조는 두 발 동물 중 땅에서 가장 빠른 동물이에요.",
+    "caption_intro": "타조는 날지 못해도 시속 55km로 달린다는데, 믿으세요?",
+    "hashtags": [
+      "#타조",
+      "#동물상식"
+    ],
+    "reel": {
+      "hook": [
+        "타조",
+        "시속 55km로 달려요"
+      ],
+      "beats": [
+        "날지 못하는 새예요",
+        "시속 55km, 잠깐은 70km",
+        "긴 목과 다리가 특징이에요"
+      ],
+      "takeaway": "날지 못해도 땅에서 가장 빠른 두 발 동물",
+      "scenes": [
+        {
+          "say": "타조는 날지 못하는데도 땅에서 아주 빨라요.",
+          "caption": [
+            "날지 못해도",
+            "땅에서 아주 빨라요"
+          ],
+          "search": "ostrich"
+        },
+        {
+          "say": "시속 55km로 오래 달릴 수 있어요.",
+          "caption": [
+            "시속 55km로",
+            "오래 달려요"
+          ],
+          "search": "ostrich running"
+        },
+        {
+          "say": "잠깐은 시속 70km까지 낼 수 있어요.",
+          "caption": [
+            "잠깐은 시속 70km",
+            "두 발 동물 중 최고"
+          ],
+          "search": "ostrich group"
+        },
+        {
+          "say": "긴 목과 다리가 눈에 띄는 새예요.",
+          "caption": [
+            "긴 목과 다리",
+            "눈에 띄는 새"
+          ],
+          "search": "ostrich close"
+        }
+      ]
+    },
+    "source_name": "위키백과",
+    "source_url": "https://en.wikipedia.org/wiki/Common_ostrich",
+    "source_title": "타조",
+    "clip_hint": "ostrich",
+    "focus": "fun_fact"
+  },
+  "caption": "날지 못해도 시속 55km로 달려요\n타조는 날지 못해도 시속 55km로 달린다는데, 믿으세요?\n\n✔ 땅에서 제일 빠른 두 발\n✔ 두 발 동물 최고 속도\n💡 날지 못하는 타조는 두 발 동물 중 땅에서 가장 빠른 동물이에요.\n\n📌 저장해 두면 나중에 다시 볼 수 있어요. 궁금해할 친구에게도 보내 주세요.\n\n출처: 위키백과\nAI의 도움을 받아 요약했어요.\n\n#타조 #동물상식 #신기한사실 #알쓸신잡 #상식",
+  "warnings": [],
+  "cards": [
+    "card_1.jpg",
+    "card_2.jpg",
+    "card_3.jpg",
+    "card_4.jpg"
+  ],
+  "cost_usd": 0.0049731,
+  "reel": {
+    "status": "pending",
+    "video": "reel.mp4",
+    "cover": "reel_cover.jpg",
+    "style": "v3",
+    "clips": [
+      {
+        "id": 80296,
+        "url": "https://cdn.pixabay.com/video/2021/07/05/80296-572395692_tiny.mp4",
+        "page": "https://pixabay.com/videos/id-80296/",
+        "start": 1.5,
+        "match": "full"
+      },
+      {
+        "id": 245980,
+        "url": "https://cdn.pixabay.com/video/2024/12/10/245980_tiny.mp4",
+        "page": "https://pixabay.com/videos/id-245980/",
+        "start": 2.7,
+        "match": "full"
+      },
+      {
+        "id": 175029,
+        "url": "https://cdn.pixabay.com/video/2023/08/07/175029-852559052_medium.mp4",
+        "page": "https://pixabay.com/videos/id-175029/",
+        "start": 3.6,
+        "match": "full"
+      },
+      {
+        "id": 85716,
+        "url": "https://cdn.pixabay.com/video/2021/08/19/85716-591865301_tiny.mp4",
+        "page": "https://pixabay.com/videos/id-85716/",
+        "start": 1.65,
+        "match": "full"
+      }
+    ]
+  },
+  "status": "generated",
+  "history": [
+    {
+      "status": "generated",
+      "at": "2026-12-10T21:01:54.466074+00:00",
+      "note": ""
+    }
+  ],
+  "telegram_message_id": 917,
+  "keyboard_message_id": 918
+}
