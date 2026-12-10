@@ -1,0 +1,144 @@
+{
+  "id": "today_news/20261210-1800-1",
+  "account": "today_news",
+  "slot": "2026-12-10T18:00:00+09:00",
+  "slot_label": "12월 10일(목) 18:00",
+  "number": 1,
+  "format": "carousel",
+  "draft": {
+    "category": "동물",
+    "cover_title": "바다표범 몸무게 3,200킬로그램?",
+    "cover_sub": "같은 바다표범인데 크기 차이가 엄청나요",
+    "points": [
+      {
+        "title": "크기 차이가 커요",
+        "lines": [
+          "바다표범은 종류에 따라 크기가 아주 달라요.",
+          "작은 종은 1미터, 45킬로그램이에요.",
+          "큰 종은 5미터, 3,200킬로그램까지 자라요."
+        ]
+      },
+      {
+        "title": "몸이 물에 맞게 생겼어요",
+        "lines": [
+          "몸이 매끈해서 물속에서 잘 움직여요.",
+          "네 다리는 지느러미 모양으로 바뀌었어요."
+        ]
+      }
+    ],
+    "why_it_matters": "바다표범은 1미터에서 5미터까지, 45킬로그램에서 3,200킬로그램까지 다양해요.",
+    "caption_intro": "바다표범은 얼마나 클까요? 1미터짜리부터 5미터짜리까지 있어요.",
+    "hashtags": [
+      "#바다표범",
+      "#동물상식"
+    ],
+    "reel": {
+      "hook": [
+        "바다표범",
+        "3,200킬로그램까지"
+      ],
+      "beats": [
+        "바다표범은 종류가 많아요",
+        "작은 종 1미터, 큰 종 5미터",
+        "몸이 매끈해 물속을 잘 헤엄쳐요"
+      ],
+      "takeaway": "바다표범은 종마다 크기가 달라요",
+      "scenes": [
+        {
+          "say": "바다표범은 3,200킬로그램까지 자라요.",
+          "caption": [
+            "바다표범은",
+            "3,200킬로그램까지"
+          ],
+          "search": "seal animal water"
+        },
+        {
+          "say": "작은 종은 1미터, 큰 종은 5미터나 돼요.",
+          "caption": [
+            "작은 종은 1미터",
+            "큰 종은 5미터"
+          ],
+          "search": "seal animal close"
+        },
+        {
+          "say": "몸이 매끈하고 네 다리가 지느러미로 바뀌었어요.",
+          "caption": [
+            "다리가 지느러미로",
+            "물속에서 민첩해요"
+          ],
+          "search": "seal animal swimming"
+        },
+        {
+          "say": "같은 바다표범이어도 크기 차이가 정말 커요.",
+          "caption": [
+            "크기 차이가",
+            "정말 커요"
+          ],
+          "search": "seal animal group"
+        }
+      ]
+    },
+    "source_name": "위키백과",
+    "source_url": "https://en.wikipedia.org/wiki/Pinniped",
+    "source_title": "바다표범",
+    "clip_hint": "seal animal",
+    "focus": "fun_fact"
+  },
+  "caption": "바다표범 몸무게 3,200킬로그램?\n바다표범은 얼마나 클까요? 1미터짜리부터 5미터짜리까지 있어요.\n\n✔ 크기 차이가 커요\n✔ 몸이 물에 맞게 생겼어요\n💡 바다표범은 1미터에서 5미터까지, 45킬로그램에서 3,200킬로그램까지 다양해요.\n\n📌 저장해 두면 나중에 다시 볼 수 있어요. 궁금해할 친구에게도 보내 주세요.\n\n출처: 위키백과\nAI의 도움을 받아 요약했어요.\n\n#바다표범 #동물상식 #신기한사실 #알쓸신잡 #상식",
+  "warnings": [
+    "릴스 2번 장면: 'seal animal close'에 어울리는 영상을 찾지 못했어요(미리보기에서 확인)"
+  ],
+  "cards": [
+    "card_1.jpg",
+    "card_2.jpg",
+    "card_3.jpg",
+    "card_4.jpg"
+  ],
+  "cost_usd": 0.0044791,
+  "reel": {
+    "status": "pending",
+    "video": "reel.mp4",
+    "cover": "reel_cover.jpg",
+    "style": "v3",
+    "clips": [
+      {
+        "id": 171604,
+        "url": "https://cdn.pixabay.com/video/2023/07/15/171604-845611858_medium.mp4",
+        "page": "https://pixabay.com/videos/id-171604/",
+        "start": 8.1,
+        "match": "full"
+      },
+      {
+        "id": 81163,
+        "url": "https://cdn.pixabay.com/video/2021/07/12/81163-574760020_tiny.mp4",
+        "page": "https://pixabay.com/videos/id-81163/",
+        "start": 1.35,
+        "match": "full"
+      },
+      {
+        "id": 140080,
+        "url": "https://cdn.pixabay.com/video/2022/11/22/140080-774507849_medium.mp4",
+        "page": "https://pixabay.com/videos/id-140080/",
+        "start": 5.4,
+        "match": "full"
+      },
+      {
+        "id": 3344,
+        "url": "https://cdn.pixabay.com/video/2016/06/01/3344-169076045_medium.mp4",
+        "page": "https://pixabay.com/videos/id-3344/",
+        "start": 3.3,
+        "match": "full"
+      }
+    ]
+  },
+  "status": "generated",
+  "history": [
+    {
+      "status": "generated",
+      "at": "2026-12-10T07:32:14.205884+00:00",
+      "note": ""
+    }
+  ],
+  "telegram_message_id": 909,
+  "keyboard_message_id": 910
+}
