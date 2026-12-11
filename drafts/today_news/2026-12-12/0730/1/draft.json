@@ -1,0 +1,143 @@
+{
+  "id": "today_news/20261212-0730-1",
+  "account": "today_news",
+  "slot": "2026-12-12T07:30:00+09:00",
+  "slot_label": "12월 12일(토) 07:30",
+  "number": 1,
+  "format": "carousel",
+  "draft": {
+    "category": "동물",
+    "cover_title": "잠자리 애벌레는 물속에서 5년",
+    "cover_sub": "어른이 되면 며칠만 사는 것도 있어요",
+    "points": [
+      {
+        "title": "애벌레는 최대 5년",
+        "lines": [
+          "잠자리는 물속에서 자라는 애벌레 시기가 있어요.",
+          "이 시기가 최대 5년까지 이어질 수 있어요.",
+          "날개 달린 어른은 훨씬 짧게 살아요."
+        ]
+      },
+      {
+        "title": "어른은 대부분 5주 이하",
+        "lines": [
+          "어른 잠자리는 대부분 5주 이하로 살아요.",
+          "어떤 종은 며칠만 살기도 해요.",
+          "어른 시기는 최대 10주까지 가기도 해요."
+        ]
+      }
+    ],
+    "why_it_matters": "잠자리는 물속 애벌레로 몇 년을 보내고, 날개를 단 뒤에는 짧게 사는 종이 많아요.",
+    "caption_intro": "잠자리 애벌레는 물속에서 5년까지 산다는데 믿어지시나요?",
+    "hashtags": [
+      "#잠자리",
+      "#곤충상식"
+    ],
+    "reel": {
+      "hook": [
+        "잠자리",
+        "애벌레로 물속 5년"
+      ],
+      "beats": [
+        "애벌레 시기가 물속에 있어요",
+        "최대 5년, 어른은 대부분 5주 이하",
+        "어떤 어른은 며칠만 살아요"
+      ],
+      "takeaway": "물속 애벌레로 오래 사는 잠자리",
+      "scenes": [
+        {
+          "say": "잠자리 애벌레는 물속에서 최대 5년을 살아요.",
+          "caption": [
+            "잠자리 애벌레",
+            "물속에서 최대 5년"
+          ],
+          "search": "dragonfly water"
+        },
+        {
+          "say": "애벌레도 물속에서 먹이를 사냥하는 포식자예요.",
+          "caption": [
+            "물속 애벌레도",
+            "먹이를 사냥해요"
+          ],
+          "search": "dragonfly eating"
+        },
+        {
+          "say": "어른 시기는 대부분 5주 이하로 짧아요.",
+          "caption": [
+            "어른 시기는",
+            "대부분 5주 이하"
+          ],
+          "search": "dragonfly flying"
+        },
+        {
+          "say": "어떤 잠자리는 어른으로 며칠만 살기도 해요.",
+          "caption": [
+            "어떤 잠자리는",
+            "며칠만 살아요"
+          ],
+          "search": "dragonfly close"
+        }
+      ]
+    },
+    "source_name": "위키백과",
+    "source_url": "https://en.wikipedia.org/wiki/Dragonfly",
+    "source_title": "잠자리",
+    "clip_hint": "dragonfly",
+    "focus": "fun_fact"
+  },
+  "caption": "잠자리 애벌레는 물속에서 5년\n잠자리 애벌레는 물속에서 5년까지 산다는데 믿어지시나요?\n\n✔ 애벌레는 최대 5년\n✔ 어른은 대부분 5주 이하\n💡 잠자리는 물속 애벌레로 몇 년을 보내고, 날개를 단 뒤에는 짧게 사는 종이 많아요.\n\n📌 저장해 두면 나중에 다시 볼 수 있어요. 궁금해할 친구에게도 보내 주세요.\n\n출처: 위키백과\nAI의 도움을 받아 요약했어요.\n\n#잠자리 #곤충상식 #신기한사실 #동물상식 #알쓸신잡",
+  "warnings": [],
+  "cards": [
+    "card_1.jpg",
+    "card_2.jpg",
+    "card_3.jpg",
+    "card_4.jpg"
+  ],
+  "cost_usd": 0.003829,
+  "reel": {
+    "status": "pending",
+    "video": "reel.mp4",
+    "cover": "reel_cover.jpg",
+    "style": "v3",
+    "clips": [
+      {
+        "id": 209260,
+        "url": "https://cdn.pixabay.com/video/2024/04/24/209260_medium.mp4",
+        "page": "https://pixabay.com/videos/id-209260/",
+        "start": 4.5,
+        "match": "full"
+      },
+      {
+        "id": 380061,
+        "url": "https://cdn.pixabay.com/video/2026/10/01/380061_medium.mp4",
+        "page": "https://pixabay.com/videos/id-380061/",
+        "start": 1.8,
+        "match": "partial"
+      },
+      {
+        "id": 218098,
+        "url": "https://cdn.pixabay.com/video/2024/06/25/218098_tiny.mp4",
+        "page": "https://pixabay.com/videos/id-218098/",
+        "start": 4.05,
+        "match": "full"
+      },
+      {
+        "id": 270696,
+        "url": "https://cdn.pixabay.com/video/2025/04/07/270696_medium.mp4",
+        "page": "https://pixabay.com/videos/id-270696/",
+        "start": 4.8,
+        "match": "full"
+      }
+    ]
+  },
+  "status": "generated",
+  "history": [
+    {
+      "status": "generated",
+      "at": "2026-12-11T21:02:04.260498+00:00",
+      "note": ""
+    }
+  ],
+  "telegram_message_id": 933,
+  "keyboard_message_id": 934
+}
