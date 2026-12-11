@@ -1,0 +1,143 @@
+{
+  "id": "today_news/20261211-1800-1",
+  "account": "today_news",
+  "slot": "2026-12-11T18:00:00+09:00",
+  "slot_label": "12월 11일(금) 18:00",
+  "number": 1,
+  "format": "carousel",
+  "draft": {
+    "category": "동물",
+    "cover_title": "작은 벌새는 초당 날갯짓 99번",
+    "cover_sub": "벌새는 다 자란 새 중 가장 작은 새예요",
+    "points": [
+      {
+        "title": "날갯짓 속도가 놀라워요",
+        "lines": [
+          "작은 벌새는 초당 99번 날갯짓을 해요.",
+          "가장 큰 벌새는 초당 12번 날개를 쳐요.",
+          "날개 소리가 윙윙거려서 벌새라고 불려요."
+        ]
+      },
+      {
+        "title": "왜 이렇게 빨리 날까요?",
+        "lines": [
+          "벌새는 꽃 앞에 공중으로 멈춰 떠 있어요.",
+          "몸이 에너지를 쓰는 능력이 아주 뛰어나요.",
+          "긴 부리로 꽃꿀을 먹고 작은 곤충도 먹어요."
+        ]
+      }
+    ],
+    "why_it_matters": "벌새는 빠른 날갯짓과 뛰어난 에너지 능력 덕분에 공중에 멈춰 날 수 있어요.",
+    "caption_intro": "벌새는 어떻게 초당 99번이나 날갯짓을 할까요?",
+    "hashtags": [
+      "#벌새",
+      "#동물상식"
+    ],
+    "reel": {
+      "hook": [
+        "작은 벌새",
+        "초당 날갯짓 99번"
+      ],
+      "beats": [
+        "작은 벌새의 놀라운 날갯짓",
+        "작은 벌새는 초당 99번 날갯짓",
+        "꽃 위에 멈춰 떠서 꿀을 먹어요"
+      ],
+      "takeaway": "벌새는 날갯짓으로 공중에 멈춰 떠요",
+      "scenes": [
+        {
+          "say": "작은 벌새는 초당 날갯짓을 99번 해요.",
+          "caption": [
+            "작은 벌새는",
+            "초당 99번"
+          ],
+          "search": "hummingbird flying"
+        },
+        {
+          "say": "가장 큰 벌새는 초당 12번 날갯짓해요.",
+          "caption": [
+            "가장 큰 벌새는",
+            "초당 12번"
+          ],
+          "search": "hummingbird close"
+        },
+        {
+          "say": "꽃 앞에서 공중에 멈춰 떠서 꿀을 먹어요.",
+          "caption": [
+            "긴 부리로",
+            "꽃꿀을 먹어요"
+          ],
+          "search": "hummingbird flower"
+        },
+        {
+          "say": "몸은 작아도 에너지 쓰는 능력이 뛰어나요.",
+          "caption": [
+            "작은 몸에",
+            "능력이 뛰어나요"
+          ],
+          "search": "hummingbird close"
+        }
+      ]
+    },
+    "source_name": "위키백과",
+    "source_url": "https://en.wikipedia.org/wiki/Hummingbird",
+    "source_title": "벌새",
+    "clip_hint": "hummingbird",
+    "focus": "fun_fact"
+  },
+  "caption": "작은 벌새는 초당 날갯짓 99번\n벌새는 어떻게 초당 99번이나 날갯짓을 할까요?\n\n✔ 날갯짓 속도가 놀라워요\n✔ 왜 이렇게 빨리 날까요?\n💡 벌새는 빠른 날갯짓과 뛰어난 에너지 능력 덕분에 공중에 멈춰 날 수 있어요.\n\n📌 저장해 두면 나중에 다시 볼 수 있어요. 궁금해할 친구에게도 보내 주세요.\n\n출처: 위키백과\nAI의 도움을 받아 요약했어요.\n\n#벌새 #동물상식 #신기한사실 #알쓸신잡 #상식",
+  "warnings": [],
+  "cards": [
+    "card_1.jpg",
+    "card_2.jpg",
+    "card_3.jpg",
+    "card_4.jpg"
+  ],
+  "cost_usd": 0.0055739,
+  "reel": {
+    "status": "pending",
+    "video": "reel.mp4",
+    "cover": "reel_cover.jpg",
+    "style": "v3",
+    "clips": [
+      {
+        "id": 263434,
+        "url": "https://cdn.pixabay.com/video/2025/03/08/263434_tiny.mp4",
+        "page": "https://pixabay.com/videos/id-263434/",
+        "start": 1.05,
+        "match": "full"
+      },
+      {
+        "id": 132336,
+        "url": "https://cdn.pixabay.com/video/2022/09/23/132336-753186500_medium.mp4",
+        "page": "https://pixabay.com/videos/id-132336/",
+        "start": 11.4,
+        "match": "full"
+      },
+      {
+        "id": 263456,
+        "url": "https://cdn.pixabay.com/video/2025/03/08/263456_tiny.mp4",
+        "page": "https://pixabay.com/videos/id-263456/",
+        "start": 2.4,
+        "match": "full"
+      },
+      {
+        "id": 56128,
+        "url": "https://cdn.pixabay.com/video/2020/11/10/56128-478755466_medium.mp4",
+        "page": "https://pixabay.com/videos/id-56128/",
+        "start": 1.8,
+        "match": "full"
+      }
+    ]
+  },
+  "status": "generated",
+  "history": [
+    {
+      "status": "generated",
+      "at": "2026-12-11T07:32:07.813613+00:00",
+      "note": ""
+    }
+  ],
+  "telegram_message_id": 925,
+  "keyboard_message_id": 926
+}
