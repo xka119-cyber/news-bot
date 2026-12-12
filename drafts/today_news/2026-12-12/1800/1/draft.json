@@ -1,0 +1,141 @@
+{
+  "id": "today_news/20261212-1800-1",
+  "account": "today_news",
+  "slot": "2026-12-12T18:00:00+09:00",
+  "slot_label": "12월 12일(토) 18:00",
+  "number": 1,
+  "format": "carousel",
+  "draft": {
+    "category": "자연",
+    "cover_title": "무지개가 8시간 58분 동안 떠 있었다",
+    "cover_sub": "기네스가 기록한 가장 오래 간 무지개",
+    "points": [
+      {
+        "title": "기록에 남은 무지개",
+        "lines": [
+          "기네스 세계기록에 오른 무지개가 있어요.",
+          "대만 타이베이 양밍산에서 2017년에 관측됐어요.",
+          "그 무지개는 8시간 58분 동안 보였어요."
+        ]
+      },
+      {
+        "title": "왜 무지개가 생길까요",
+        "lines": [
+          "햇빛 무지개는 해의 반대편 하늘에 떠요.",
+          "빛이 물방울에서 꺾이고 반사되어 색이 나뉘어요."
+        ]
+      }
+    ],
+    "why_it_matters": "빛이 물방울에서 꺾이고 반사되어 생기는 무지개가 8시간 58분 간 떠 있었어요.",
+    "caption_intro": "무지개가 8시간 58분이나 떠 있었다는 기록, 믿으시나요?",
+    "hashtags": [
+      "#무지개",
+      "#자연상식"
+    ],
+    "reel": {
+      "hook": [
+        "무지개",
+        "8시간 58분 지속"
+      ],
+      "beats": [
+        "빛이 물방울에서 꺾여요",
+        "기록은 8시간 58분이에요",
+        "해 반대편 하늘에 떠요"
+      ],
+      "takeaway": "빛과 물방울이 만든 하늘의 색 띠예요",
+      "scenes": [
+        {
+          "say": "무지개가 8시간 58분이나 떠 있었대요.",
+          "caption": [
+            "무지개가",
+            "8시간 58분"
+          ],
+          "search": "rainbow"
+        },
+        {
+          "say": "기네스가 인정한 가장 오래 간 무지개예요.",
+          "caption": [
+            "기네스 기록",
+            "가장 오래 지속"
+          ],
+          "search": "rainbow water"
+        },
+        {
+          "say": "빛이 물방울 속에서 꺾이고 반사돼서 생겨요.",
+          "caption": [
+            "빛이 꺾이고",
+            "반사돼 생겨요"
+          ],
+          "search": "rainbow close"
+        },
+        {
+          "say": "햇빛 무지개는 해 반대편에 떠요.",
+          "caption": [
+            "해 반대편에 떠요"
+          ],
+          "search": "rainbow sky"
+        }
+      ]
+    },
+    "source_name": "위키백과",
+    "source_url": "https://en.wikipedia.org/wiki/Rainbow",
+    "source_title": "무지개",
+    "clip_hint": "rainbow",
+    "focus": "fun_fact"
+  },
+  "caption": "무지개가 8시간 58분 동안 떠 있었다\n무지개가 8시간 58분이나 떠 있었다는 기록, 믿으시나요?\n\n✔ 기록에 남은 무지개\n✔ 왜 무지개가 생길까요\n💡 빛이 물방울에서 꺾이고 반사되어 생기는 무지개가 8시간 58분 간 떠 있었어요.\n\n📌 저장해 두면 나중에 다시 볼 수 있어요. 궁금해할 친구에게도 보내 주세요.\n\n출처: 위키백과\nAI의 도움을 받아 요약했어요.\n\n#무지개 #자연상식 #신기한사실 #동물상식 #알쓸신잡",
+  "warnings": [],
+  "cards": [
+    "card_1.jpg",
+    "card_2.jpg",
+    "card_3.jpg",
+    "card_4.jpg"
+  ],
+  "cost_usd": 0.005571700000000001,
+  "reel": {
+    "status": "pending",
+    "video": "reel.mp4",
+    "cover": "reel_cover.jpg",
+    "style": "v3",
+    "clips": [
+      {
+        "id": 246856,
+        "url": "https://cdn.pixabay.com/video/2024/12/15/246856_tiny.mp4",
+        "page": "https://pixabay.com/videos/id-246856/",
+        "start": 4.5,
+        "match": "full"
+      },
+      {
+        "id": 21460,
+        "url": "https://cdn.pixabay.com/video/2019/02/16/21460-318172490_tiny.mp4",
+        "page": "https://pixabay.com/videos/id-21460/",
+        "start": 6.6,
+        "match": "full"
+      },
+      {
+        "id": 214818,
+        "url": "https://cdn.pixabay.com/video/2024/06/01/214818_medium.mp4",
+        "page": "https://pixabay.com/videos/id-214818/",
+        "start": 1.05,
+        "match": "full"
+      },
+      {
+        "id": 119423,
+        "url": "https://cdn.pixabay.com/video/2022/06/06/119423-717712199_medium.mp4",
+        "page": "https://pixabay.com/videos/id-119423/",
+        "start": 2.85,
+        "match": "full"
+      }
+    ]
+  },
+  "status": "generated",
+  "history": [
+    {
+      "status": "generated",
+      "at": "2026-12-12T07:31:53.060558+00:00",
+      "note": ""
+    }
+  ],
+  "telegram_message_id": 941,
+  "keyboard_message_id": 942
+}
