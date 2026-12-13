@@ -7,6 +7,11 @@
 장면 4개(Claude가 쓴 reel.scenes): 장면마다 목소리 한 문장 + 자막 1~2줄 + 영상 검색어.
 마지막 장면 뒤에는 같은 영상 위에 팔로우 권유 자막을 END_HOLD초 더 보여 준다.
 
+2026-12-13 (훈 결정, 경제·금융 소식으로 되돌리며):
+- 대본에 후킹 문구(reel.catch)가 있으면 장면 ① 앞에 아주 큰 글씨로 띄우고 목소리가 먼저 읽는다(장면 ①의 영상을 이어 씀).
+- 목소리 앞뒤의 빈 소리를 잘라 문장이 끊김 없이 바로 이어지게 한다(tighten).
+- 배경 영상을 reels.speed배(1.2배) 빠르게 재생하고, 끝 자막 시간도 같은 비율로 줄인다. 목소리 빠르기는 reels.voice_rate.
+
 못 만들면(V3Unavailable 등) reels.render_reel이 v2 글자 릴스로 대신 만든다:
 열쇠 없음, 대본에 장면 없음, 영상 못 찾음, 목소리 서비스(edge-tts, 마이크로소프트 무료 음성의 비공식 경로) 장애.
 
@@ -44,6 +49,16 @@ LONG_SECONDS = 16.0           # 이보다 길면 미리보기에 경고
 CAPTION_SIZE, CAPTION_MIN, CAPTION_WIDTH, LINE_GAP = 104, 64, 900, 1.3
 CAPTION_CENTER_Y = 980        # 인스타가 덮는 위·아래·오른쪽 버튼을 피한 가운데
 FOLLOW_CAPTION = ["팔로우하고", "매일 3분 뉴스 받기"]
+FOLLOW_CAPTION_BY_FOCUS = {"fun_fact": ["팔로우하고", "매일 신기한 사실 받기"],     # 판(focus)마다 끝 자막
+                           "finance_benefit": ["팔로우하고", "돈 되는 소식 받기"]}
+CATCH_SIZE, CATCH_MIN, CATCH_WIDTH = 150, 96, 940   # 첫 장면 후킹 문구: 보통 자막(104)보다 크게
+VOICE_GAP = 0.06              # 문장 사이에 남기는 아주 짧은 숨(초). 빈 소리를 자른 뒤 붙인다
+
+
+def follow_caption(draft: dict) -> list[str]:
+    return FOLLOW_CAPTION_BY_FOCUS.get(draft.get("focus"), FOLLOW_CAPTION)
+
+
 USER_AGENT = "newsbot/1.0"
 
 
@@ -57,6 +72,14 @@ def scenes_of(draft: dict) -> list[dict]:
     if len(good) < 3:
         raise V3Unavailable("대본에 목소리 장면(scenes)이 없어요")
     return good[:4]
+
+
+def catch_of(draft: dict) -> dict | None:
+    """후킹 문구(2026-12-13). 읽을 말과 자막이 다 있어야 쓴다."""
+    catch = (draft.get("reel") or {}).get("catch") or {}
+    lines = [line.strip() for line in catch.get("caption") or [] if str(line).strip()][:2]
+    say = (catch.get("say") or "").strip()
+    return {"say": say, "caption": lines} if say and lines else None
 
 
 # ---------- 목소리 ----------
@@ -86,6 +109,15 @@ def speak(text: str, voice: str, rate: str, out: Path) -> Path:
     raise V3Unavailable(f"AI 목소리를 만들지 못했어요({type(last).__name__})")
 
 
+def tighten(voice: Path, out: Path) -> Path:
+    """목소리 앞뒤의 빈 소리를 잘라 내고 아주 짧은 숨(VOICE_GAP)만 남긴다 → 문장이 바로바로 이어진다."""
+    trim = "silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.02"
+    _run([ffmpeg_exe(), "-y", "-loglevel", "error", "-i", str(voice), "-af",
+          f"{trim},areverse,{trim},areverse,apad=pad_dur={VOICE_GAP}", "-ar", str(AUDIO_RATE), "-ac", "1", str(out)],
+         "목소리 빈틈 자르기")
+    return out
+
+
 # ---------- 영상 찾기 ----------
 
 def search_clips(query: str, key: str) -> list[dict]:
@@ -112,7 +144,9 @@ def pick_file(hit: dict) -> dict | None:
 # 검색어에 딱 맞는 영상이 없을 때 쓰는, 분야별로 늘 영상이 많은 넓은 검색어 (2026-11-12 실제 검색으로 확인: 낱말 모두 일치 15~30개)
 FALLBACK_SEARCH = {"경제": "money coins", "생활": "people shopping", "IT": "woman smartphone",
                    "트렌드": "people walking city", "날씨·교통": "city traffic",
-                   "동물": "wild animals", "자연": "nature landscape"}
+                   "동물": "wild animals", "자연": "nature landscape",
+                   # 경제·금융 소식(2026-12-13)
+                   "금융": "money coins", "세금·환급": "office workers", "혜택·지원금": "people shopping"}
 DEFAULT_FALLBACK = "city buildings"
 _KOREA_TAGS = {"korea", "korean", "seoul", "busan"}
 
@@ -322,8 +356,10 @@ def _segments(line: str, accent: str) -> list[tuple[str, str]]:
     return [(text, color) for text, color in out if text]
 
 
-def caption_image(lines: list[str], account: AccountConfig, source: str) -> Image.Image:
-    """투명 바탕에 상표 알약 + 가운데 큰 자막 + 출처. 영상 위에 덮는다."""
+def caption_image(lines: list[str], account: AccountConfig, source: str, big: bool = False) -> Image.Image:
+    """투명 바탕에 상표 알약 + 가운데 큰 자막 + 출처. 영상 위에 덮는다.
+
+    big=True: 첫 장면 후킹 문구 — 더 큰 글씨, 모든 줄을 강조색으로."""
     width, height = account.design.reel_size
     colors = account.design.colors
     image = Image.new("RGBA", (width, height), (0, 0, 0, 0))
@@ -335,17 +371,17 @@ def caption_image(lines: list[str], account: AccountConfig, source: str) -> Imag
     credit = " · ".join(part for part in (f"출처 {source}" if source else "", "영상 Pixabay") if part)
     draw.text((60, height - 330), credit, font=small, fill=(255, 255, 255, 210), stroke_width=3, stroke_fill="black")
 
-    size = CAPTION_SIZE
+    size, smallest, widest = (CATCH_SIZE, CATCH_MIN, CATCH_WIDTH) if big else (CAPTION_SIZE, CAPTION_MIN, CAPTION_WIDTH)
     while True:   # 가장 긴 줄이 화면 폭에 들어올 때까지 글자를 줄인다
         font = ImageFont.truetype(str(FONTS_DIR / "Pretendard-ExtraBold.otf"), size)
-        if max(draw.textlength(line, font=font) for line in lines) <= CAPTION_WIDTH or size <= CAPTION_MIN:
+        if max(draw.textlength(line, font=font) for line in lines) <= widest or size <= smallest:
             break
         size -= 6
     step = round(size * LINE_GAP)
     y = CAPTION_CENTER_Y - step * len(lines) // 2
     for line in lines:
         x = (width - draw.textlength(line, font=font)) / 2
-        for text, color in _segments(line, colors.accent):
+        for text, color in ([(line, colors.accent)] if big else _segments(line, colors.accent)):
             draw.text((x, y), text, font=font, fill=color, stroke_width=max(6, size // 10), stroke_fill="black")
             x += draw.textlength(text, font=font)
         y += step
@@ -360,10 +396,13 @@ def _run(command: list[str], what: str) -> None:
         raise OSError(f"{what}(ffmpeg) 실패: {done.stderr.strip()[-300:]}")
 
 
-def make_segment(clip: Path, start: float, seconds: float, caption: Path, out: Path, size: tuple[int, int], fps: int) -> None:
-    """영상의 start부터 seconds초를 화면 가득(가운데 기준으로 잘라) 채우고 조금 어둡게 한 뒤 자막을 덮는다."""
+def make_segment(clip: Path, start: float, seconds: float, caption: Path, out: Path, size: tuple[int, int], fps: int,
+                 speed: float = 1.0) -> None:
+    """영상의 start부터 (seconds x speed)초를 speed배로 빨리 돌려 seconds초로 만들고,
+    화면 가득(가운데 기준으로 잘라) 채우고 조금 어둡게 한 뒤 자막을 덮는다."""
     width, height = size
-    graph = (f"[0:v]scale={width}:{height}:force_original_aspect_ratio=increase,crop={width}:{height},fps={fps},"
+    fast = f"setpts=PTS/{speed:g}," if speed != 1 else ""
+    graph = (f"[0:v]{fast}scale={width}:{height}:force_original_aspect_ratio=increase,crop={width}:{height},fps={fps},"
              f"eq=brightness=-0.10:saturation=1.05[v];[v][1:v]overlay=0:0,format=yuv420p[o]")
     _run([ffmpeg_exe(), "-y", "-loglevel", "error", "-stream_loop", "-1", "-ss", f"{start:.2f}", "-i", str(clip),
           "-i", str(caption), "-filter_complex", graph, "-map", "[o]", "-an", "-t", f"{seconds:.3f}", "-r", str(fps),
@@ -385,10 +424,18 @@ def render(draft: dict, account: AccountConfig, out_dir: Path, clips: list[dict]
     work = out_dir / "_reel_v3"
     work.mkdir(parents=True, exist_ok=True)
     warnings: list[str] = []
+    speed = r.speed
+    end_hold = END_HOLD / speed
+    catch = catch_of(draft)
     try:
-        voices = [speak(scene["say"].strip(), r.voice, r.voice_rate, work / f"say{n}.mp3") for n, scene in enumerate(scenes)]
+        said = [scene["say"].strip() for scene in scenes]
+        if catch:
+            said.insert(0, catch["say"])
+        voices = [tighten(speak(text, r.voice, r.voice_rate, work / f"say{n}.mp3"), work / f"say{n}.wav")
+                  for n, text in enumerate(said)]
         lengths = [media_seconds(v) for v in voices]
-        total = sum(lengths) + END_HOLD
+        catch_len = lengths.pop(0) if catch else 0.0
+        total = catch_len + sum(lengths) + end_hold
         if total > LONG_SECONDS:
             warnings.append(f"릴스가 {total:.0f}초로 깁니다(목표 15초 이내)")
 
@@ -396,7 +443,8 @@ def render(draft: dict, account: AccountConfig, out_dir: Path, clips: list[dict]
         source = draft.get("source_name", "")
         for n, scene in enumerate(scenes):
             last = n == len(scenes) - 1
-            need = lengths[n] + (END_HOLD if last else 0)
+            lead = catch_len if n == 0 else 0.0   # 후킹 문구는 장면 ①의 영상을 앞에서부터 이어 쓴다
+            need = (lead + lengths[n] + (end_hold if last else 0)) * speed   # 빨리 돌리는 만큼 원본이 더 길어야 한다
             if clips:
                 chosen = dict(clips[n])
             else:
@@ -409,23 +457,29 @@ def render(draft: dict, account: AccountConfig, out_dir: Path, clips: list[dict]
             plan.append(chosen)
             clip = download(chosen["url"], work / f"clip{n}.mp4")
             start = float(chosen.get("start", 0))
+            if lead:
+                hook = work / "cap_catch.png"
+                caption_image(catch["caption"], account, source, big=True).save(hook)
+                parts.append(work / "seg_catch.mp4")
+                make_segment(clip, start, lead, hook, parts[-1], size, fps, speed)
+                start += lead * speed
             lines = [line.strip() for line in scene["caption"] if line.strip()][:2]
             caption = work / f"cap{n}.png"
             caption_image(lines, account, source).save(caption)
             parts.append(work / f"seg{n}.mp4")
-            make_segment(clip, start, lengths[n], caption, parts[-1], size, fps)
+            make_segment(clip, start, lengths[n], caption, parts[-1], size, fps, speed)
             if last:   # 같은 영상을 이어서, 팔로우 권유 자막으로
                 follow = work / "cap_follow.png"
-                caption_image(FOLLOW_CAPTION, account, source).save(follow)
+                caption_image(follow_caption(draft), account, source).save(follow)
                 parts.append(work / "seg_follow.mp4")
-                make_segment(clip, start + lengths[n], END_HOLD, follow, parts[-1], size, fps)
+                make_segment(clip, start + lengths[n] * speed, end_hold, follow, parts[-1], size, fps, speed)
 
         listing = work / "list.txt"
         listing.write_text("".join(f"file '{p.name}'\n" for p in parts), encoding="utf-8")
         video = out_dir / "reel.mp4"
         inputs = [arg for v in voices for arg in ("-i", str(v))]
         mix = "".join(f"[{k + 1}:a]" for k in range(len(voices)))
-        mix += f"concat=n={len(voices)}:v=0:a=1,apad=pad_dur={END_HOLD + 0.5},loudnorm=I=-16:TP=-1.5[a]"
+        mix += f"concat=n={len(voices)}:v=0:a=1,apad=pad_dur={end_hold + 0.5},loudnorm=I=-16:TP=-1.5[a]"
         _run([ffmpeg_exe(), "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", str(listing), *inputs,
               "-filter_complex", mix, "-map", "0:v", "-map", "[a]", "-c:v", "copy", "-c:a", "aac", "-b:a", "128k",
               "-ar", str(AUDIO_RATE), "-ac", "2", "-t", f"{total:.3f}", "-movflags", "+faststart", str(video)], "영상 합치기")

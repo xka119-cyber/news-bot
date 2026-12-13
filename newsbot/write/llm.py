@@ -36,6 +36,13 @@ class LLMScene(BaseModel):
     search: str         # 무료 영상 창고(Pixabay)에서 찾을 영어 검색어 2~3단어
 
 
+class LLMCatch(BaseModel):
+    """릴스 맨 첫 장면의 후킹 문구 (2026-12-13): '놓치면 안 되는 혜택·정보'를 짚는 한마디. 크게 띄우고 목소리가 먼저 읽는다."""
+
+    say: str            # 목소리가 읽을 짧은 한 문장
+    caption: list[str]  # 화면에 아주 크게 띄울 1~2줄
+
+
 class LLMReel(BaseModel):
     """릴스 대본 (2026-11-09 v2). 첫 화면 hook가 3초 안에 넘기는 비율을 정한다(v1은 90~99%가 넘김)."""
 
@@ -45,6 +52,17 @@ class LLMReel(BaseModel):
     # v3 (2026-11-11): 시청 유지 그래프에서 10명 중 6명이 1초 안에 넘김 → 글자 화면 대신 목소리 + 실사 영상.
     # 모양이 틀리면 scenes만 버리고(v2 글자 릴스로 대신 만든다) 위 대본은 살린다.
     scenes: list[LLMScene] = []
+    # 2026-12-13: 장면 ① 앞에 붙는 후킹 문구. 모양이 틀리면 이것만 버린다(릴스는 장면 4개로 그대로 만든다)
+    catch: LLMCatch | None = None
+
+    @field_validator("catch", mode="wrap")
+    @classmethod
+    def _drop_broken_catch(cls, value: Any, handler):
+        try:
+            return handler(value)
+        except ValidationError:
+            log.info("릴스 후킹 문구(catch) 모양이 틀려 버림: %r", value)
+            return None
 
     @field_validator("scenes", mode="wrap")
     @classmethod
@@ -156,7 +174,7 @@ def build_prompt(account: AccountConfig, candidates: list[Article], avoid: list[
         tone=account.write.tone,
         candidates=format_candidates(candidates),
     )
-    if account.write.focus == "money_action":
+    if account.write.focus in ("money_action", "finance_benefit"):
         # 고르는 기준 실험(2026-11-19~): 후보 목록 바로 앞에 끼워 넣는다
         focus = (PROMPTS_DIR / f"focus_{account.write.focus}.md").read_text(encoding="utf-8").strip()
         marker = "## 뉴스 후보"
@@ -212,7 +230,7 @@ def to_output(draft: LLMDraft, candidates: list[Article]) -> dict:
         "why_it_matters": draft.why_it_matters,
         "caption_intro": draft.caption_intro,
         "hashtags": clean_hashtags(draft.hashtags),
-        **({"reel": draft.reel.model_dump()} if draft.reel else {}),
+        **({"reel": draft.reel.model_dump(exclude_none=True)} if draft.reel else {}),   # 후킹 문구가 없으면 칸을 남기지 않는다
         "source_name": source.source,
         "source_url": source.link,
         "source_title": source.title,
@@ -297,7 +315,7 @@ def write_post(
         problems = [error] if error else structure_problems(draft, account, len(candidates))
         if not problems:
             checks = check_draft(draft, candidates[draft.candidate_id - 1], account.collect.exclude_keywords,
-                                 strict_numbers=strict)
+                                 strict_numbers=strict, need_catch=account.write.focus == "finance_benefit")
             problems = checks["retry"] + checks["block"]
         if not problems:
             break

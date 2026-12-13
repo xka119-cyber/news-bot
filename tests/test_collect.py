@@ -11,7 +11,7 @@ from newsbot.collect.rss import (
     record_used,
     title_similarity,
 )
-from newsbot.config import load_account
+from newsbot.config import Feed, load_account
 
 NOW = datetime(2026, 11, 4, 3, 0, tzinfo=timezone.utc)
 
@@ -28,7 +28,9 @@ def rss(items):
 @pytest.fixture
 def account():
     acc = load_account("today_news")
-    acc.collect.rss_feeds = acc.collect.rss_feeds[:2]  # 연합 경제, 연합 산업
+    # 같은 언론사 피드 2개로 시험한다(실제 피드 목록은 바뀔 수 있어 여기서 고정, 2026-12-13)
+    acc.collect.rss_feeds = [Feed(source="연합뉴스", section="경제", url="https://www.yna.co.kr/rss/economy.xml"),
+                             Feed(source="연합뉴스", section="산업", url="https://www.yna.co.kr/rss/industry.xml")]
     return acc
 
 
@@ -192,5 +194,5 @@ def test_config_keywords_skip_known_false_positives():
     for title in ["기준금리 0.25%포인트 인상", "인하대, 신입생 모집", "사기 혐의 30대 구속영장 신청",
                   "[날씨] 내일 맑음", "국고채 금리 대체로 상승", "코스피 50포인트 하락"]:
         assert not is_priority(Article("x", title, "", "https://x.kr", NOW), keywords), title
-    for title in ["가스요금 인상 검토", "카드 포인트 내년 5월 소멸", "금감원 보험사기 주의보", "내일 아침 한파"]:
+    for title in ["가스요금 인상 검토", "카드 포인트 내년 5월 소멸", "금감원 보험사기 주의보", "연말정산 세액공제 늘어난다"]:
         assert is_priority(Article("x", title, "", "https://x.kr", NOW), keywords), title

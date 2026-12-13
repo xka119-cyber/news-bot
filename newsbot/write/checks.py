@@ -7,7 +7,9 @@ from newsbot.collect.rss import Article
 LIMITS = {"cover_title": 22, "cover_sub": 30, "point_title": 14, "point_line": 35, "why_it_matters": 60, "caption_intro": 60,
           "reel_hook": 12, "reel_beat": 20, "reel_takeaway": 24,
           # v3 장면: 읽는 문장 4개가 합쳐 약 13초(1초에 6~7자) 안에 끝나야 한다
-          "scene_say": 26, "scene_caption": 12}
+          "scene_say": 26, "scene_caption": 12,
+          # 첫 장면 후킹 문구(2026-12-13): 1.2배속으로 1.5초 안팎에 읽히게 짧게, 자막은 아주 크게 띄우니 줄을 짧게
+          "catch_say": 20, "catch_caption": 9}
 SCENES = 4
 _SEARCH_RE = re.compile(r"[A-Za-z0-9][A-Za-z0-9 -]{2,39}")   # 영어 낱말(숫자·하이픈 허용: "4k city", "wi-fi router")
 COPY_RUN = 20  # 공백 빼고 이만큼 똑같이 이어지면 베낀 것으로 본다
@@ -72,7 +74,7 @@ def _over(label: str, text: str, limit: int) -> str | None:
     return f"{label} {len(text)}자 (최대 {limit}자)" if len(text) > limit else None
 
 
-def length_problems(draft) -> list[str]:
+def length_problems(draft, need_catch: bool = False) -> list[str]:
     found = [
         _over("표지 제목", draft.cover_title, LIMITS["cover_title"]),
         _over("표지 설명", draft.cover_sub, LIMITS["cover_sub"]),
@@ -110,6 +112,16 @@ def length_problems(draft) -> list[str]:
                 found.append(_over(f"릴스 {n}번 장면 자막 {k}줄", line, LIMITS["scene_caption"]))
             if not _SEARCH_RE.fullmatch(scene.search.strip()):
                 found.append(f"릴스 {n}번 장면 검색어는 영어 2~3단어여야 함: {scene.search!r}")
+        catch = getattr(reel, "catch", None)
+        if catch is None:
+            if need_catch:
+                found.append("릴스 첫 장면 후킹 문구(catch)가 없음")
+        else:
+            found.append(_over("릴스 후킹 문구 읽는 문장", catch.say, LIMITS["catch_say"]))
+            if not 1 <= len(catch.caption) <= 2:
+                found.append(f"릴스 후킹 문구 자막이 {len(catch.caption)}줄 (1~2줄이어야 함)")
+            for k, line in enumerate(catch.caption, start=1):
+                found.append(_over(f"릴스 후킹 문구 자막 {k}줄", line, LIMITS["catch_caption"]))
     return [p for p in found if p]
 
 
@@ -122,14 +134,18 @@ def draft_text(draft) -> str:
         parts += [*reel.hook, *reel.beats, reel.takeaway]
         for scene in getattr(reel, "scenes", []):
             parts += [scene.say, *scene.caption]
+        catch = getattr(reel, "catch", None)
+        if catch is not None:
+            parts += [catch.say, *catch.caption]
     return " ".join(parts)
 
 
-def check_draft(draft, source: Article, exclude_keywords: list[str], strict_numbers: bool = False) -> dict[str, list[str]]:
+def check_draft(draft, source: Article, exclude_keywords: list[str], strict_numbers: bool = False,
+                need_catch: bool = False) -> dict[str, list[str]]:
     """{'retry': 다시 쓰게 할 문제, 'warn': 사람이 확인할 경고, 'block': 다시 써도 남으면 올리지 않을 문제}
 
     strict_numbers(신기한 사실, 2026-12-02): 원문에 없는 숫자를 경고가 아니라 'block'으로 돌려준다."""
-    retry = length_problems(draft)
+    retry = length_problems(draft, need_catch)
     warn: list[str] = []
     block: list[str] = []
     text = draft_text(draft)

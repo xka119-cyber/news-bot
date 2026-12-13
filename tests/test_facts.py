@@ -258,3 +258,9 @@ def test_reels_only_failure_is_reported_and_can_be_retried(reels_only, tmp_path)
     assert "릴스를 올리지 못했어요" in tg.sent[-1][1]["text"] and "카드뉴스는 올라감" not in tg.sent[-1][1]["text"]
     retried = run(account, tmp_path, FakeIG(), FakeTG(), [], only_id=draft_id)
     assert [(o.status, o.reel_status) for o in retried] == [("published", "published")]
+
+
+def test_follow_caption_matches_focus():
+    assert reels_v3.follow_caption({"focus": "fun_fact"})[1] == "매일 신기한 사실 받기"
+    assert reels_v3.follow_caption({"focus": "money_action"}) == reels_v3.FOLLOW_CAPTION
+    assert reels_v3.follow_caption({}) == reels_v3.FOLLOW_CAPTION

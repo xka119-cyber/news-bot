@@ -46,6 +46,10 @@
       - 무료 영상 창고에는 **흔한 장소·사람·행동**만 많습니다. 영상이 많은 검색어를 고릅니다: "apartment buildings", "city traffic", "money coins", "woman smartphone", "office workers", "people shopping", "gas station", "subway commute", "supermarket", "cooking kitchen", "rain street", "airplane sky".
       - 특정 물건·서류·화면은 영상이 거의 없으니 피하고 가까운 흔한 장면으로 바꿉니다: "calendar page" → "city sunrise", "electricity meter" → "apartment buildings", "credit card payment" → "people shopping", "delivery motorcycle" → "city traffic", "paying bills" → "money coins".
     - 예: say "코코아값은 뚝 떨어졌는데, 과자값은요?" / caption ["코코아값은 뚝", "과자값은 그대로?"] / search "chocolate bar"
+  - catch: 영상 **맨 첫 장면**(장면 ① 앞)에 아주 큰 글씨로 띄우고 목소리가 먼저 읽는 짧은 후킹 문구입니다. 이 소식이 왜 **놓치면 안 되는 정보**인지 한마디로 짚습니다.
+    - say: 20자 이내. 목소리가 읽을 짧은 한 문장. 예: "이거 모르면 연말에 손해예요.", "카드 쓰는 분, 이건 꼭 챙기세요."
+    - caption: 1~2줄, 각 9자 이내. 화면을 꽉 채울 큰 자막. 예: ["모르면 손해", "연말정산 꿀팁"], ["카드 쓰면", "꼭 챙기세요"]
+    - 원문에 없는 숫자·금액은 쓰지 않습니다. 낚시성 과장("충격", "대박")은 쓰지 않습니다. 장면 ①의 say와 같은 말을 되풀이하지 않습니다(바로 이어 들리게).
 
 ## 뉴스 후보
 {candidates}

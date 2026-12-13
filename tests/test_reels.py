@@ -21,14 +21,14 @@ def test_reel_script_uses_claude_script_or_falls_back_to_cards():
     assert len(script["beats"]) == 3 and script["takeaway"] == old["why_it_matters"]
 
 
-def test_scenes_and_durations_about_12_seconds():
+def test_scenes_and_durations_about_10_seconds():
     account = load_account("today_news")
     assert account.reels.enabled and account.reels.share_to_feed is False
     scenes = reels.build_scenes({**make_draft(), "reel": REEL})
     assert [s["kind"] for s in scenes] == ["hook", "beat", "beat", "beat", "end"]
     durations = reels.scene_durations(account, scenes)
     assert durations[0] <= 1.5, "평균 시청이 1.1~1.8초라 첫 장면이 그 안에 끝나야 다음 장면이 보인다(11-10)"
-    assert round(sum(durations), 2) == 12.0
+    assert round(sum(durations), 2) == 10.0, "2026-12-13 약 1.2배속: 12초 / 1.2"
 
 
 def test_highlight_numbers_and_escapes_html():
@@ -55,13 +55,13 @@ def test_render_reel_makes_instagram_ready_mp4(tmp_path):
     # 2026-11-11부터 계정 설정은 v3(목소리+실사). 여기서는 v2 글자 릴스 자체를 본다 (v3는 test_reels_v3.py)
     account = account.model_copy(update={"reels": account.reels.model_copy(update={"style": "v2"})})
     result = reels.render_reel({**make_draft(), "reel": REEL}, account, [], tmp_path)
-    assert result.seconds == 12.0 and result.warnings == [] and result.style == "v2"
+    assert result.seconds == 10.0 and result.warnings == [] and result.style == "v2"
     with Image.open(result.cover) as im:
         assert im.size == (1080, 1920) and im.format == "JPEG"
         assert im.getpixel((20, 20)) == (255, 200, 61)            # 첫 장면 = 노란 바탕
     info = subprocess.run([reels.ffmpeg_exe(), "-i", str(result.video)], capture_output=True, text=True,
                           encoding="utf-8", errors="replace").stderr
-    assert "Duration: 00:00:12.00" in info
+    assert "Duration: 00:00:10.00" in info
     assert "h264" in info and "yuv420p" in info and "1080x1920" in info and "30 fps" in info
     assert "aac" in info and "48000 Hz" in info
     assert not list(tmp_path.glob("reel_scene_*")) and not (tmp_path / "reel_music.wav").exists()

@@ -60,6 +60,8 @@ class Reels(_Strict):
     style: Literal["v2", "v3"] = "v2"
     voice: str = "ko-KR-SunHiNeural"   # edge-tts 목소리 이름 (남성: ko-KR-InJoonNeural)
     voice_rate: str = Field(default="+15%", pattern=r"^[+-]\d{1,2}%$")  # 읽는 빠르기
+    # 배경 영상을 몇 배 빠르게 재생할지(v3). 2026-12-13 훈 결정: 목소리·화면 모두 약 1.2배속으로 이탈을 줄인다
+    speed: float = Field(default=1.0, ge=1.0, le=1.5)
     clip_key_env: str = Field(default="PIXABAY_API_KEY", pattern=r"^[A-Z][A-Z0-9_]*$")  # 영상 창고 열쇠가 든 환경변수 '이름'
     # true = Claude가 후보 영상 썸네일을 보고 문장에 어울리는 것을 고른다(릴스 1개에 약 $0.002). false = 태그 규칙으로만 (2026-11-12)
     clip_judge: bool = True
@@ -98,7 +100,9 @@ class Write(_Strict):
     # 기사 고르기 초점. general = 예전 기준, money_action = 내 돈·생활 + 지금 할 일 1개(2026-11-19 실험).
     # money_action이면 prompts/focus_money_action.md를 프롬프트에 끼워 넣고, 초안 기록에 focus를 남긴다.
     # fun_fact = 신기한 사실 시험(2026-12-02): 프롬프트를 통째로 prompts/fun_facts.md로 바꾸고 숫자 검사를 엄격하게 한다.
-    focus: Literal["general", "money_action", "fun_fact"] = "general"
+    # finance_benefit = 경제·금융 혜택 소식(2026-12-13 훈 결정): 금리·예적금·대출·세금·환급·지원금·카드 혜택·연말정산.
+    # prompts/focus_finance_benefit.md를 끼워 넣고, 릴스 첫 장면에 '놓치면 안 되는' 후킹 문구(reel.catch)를 꼭 쓰게 한다.
+    focus: Literal["general", "money_action", "fun_fact", "finance_benefit"] = "general"
     # 1백만 토큰당 달러. 공식 가격표가 바뀌면 여기만 고친다(Haiku 5.5, 10만 토큰 이하 요청 기준).
     price_input_per_mtok: float = Field(default=0.10, ge=0)
     price_output_per_mtok: float = Field(default=0.50, ge=0)
