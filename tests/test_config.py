@@ -48,12 +48,12 @@ def test_invalid_settings_are_rejected(raw, change):
 
 
 def test_live_today_news_runs_finance_reels():
-    """실제 게시 설정이 경제·금융 소식 + 1.2배속 릴스인지(2026-12-13 훈 결정). 판을 바꾸면 이 테스트를 같이 고친다."""
+    """실제 게시 설정이 경제·금융 소식 + 1.4배속 릴스인지(2026-12-13 훈 결정). 판을 바꾸면 이 테스트를 같이 고친다."""
     from newsbot import config
 
     account = config.load_account("today_news")   # conftest가 덮어쓰지 않은 실제 설정
     assert account.collect.source == "rss" and account.collect.history_days == 3
     assert account.write.focus == "finance_benefit" and "금융" in account.collect.include_categories
     assert account.publish.carousel is False and account.reels.share_to_feed is True
-    assert account.reels.speed == 1.2 and account.reels.voice_rate == "+38%"
-    assert (account.reels.hook_seconds, account.reels.beat_seconds, account.reels.end_seconds) == (1.25, 2.0, 2.75)
+    assert account.reels.speed == 1.4 and account.reels.voice_rate == "+61%"
+    assert (account.reels.hook_seconds, account.reels.beat_seconds, account.reels.end_seconds) == (1.1, 1.7, 2.4)

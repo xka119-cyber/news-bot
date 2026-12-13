@@ -108,7 +108,7 @@ def test_saved_clips_are_reused_without_key_or_search(account, fakes, monkeypatc
 def test_falls_back_to_v2_text_reel_and_says_why(account, fakes, monkeypatch, tmp_path):
     monkeypatch.delenv("PIXABAY_API_KEY", raising=False)
     result = reels.render_reel({**make_draft(), "reel": REEL}, account, [], tmp_path)
-    assert result.style == "v2" and result.clips == [] and result.seconds == 10.0
+    assert result.style == "v2" and result.clips == [] and result.seconds == 8.6
     assert result.warnings[0].startswith("목소리+실사 릴스를 못 만들어 글자 릴스로 대신했어요") and "PIXABAY_API_KEY" in result.warnings[0]
     assert result.video.exists() and result.cover.exists()
 

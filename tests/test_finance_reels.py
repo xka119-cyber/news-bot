@@ -2,7 +2,7 @@
 
 - 고르는 기준: prompts/focus_finance_benefit.md (금리·예적금·대출·세금·환급·지원금·카드 혜택·연말정산)
 - 첫 장면: '놓치면 안 되는 혜택·정보' 후킹 문구(reel.catch)를 크게 띄우고 목소리가 먼저 읽는다
-- 약 1.2배속: 목소리 +38%, 배경 영상 1.2배, 문장 앞뒤 빈 소리 자르기(tighten)
+- 약 1.4배속(12-13 샘플 보고 1.2 → 1.4): 목소리 +61%, 배경 영상 1.4배, 문장 앞뒤 빈 소리 자르기(tighten)
 """
 
 import shutil
@@ -148,16 +148,17 @@ def test_finance_reel_reads_catch_first_and_runs_at_1_2x(finance, fakes, monkeyp
     result = reels.render_reel(draft, finance, [], tmp_path)
     assert result.style == "v3" and result.warnings == []
     assert [text for text, _ in fakes["speak"]] == [CATCH["say"]] + [s["say"] for s in SCENES]   # 후킹 문구를 먼저 읽는다
-    assert all(rate == "+38%" for _, rate in fakes["speak"])
+    assert all(rate == finance.reels.voice_rate for _, rate in fakes["speak"])
     voice = 1.0 + reels_v3.VOICE_GAP
-    end_hold = reels_v3.END_HOLD / 1.2
+    speed = finance.reels.speed
+    end_hold = reels_v3.END_HOLD / speed
     assert result.seconds == pytest.approx(5 * voice + end_hold, abs=0.05)
     assert abs(reels_v3.media_seconds(result.video) - result.seconds) < 0.2
     names = [name for name, *_ in fakes["segments"]]
     assert names == ["seg_catch.mp4", "seg0.mp4", "seg1.mp4", "seg2.mp4", "seg3.mp4", "seg_follow.mp4"]
-    assert all(speed == 1.2 for *_, speed in fakes["segments"])
+    assert all(s == speed for *_, s in fakes["segments"])
     catch_seg, first = fakes["segments"][0], fakes["segments"][1]
-    assert first[1] == pytest.approx(catch_seg[1] + catch_seg[2] * 1.2, abs=0.02), "장면 ①은 후킹 장면 영상을 이어서"
+    assert first[1] == pytest.approx(catch_seg[1] + catch_seg[2] * speed, abs=0.02), "장면 ①은 후킹 장면 영상을 이어서"
     assert fakes["segments"][-1][2] == pytest.approx(end_hold, abs=0.01)
     assert len(result.clips) == 4, "후킹 문구는 장면 ①의 영상을 같이 써서 고른 영상 수는 그대로"
     with Image.open(result.cover) as im:
