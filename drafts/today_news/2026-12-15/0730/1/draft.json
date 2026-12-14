@@ -1,0 +1,148 @@
+{
+  "id": "today_news/20261215-0730-1",
+  "account": "today_news",
+  "slot": "2026-12-15T07:30:00+09:00",
+  "slot_label": "12월 15일(화) 07:30",
+  "number": 1,
+  "format": "carousel",
+  "draft": {
+    "category": "혜택·지원금",
+    "cover_title": "대구서 대중교통 타면 월 1만 원 환급",
+    "cover_sub": "내년 3월 시행, 19세 이상 대구시민 대상",
+    "points": [
+      {
+        "title": "무엇이 생기나",
+        "lines": [
+          "대구시가 내년 3월부터 '디 패스'를 시작해요.",
+          "대중교통 요금을 할인해 주는 대구형 제도예요."
+        ]
+      },
+      {
+        "title": "얼마나 돌려받나",
+        "lines": [
+          "월 4만5000원 이상 타면 최대 1만 원 돌려줘요.",
+          "사업비는 127억5000만 원이고 모두의카드와 연계돼요."
+        ]
+      }
+    ],
+    "why_it_matters": "대구에서 출퇴근한다면, 한 달 대중교통비가 4만5000원을 넘는지 먼저 확인해 보세요.",
+    "caption_intro": "대구 대중교통비 환급 디 패스, 누가 받을 수 있나요?",
+    "hashtags": [
+      "#대구교통비환급",
+      "#디패스",
+      "#대중교통환급"
+    ],
+    "reel": {
+      "hook": [
+        "대구 출퇴근이면",
+        "교통비 최대 1만 원"
+      ],
+      "beats": [
+        "대구 대중교통 할인제 '디 패스'",
+        "월 최대 1만 원 환급",
+        "내년 3월부터, 19세 이상 시민"
+      ],
+      "takeaway": "한 달 교통비 4만5000원 넘는지 확인",
+      "scenes": [
+        {
+          "say": "대구 시민, 내년 3월부터 교통비 돌려받아요.",
+          "caption": [
+            "대구 시민이라면",
+            "내년 3월부터"
+          ],
+          "search": "subway commute"
+        },
+        {
+          "say": "대중교통 요금 할인제, 디 패스예요.",
+          "caption": [
+            "대중교통 할인제",
+            "디 패스"
+          ],
+          "search": "city traffic"
+        },
+        {
+          "say": "월 4만5000원 이상 쓰면 최대 1만 원이요.",
+          "caption": [
+            "월 4만5000원 이상",
+            "최대 1만 원 환급"
+          ],
+          "search": "office workers"
+        },
+        {
+          "say": "교통비 4만5000원 넘는지 확인해 보세요.",
+          "caption": [
+            "교통비 4만5000원",
+            "넘는지 확인"
+          ],
+          "search": "money coins"
+        }
+      ],
+      "catch": {
+        "say": "이거 모르면 손해예요.",
+        "caption": [
+          "모르면 손해",
+          "이번 달 혜택"
+        ]
+      }
+    },
+    "source_name": "동아일보",
+    "source_url": "https://www.donga.com/news/Society/article/all/20261214/135199098/2",
+    "source_title": "대구, 교통비 1만 원 환급 ‘디 패스’ 도입",
+    "focus": "finance_benefit"
+  },
+  "caption": "대구서 대중교통 타면 월 1만 원 환급\n대구 대중교통비 환급 디 패스, 누가 받을 수 있나요?\n\n✔ 무엇이 생기나\n✔ 얼마나 돌려받나\n💡 대구에서 출퇴근한다면, 한 달 대중교통비가 4만5000원을 넘는지 먼저 확인해 보세요.\n\n📌 저장해 두면 나중에 다시 볼 수 있어요. 궁금해할 친구에게도 보내 주세요.\n\n출처: 동아일보\nAI의 도움을 받아 요약했어요.\n\n#대구교통비환급 #디패스 #대중교통환급 #재테크 #경제뉴스",
+  "warnings": [],
+  "cards": [
+    "card_1.jpg",
+    "card_2.jpg",
+    "card_3.jpg",
+    "card_4.jpg"
+  ],
+  "cost_usd": 0.0068919,
+  "reel": {
+    "status": "pending",
+    "video": "reel.mp4",
+    "cover": "reel_cover.jpg",
+    "style": "v3",
+    "clips": [
+      {
+        "id": 9005,
+        "url": "https://cdn.pixabay.com/video/2017/05/06/9005-216332135_medium.mp4",
+        "page": "https://pixabay.com/videos/id-9005/",
+        "start": 2.55,
+        "match": "full"
+      },
+      {
+        "id": 218013,
+        "url": "https://cdn.pixabay.com/video/2024/06/24/218013_tiny.mp4",
+        "page": "https://pixabay.com/videos/id-218013/",
+        "start": 2.4,
+        "match": "full"
+      },
+      {
+        "id": 1735,
+        "url": "https://cdn.pixabay.com/video/2015/12/21/1735-149749903_large.mp4",
+        "page": "https://pixabay.com/videos/id-1735/",
+        "start": 2.7,
+        "match": "full"
+      },
+      {
+        "id": 44860,
+        "url": "https://cdn.pixabay.com/video/2020/07/16/44860-440261070_medium.mp4",
+        "page": "https://pixabay.com/videos/id-44860/",
+        "start": 1.5,
+        "match": "full"
+      }
+    ]
+  },
+  "status": "generated",
+  "history": [
+    {
+      "status": "generated",
+      "at": "2026-12-14T21:06:39.208736+00:00",
+      "note": ""
+    }
+  ],
+  "telegram_message_id": 981,
+  "keyboard_message_id": 982
+}
