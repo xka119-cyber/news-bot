@@ -1,0 +1,168 @@
+{
+  "id": "today_news/20261213-1800-1",
+  "account": "today_news",
+  "slot": "2026-12-13T18:00:00+09:00",
+  "slot_label": "12월 13일(일) 18:00",
+  "number": 1,
+  "format": "carousel",
+  "draft": {
+    "category": "혜택·지원금",
+    "cover_title": "안심상속 신청 기한 2년으로 늘어요",
+    "cover_sub": "4촌 방계혈족까지 신청 대상이 넓어져요",
+    "points": [
+      {
+        "title": "무엇이 바뀌나",
+        "lines": [
+          "행정안전부가 안심상속 신청 기한을 늘려요.",
+          "신청 기한이 1년에서 2년으로 길어져요.",
+          "오는 30일부터 적용돼요."
+        ]
+      },
+      {
+        "title": "누가 신청하나요",
+        "lines": [
+          "신청 대상도 4촌 방계혈족까지 넓어져요.",
+          "'안심상속 원스톱서비스'로 신청할 수 있어요."
+        ]
+      }
+    ],
+    "why_it_matters": "가족의 상속이 걱정이라면 신청 대상과 기한을 미리 확인해 보세요.",
+    "caption_intro": "안심상속 신청 기한이 2년으로 늘었는데, 내가 해당되나요?",
+    "hashtags": [
+      "#안심상속",
+      "#상속신청",
+      "#상속기한"
+    ],
+    "reel": {
+      "hook": [
+        "가족 상속, 기한이",
+        "1년에서 2년으로"
+      ],
+      "beats": [
+        "상속 신청 기한이 늘어요",
+        "신청 대상도 4촌까지 넓어요",
+        "오는 30일부터 적용돼요"
+      ],
+      "takeaway": "안심상속 신청 기한, 미리 확인해 두기",
+      "scenes": [
+        {
+          "say": "가족을 보냈다면, 신청 기한이 늘어요.",
+          "caption": [
+            "가족을 보냈다면",
+            "신청 기한 2년으로"
+          ],
+          "search": "apartment buildings"
+        },
+        {
+          "say": "행정안전부가 안심상속 신청 기한을 늘렸어요.",
+          "caption": [
+            "안심상속 신청",
+            "1년에서 2년으로"
+          ],
+          "search": "office workers"
+        },
+        {
+          "say": "4촌 친척까지도 신청할 수 있어요.",
+          "caption": [
+            "4촌까지 신청 가능",
+            "오는 30일부터"
+          ],
+          "search": "woman smartphone"
+        },
+        {
+          "say": "오는 30일부터 안심상속 서비스에서 신청하세요.",
+          "caption": [
+            "안심상속 원스톱",
+            "기한 전에 신청"
+          ],
+          "search": "city traffic"
+        }
+      ],
+      "catch": {
+        "say": "이거 모르면 기한 놓쳐요.",
+        "caption": [
+          "모르면 손해",
+          "상속 신청 꿀팁"
+        ]
+      }
+    },
+    "source_name": "연합뉴스",
+    "source_url": "https://www.yna.co.kr/view/AKR20261212040000530",
+    "source_title": "안심상속서비스 신청 기한 1년→2년…4촌 방계혈족도 가능",
+    "focus": "finance_benefit"
+  },
+  "caption": "안심상속 신청 기한 2년으로 늘어요\n안심상속 신청 기한이 2년으로 늘었는데, 내가 해당되나요?\n\n✔ 무엇이 바뀌나\n✔ 누가 신청하나요\n💡 가족의 상속이 걱정이라면 신청 대상과 기한을 미리 확인해 보세요.\n\n📌 저장해 두면 나중에 다시 볼 수 있어요. 궁금해할 친구에게도 보내 주세요.\n\n출처: 연합뉴스\nAI의 도움을 받아 요약했어요.\n\n#안심상속 #상속신청 #상속기한 #재테크 #경제뉴스",
+  "warnings": [],
+  "cards": [
+    "card_1.jpg",
+    "card_2.jpg",
+    "card_3.jpg",
+    "card_4.jpg"
+  ],
+  "cost_usd": 0.0046194,
+  "reel": {
+    "status": "published",
+    "video": "reel.mp4",
+    "cover": "reel_cover.jpg",
+    "style": "v3",
+    "clips": [
+      {
+        "id": 61193,
+        "url": "https://cdn.pixabay.com/video/2021/01/05/61193-497862950_tiny.mp4",
+        "page": "https://pixabay.com/videos/id-61193/",
+        "start": 1.95,
+        "match": "full"
+      },
+      {
+        "id": 34619,
+        "url": "https://cdn.pixabay.com/video/2020/03/30/34619-402634248_medium.mp4",
+        "page": "https://pixabay.com/videos/id-34619/",
+        "start": 3.15,
+        "match": "full"
+      },
+      {
+        "id": 212637,
+        "url": "https://cdn.pixabay.com/video/2024/05/19/212637_medium.mp4",
+        "page": "https://pixabay.com/videos/id-212637/",
+        "start": 1.95,
+        "match": "full"
+      },
+      {
+        "id": 218013,
+        "url": "https://cdn.pixabay.com/video/2024/06/24/218013_tiny.mp4",
+        "page": "https://pixabay.com/videos/id-218013/",
+        "start": 2.4,
+        "match": "full"
+      }
+    ],
+    "video_url": "https://raw.githubusercontent.com/xka119-cyber/news-bot/media/drafts/today_news/2026-12-13/1800/1/reel.mp4",
+    "cover_url": "https://raw.githubusercontent.com/xka119-cyber/news-bot/media/drafts/today_news/2026-12-13/1800/1/reel_cover.jpg",
+    "publish": {
+      "container_id": "17896454259512661"
+    },
+    "media_id": "18025188599966401",
+    "permalink": "https://www.instagram.com/reel/Dg4gtaKpLD2/",
+    "note": "",
+    "recovered": false
+  },
+  "status": "published",
+  "history": [
+    {
+      "status": "generated",
+      "at": "2026-12-13T07:32:01.559000+00:00",
+      "note": ""
+    },
+    {
+      "status": "approved",
+      "at": "2026-12-13T09:02:04.105399+00:00",
+      "note": "시간 초과 자동 승인"
+    },
+    {
+      "status": "published",
+      "at": "2026-12-13T09:02:04.105399+00:00",
+      "note": "카드뉴스 없이 릴스만"
+    }
+  ],
+  "telegram_message_id": 957,
+  "keyboard_message_id": 958
+}

@@ -1,0 +1,162 @@
+{
+  "id": "today_news/20261207-0730-1",
+  "account": "today_news",
+  "slot": "2026-12-07T07:30:00+09:00",
+  "slot_label": "12월 7일(월) 07:30",
+  "number": 1,
+  "format": "carousel",
+  "draft": {
+    "category": "동물",
+    "cover_title": "라쿤은 푸는 법을 3년이나 기억해요",
+    "cover_sub": "북미에 사는 똑똑한 동물, 앞발 재주가 좋아요",
+    "points": [
+      {
+        "title": "기억력이 좋은 동물",
+        "lines": [
+          "라쿤은 똑똑하기로 알려진 동물이에요.",
+          "연구에서 문제 푸는 법을 최소 3년 기억했어요.",
+          "앞발이 아주 손재주가 좋아요."
+        ]
+      },
+      {
+        "title": "앞발로 먹이를 찾아요",
+        "lines": [
+          "라쿤은 주로 밤에 활동하는 동물이에요.",
+          "먹이는 무척추동물이 약 40%를 차지해요.",
+          "식물은 33%, 척추동물은 27%를 먹어요."
+        ]
+      }
+    ],
+    "why_it_matters": "라쿤은 똑똑하고 손재주가 좋아서, 한 번 배운 방법을 최소 3년 기억해요.",
+    "caption_intro": "라쿤은 얼마나 오래 기억할까요? 최소 3년이라니 놀랍죠?",
+    "hashtags": [
+      "#라쿤",
+      "#동물상식"
+    ],
+    "reel": {
+      "hook": [
+        "라쿤",
+        "풀이법을 3년 기억"
+      ],
+      "beats": [
+        "문제 해결법을 기억해요",
+        "최소 3년 동안 잊지 않아요",
+        "앞발이 아주 손재주가 좋아요"
+      ],
+      "takeaway": "라쿤은 배운 방법을 3년 넘게 기억해요",
+      "scenes": [
+        {
+          "say": "라쿤은 문제 푸는 법을 3년이나 기억해요.",
+          "caption": [
+            "라쿤은",
+            "3년이나 기억"
+          ],
+          "search": "raccoon close"
+        },
+        {
+          "say": "라쿤은 앞발 손재주가 아주 좋아요.",
+          "caption": [
+            "앞발이",
+            "손재주가 좋아요"
+          ],
+          "search": "raccoon eating"
+        },
+        {
+          "say": "먹이의 약 40%는 곤충 같은 무척추동물이에요.",
+          "caption": [
+            "먹이의 40%는",
+            "곤충 같은 무척추동물"
+          ],
+          "search": "raccoon night"
+        },
+        {
+          "say": "라쿤은 똑똑하고 기억도 오래 가는 동물이에요.",
+          "caption": [
+            "똑똑하고",
+            "기억도 오래 간다"
+          ],
+          "search": "raccoon group"
+        }
+      ]
+    },
+    "source_name": "위키백과",
+    "source_url": "https://en.wikipedia.org/wiki/Raccoon",
+    "source_title": "라쿤",
+    "clip_hint": "raccoon",
+    "focus": "fun_fact"
+  },
+  "caption": "라쿤은 푸는 법을 3년이나 기억해요\n라쿤은 얼마나 오래 기억할까요? 최소 3년이라니 놀랍죠?\n\n✔ 기억력이 좋은 동물\n✔ 앞발로 먹이를 찾아요\n💡 라쿤은 똑똑하고 손재주가 좋아서, 한 번 배운 방법을 최소 3년 기억해요.\n\n📌 저장해 두면 나중에 다시 볼 수 있어요. 궁금해할 친구에게도 보내 주세요.\n\n출처: 위키백과\nAI의 도움을 받아 요약했어요.\n\n#라쿤 #동물상식 #신기한사실 #알쓸신잡 #상식",
+  "warnings": [],
+  "cards": [
+    "card_1.jpg",
+    "card_2.jpg",
+    "card_3.jpg",
+    "card_4.jpg"
+  ],
+  "cost_usd": 0.0032314,
+  "reel": {
+    "status": "published",
+    "video": "reel.mp4",
+    "cover": "reel_cover.jpg",
+    "style": "v3",
+    "clips": [
+      {
+        "id": 190276,
+        "url": "https://cdn.pixabay.com/video/2023/11/22/190276-887495682_tiny.mp4",
+        "page": "https://pixabay.com/videos/id-190276/",
+        "start": 1.65,
+        "match": "full"
+      },
+      {
+        "id": 314637,
+        "url": "https://cdn.pixabay.com/video/2025/11/07/314637_tiny.mp4",
+        "page": "https://pixabay.com/videos/id-314637/",
+        "start": 1.35,
+        "match": "full"
+      },
+      {
+        "id": 81448,
+        "url": "https://cdn.pixabay.com/video/2021/07/14/81448-575185235_tiny.mp4",
+        "page": "https://pixabay.com/videos/id-81448/",
+        "start": 1.8,
+        "match": "full"
+      },
+      {
+        "id": 30922,
+        "url": "https://cdn.pixabay.com/video/2020/01/05/30922-383980421_medium.mp4",
+        "page": "https://pixabay.com/videos/id-30922/",
+        "start": 2.4,
+        "match": "full"
+      }
+    ],
+    "video_url": "https://raw.githubusercontent.com/xka119-cyber/news-bot/media/drafts/today_news/2026-12-07/0730/1/reel.mp4",
+    "cover_url": "https://raw.githubusercontent.com/xka119-cyber/news-bot/media/drafts/today_news/2026-12-07/0730/1/reel_cover.jpg",
+    "publish": {
+      "container_id": "17894611983512661"
+    },
+    "media_id": "18133032433847954",
+    "permalink": "https://www.instagram.com/reel/Dgn79efuZlS/",
+    "note": "",
+    "recovered": false
+  },
+  "status": "published",
+  "history": [
+    {
+      "status": "generated",
+      "at": "2026-12-06T21:02:33.222629+00:00",
+      "note": ""
+    },
+    {
+      "status": "approved",
+      "at": "2026-12-06T22:32:03.648212+00:00",
+      "note": "시간 초과 자동 승인"
+    },
+    {
+      "status": "published",
+      "at": "2026-12-06T22:32:03.648212+00:00",
+      "note": "카드뉴스 없이 릴스만"
+    }
+  ],
+  "telegram_message_id": 853,
+  "keyboard_message_id": 854
+}

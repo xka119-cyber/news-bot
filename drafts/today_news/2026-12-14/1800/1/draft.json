@@ -1,0 +1,150 @@
+{
+  "id": "today_news/20261214-1800-1",
+  "account": "today_news",
+  "slot": "2026-12-14T18:00:00+09:00",
+  "slot_label": "12월 14일(월) 18:00",
+  "number": 1,
+  "format": "carousel",
+  "draft": {
+    "category": "세금·환급",
+    "cover_title": "연금 계좌 입금 마감, 이달 31일",
+    "cover_sub": "연말정산 환급받으려면 꼭 확인하세요",
+    "points": [
+      {
+        "title": "무슨 일인가요",
+        "lines": [
+          "연금저축·퇴직연금 입금이 연말정산 혜택 대상이에요.",
+          "내년 세금 환급을 받으려면 이달 31일까지 입금해야 해요.",
+          "증권사마다 입금 마감 시한이 달라 미리 확인이 필요해요."
+        ]
+      },
+      {
+        "title": "왜 연말에 몰릴까",
+        "lines": [
+          "신한투자증권 IRP 입금의 49.6%가 4분기에 몰렸어요.",
+          "12월 한 달에만 연간 입금액의 32.0%가 집중됐어요.",
+          "연말정산 공제를 노려 막판에 입금이 늘어난 것으로 분석돼요."
+        ]
+      }
+    ],
+    "why_it_matters": "연금 계좌를 쓰고 있다면 입금 마감일과 증권사 기준을 지금 확인해 보세요.",
+    "caption_intro": "연금저축 연말정산, 12월 31일까지 입금해야 환급받나요?",
+    "hashtags": [
+      "#연금저축",
+      "#퇴직연금",
+      "#연말정산환급"
+    ],
+    "reel": {
+      "hook": [
+        "연말정산 환급 노리면",
+        "31일 지나면 손해"
+      ],
+      "beats": [
+        "연금 계좌 입금 마감은 31일",
+        "내년 세금 환급 혜택이 걸려 있어요",
+        "증권사마다 마감 시한이 달라요"
+      ],
+      "takeaway": "연금 계좌 입금 마감일을 지금 확인하기",
+      "scenes": [
+        {
+          "say": "연금 계좌 가입자, 이달 31일이 마감이에요.",
+          "caption": [
+            "연금 계좌 가입자",
+            "이달 31일이 마감"
+          ],
+          "search": "office workers"
+        },
+        {
+          "say": "연금저축과 퇴직연금이 연말정산 대상이에요.",
+          "caption": [
+            "연금저축·퇴직연금",
+            "연말정산 대상"
+          ],
+          "search": "money coins"
+        },
+        {
+          "say": "12월 한 달에만 입금의 32.0%가 몰렸어요.",
+          "caption": [
+            "12월 한 달",
+            "입금 32.0%"
+          ],
+          "search": "people shopping"
+        },
+        {
+          "say": "증권사 앱에서 마감일부터 확인해 보세요.",
+          "caption": [
+            "마감일 확인",
+            "앱에서 바로"
+          ],
+          "search": "woman smartphone"
+        }
+      ],
+      "catch": {
+        "say": "이거 모르면 연말에 손해예요.",
+        "caption": [
+          "놓치면 손해",
+          "연금 환급 꿀팁"
+        ]
+      }
+    },
+    "source_name": "동아일보",
+    "source_url": "https://www.donga.com/news/Economy/article/all/20261214/135189501/1",
+    "source_title": "연금 계좌 연말정산 받으려면 12월31일까지 입금 마쳐야",
+    "focus": "finance_benefit"
+  },
+  "caption": "연금 계좌 입금 마감, 이달 31일\n연금저축 연말정산, 12월 31일까지 입금해야 환급받나요?\n\n✔ 무슨 일인가요\n✔ 왜 연말에 몰릴까\n💡 연금 계좌를 쓰고 있다면 입금 마감일과 증권사 기준을 지금 확인해 보세요.\n\n📌 저장해 두면 나중에 다시 볼 수 있어요. 궁금해할 친구에게도 보내 주세요.\n\n출처: 동아일보\nAI의 도움을 받아 요약했어요.\n\n#연금저축 #퇴직연금 #연말정산환급 #재테크 #경제뉴스",
+  "warnings": [],
+  "cards": [
+    "card_1.jpg",
+    "card_2.jpg",
+    "card_3.jpg",
+    "card_4.jpg"
+  ],
+  "cost_usd": 0.0044854000000000005,
+  "reel": {
+    "status": "pending",
+    "video": "reel.mp4",
+    "cover": "reel_cover.jpg",
+    "style": "v3",
+    "clips": [
+      {
+        "id": 273934,
+        "url": "https://cdn.pixabay.com/video/2025/04/23/273934_medium.mp4",
+        "page": "https://pixabay.com/videos/id-273934/",
+        "start": 4.5,
+        "match": "full"
+      },
+      {
+        "id": 93550,
+        "url": "https://cdn.pixabay.com/video/2021/10/27/93550-640240281_tiny.mp4",
+        "page": "https://pixabay.com/videos/id-93550/",
+        "start": 1.35,
+        "match": "full"
+      },
+      {
+        "id": 27091,
+        "url": "https://cdn.pixabay.com/video/2019/09/20/27091-361827476_medium.mp4",
+        "page": "https://pixabay.com/videos/id-27091/",
+        "start": 1.8,
+        "match": "full"
+      },
+      {
+        "id": 212637,
+        "url": "https://cdn.pixabay.com/video/2024/05/19/212637_medium.mp4",
+        "page": "https://pixabay.com/videos/id-212637/",
+        "start": 1.95,
+        "match": "full"
+      }
+    ]
+  },
+  "status": "generated",
+  "history": [
+    {
+      "status": "generated",
+      "at": "2026-12-14T07:32:23.870128+00:00",
+      "note": ""
+    }
+  ],
+  "telegram_message_id": 973,
+  "keyboard_message_id": 974
+}

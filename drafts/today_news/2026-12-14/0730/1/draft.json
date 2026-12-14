@@ -1,0 +1,169 @@
+{
+  "id": "today_news/20261214-0730-1",
+  "account": "today_news",
+  "slot": "2026-12-14T07:30:00+09:00",
+  "slot_label": "12월 14일(월) 07:30",
+  "number": 1,
+  "format": "carousel",
+  "draft": {
+    "category": "금융",
+    "cover_title": "‘채팅방이 이전됩니다’ 피싱 주의",
+    "cover_sub": "업무용 텔레그램 단체방 계정 노리는 수법 확산",
+    "points": [
+      {
+        "title": "무슨 일이에요",
+        "lines": [
+          "업무 단체방에 ‘채팅방이 이전됩니다’ 메시지가 와요",
+          "링크를 누르면 가짜 화면이 뜨고 5자리 코드가 와요",
+          "그 코드를 입력하면 계정을 빼앗겨요"
+        ]
+      },
+      {
+        "title": "왜 위험한가요",
+        "lines": [
+          "가짜 ‘미니 앱’을 악용한 피싱 링크가 퍼지고 있어요",
+          "국가안보실도 청와대 내부에 긴급 보안공지를 전했어요",
+          "KISA가 13일 홈페이지에 보안 공지를 올렸어요"
+        ]
+      }
+    ],
+    "why_it_matters": "로그인 코드는 누구에게도 알려주지 마세요. 모르는 링크는 누르기 전에 한 번 더 확인하세요.",
+    "caption_intro": "텔레그램 피싱 문자 ‘채팅방이 이전됩니다’, 눌러도 될까요?",
+    "hashtags": [
+      "#텔레그램피싱",
+      "#로그인코드",
+      "#계정탈취"
+    ],
+    "reel": {
+      "hook": [
+        "회사 단체방 메시지",
+        "코드 치면 계정 털려요"
+      ],
+      "beats": [
+        "업무 단체방에 가짜 메시지",
+        "링크 누르면 5자리 코드 전송",
+        "코드 입력하면 계정 탈취"
+      ],
+      "takeaway": "모르는 링크·인증번호는 누르지 말고 확인",
+      "scenes": [
+        {
+          "say": "회사 단체방에 이런 메시지 왔나요?",
+          "caption": [
+            "회사 단체방",
+            "이런 메시지 왔나요?"
+          ],
+          "search": "office workers"
+        },
+        {
+          "say": "가짜 메시지가 단체방에 퍼지고 있어요.",
+          "caption": [
+            "가짜 메시지 확산",
+            "업무 단체방 노려요"
+          ],
+          "search": "woman smartphone"
+        },
+        {
+          "say": "5자리 코드를 입력하면 계정이 털려요.",
+          "caption": [
+            "5자리 코드",
+            "입력하면 계정 탈취"
+          ],
+          "search": "smartphone typing"
+        },
+        {
+          "say": "모르는 링크는 누르지 말고 코드도 주지 마요.",
+          "caption": [
+            "모르는 링크 금지",
+            "인증번호 공유 금지"
+          ],
+          "search": "subway commute"
+        }
+      ],
+      "catch": {
+        "say": "이거 모르면 계정 털려요.",
+        "caption": [
+          "모르면 손해",
+          "피싱 주의보"
+        ]
+      }
+    },
+    "source_name": "동아일보",
+    "source_url": "https://www.donga.com/news/Economy/article/all/20261214/135192392/2",
+    "source_title": "‘채팅방이 이전됩니다’ 텔레그램 피싱 주의보",
+    "focus": "finance_benefit"
+  },
+  "caption": "‘채팅방이 이전됩니다’ 피싱 주의\n텔레그램 피싱 문자 ‘채팅방이 이전됩니다’, 눌러도 될까요?\n\n✔ 무슨 일이에요\n✔ 왜 위험한가요\n💡 로그인 코드는 누구에게도 알려주지 마세요. 모르는 링크는 누르기 전에 한 번 더 확인하세요.\n\n📌 저장해 두면 나중에 다시 볼 수 있어요. 궁금해할 친구에게도 보내 주세요.\n\n출처: 동아일보\nAI의 도움을 받아 요약했어요.\n\n#텔레그램피싱 #로그인코드 #계정탈취 #재테크 #경제뉴스",
+  "warnings": [],
+  "cards": [
+    "card_1.jpg",
+    "card_2.jpg",
+    "card_3.jpg",
+    "card_4.jpg"
+  ],
+  "cost_usd": 0.0071427,
+  "reel": {
+    "status": "published",
+    "video": "reel.mp4",
+    "cover": "reel_cover.jpg",
+    "style": "v3",
+    "clips": [
+      {
+        "id": 27091,
+        "url": "https://cdn.pixabay.com/video/2019/09/20/27091-361827476_medium.mp4",
+        "page": "https://pixabay.com/videos/id-27091/",
+        "start": 1.8,
+        "match": "full"
+      },
+      {
+        "id": 210573,
+        "url": "https://cdn.pixabay.com/video/2024/05/03/210573_medium.mp4",
+        "page": "https://pixabay.com/videos/id-210573/",
+        "start": 0.75,
+        "match": "full"
+      },
+      {
+        "id": 273931,
+        "url": "https://cdn.pixabay.com/video/2025/04/23/273931_medium.mp4",
+        "page": "https://pixabay.com/videos/id-273931/",
+        "start": 3.3,
+        "match": "full"
+      },
+      {
+        "id": 6398,
+        "url": "https://cdn.pixabay.com/video/2016/11/15/6398-191712356_medium.mp4",
+        "page": "https://pixabay.com/videos/id-6398/",
+        "start": 2.1,
+        "match": "full"
+      }
+    ],
+    "video_url": "https://raw.githubusercontent.com/xka119-cyber/news-bot/media/drafts/today_news/2026-12-14/0730/1/reel.mp4",
+    "cover_url": "https://raw.githubusercontent.com/xka119-cyber/news-bot/media/drafts/today_news/2026-12-14/0730/1/reel_cover.jpg",
+    "publish": {
+      "container_id": "17896651257512661"
+    },
+    "media_id": "18081334730746500",
+    "permalink": "https://www.instagram.com/reel/Dg59a6AhoDk/",
+    "note": "",
+    "recovered": false
+  },
+  "status": "published",
+  "history": [
+    {
+      "status": "generated",
+      "at": "2026-12-13T21:02:11.176913+00:00",
+      "note": ""
+    },
+    {
+      "status": "approved",
+      "at": "2026-12-13T22:31:54.300020+00:00",
+      "note": "시간 초과 자동 승인"
+    },
+    {
+      "status": "published",
+      "at": "2026-12-13T22:31:54.300020+00:00",
+      "note": "카드뉴스 없이 릴스만"
+    }
+  ],
+  "telegram_message_id": 965,
+  "keyboard_message_id": 966
+}

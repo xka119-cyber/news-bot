@@ -1,0 +1,162 @@
+{
+  "id": "today_news/20261213-0730-1",
+  "account": "today_news",
+  "slot": "2026-12-13T07:30:00+09:00",
+  "slot_label": "12월 13일(일) 07:30",
+  "number": 1,
+  "format": "carousel",
+  "draft": {
+    "category": "자연",
+    "cover_title": "대나무 줄기는 46m까지 자라요",
+    "cover_sub": "가장 큰 대나무 줄기는 최대 450kg까지 나가요",
+    "points": [
+      {
+        "title": "풀 가운데 가장 큰 무리",
+        "lines": [
+          "대나무 줄기는 높이 46m까지 자라요.",
+          "줄기 하나는 무게가 최대 450kg까지 나가요.",
+          "대나무는 풀 종류 가운데 가장 큰 무리예요."
+        ]
+      },
+      {
+        "title": "줄기가 속이 빈 이유",
+        "lines": [
+          "대나무 줄기는 마디 사이가 대부분 비어 있어요.",
+          "관다발이 줄기 벽 곳곳에 흩어져 있어요.",
+          "일반 나무와는 줄기 구조가 다르게 생겼어요."
+        ]
+      }
+    ],
+    "why_it_matters": "대나무는 풀이지만 줄기가 46m까지 자라는 놀라운 식물이에요.",
+    "caption_intro": "대나무 줄기는 정말 46m까지 자랄 수 있을까요?",
+    "hashtags": [
+      "#대나무",
+      "#식물상식"
+    ],
+    "reel": {
+      "hook": [
+        "대나무",
+        "46m까지 자라는 풀"
+      ],
+      "beats": [
+        "① 대나무는 풀 종류예요",
+        "② 줄기는 최대 46m까지 자라요",
+        "③ 마디 사이가 대부분 비어 있어요"
+      ],
+      "takeaway": "풀인데 46m까지 자라는 대나무예요",
+      "scenes": [
+        {
+          "say": "대나무 줄기는 최대 46m까지 자라요.",
+          "caption": [
+            "대나무는",
+            "최대 46m"
+          ],
+          "search": "bamboo forest"
+        },
+        {
+          "say": "줄기 하나는 무게가 450킬로그램까지 나가요.",
+          "caption": [
+            "줄기 하나는",
+            "450킬로그램"
+          ],
+          "search": "bamboo forest close"
+        },
+        {
+          "say": "줄기 마디 사이는 대부분 속이 비어 있어요.",
+          "caption": [
+            "마디 사이는",
+            "속이 비어 있어요"
+          ],
+          "search": "bamboo group"
+        },
+        {
+          "say": "대나무는 풀 가운데 가장 큰 무리예요.",
+          "caption": [
+            "풀 가운데",
+            "가장 큰 무리"
+          ],
+          "search": "bamboo forest night"
+        }
+      ]
+    },
+    "source_name": "위키백과",
+    "source_url": "https://en.wikipedia.org/wiki/Bamboo",
+    "source_title": "대나무",
+    "clip_hint": "bamboo forest",
+    "focus": "fun_fact"
+  },
+  "caption": "대나무 줄기는 46m까지 자라요\n대나무 줄기는 정말 46m까지 자랄 수 있을까요?\n\n✔ 풀 가운데 가장 큰 무리\n✔ 줄기가 속이 빈 이유\n💡 대나무는 풀이지만 줄기가 46m까지 자라는 놀라운 식물이에요.\n\n📌 저장해 두면 나중에 다시 볼 수 있어요. 궁금해할 친구에게도 보내 주세요.\n\n출처: 위키백과\nAI의 도움을 받아 요약했어요.\n\n#대나무 #식물상식 #신기한사실 #동물상식 #알쓸신잡",
+  "warnings": [],
+  "cards": [
+    "card_1.jpg",
+    "card_2.jpg",
+    "card_3.jpg",
+    "card_4.jpg"
+  ],
+  "cost_usd": 0.0032761,
+  "reel": {
+    "status": "published",
+    "video": "reel.mp4",
+    "cover": "reel_cover.jpg",
+    "style": "v3",
+    "clips": [
+      {
+        "id": 209788,
+        "url": "https://cdn.pixabay.com/video/2024/04/28/209788_tiny.mp4",
+        "page": "https://pixabay.com/videos/id-209788/",
+        "start": 1.8,
+        "match": "full"
+      },
+      {
+        "id": 128180,
+        "url": "https://cdn.pixabay.com/video/2022/08/17/128180-740854661_tiny.mp4",
+        "page": "https://pixabay.com/videos/id-128180/",
+        "start": 4.5,
+        "match": "full"
+      },
+      {
+        "id": 72924,
+        "url": "https://cdn.pixabay.com/video/2021/05/03/72924-546763809_tiny.mp4",
+        "page": "https://pixabay.com/videos/id-72924/",
+        "start": 8.85,
+        "match": "partial"
+      },
+      {
+        "id": 247302,
+        "url": "https://cdn.pixabay.com/video/2024/12/18/247302_small.mp4",
+        "page": "https://pixabay.com/videos/id-247302/",
+        "start": 0.9,
+        "match": "full"
+      }
+    ],
+    "video_url": "https://raw.githubusercontent.com/xka119-cyber/news-bot/media/drafts/today_news/2026-12-13/0730/1/reel.mp4",
+    "cover_url": "https://raw.githubusercontent.com/xka119-cyber/news-bot/media/drafts/today_news/2026-12-13/0730/1/reel_cover.jpg",
+    "publish": {
+      "container_id": "17896334676512661"
+    },
+    "media_id": "18096948134203575",
+    "permalink": "https://www.instagram.com/reel/Dg3YoWTJBre/",
+    "note": "",
+    "recovered": false
+  },
+  "status": "published",
+  "history": [
+    {
+      "status": "generated",
+      "at": "2026-12-12T21:01:59.604077+00:00",
+      "note": ""
+    },
+    {
+      "status": "approved",
+      "at": "2026-12-12T22:32:04.358653+00:00",
+      "note": "시간 초과 자동 승인"
+    },
+    {
+      "status": "published",
+      "at": "2026-12-12T22:32:04.358653+00:00",
+      "note": "카드뉴스 없이 릴스만"
+    }
+  ],
+  "telegram_message_id": 949,
+  "keyboard_message_id": 950
+}
