@@ -1,0 +1,150 @@
+{
+  "id": "today_news/20261215-1800-1",
+  "account": "today_news",
+  "slot": "2026-12-15T18:00:00+09:00",
+  "slot_label": "12월 15일(화) 18:00",
+  "number": 1,
+  "format": "carousel",
+  "draft": {
+    "category": "금융",
+    "cover_title": "변동형 대출 금리, 3개월째 상승",
+    "cover_sub": "코픽스 3.84%, 2023년 12월 이후 가장 높아요",
+    "points": [
+      {
+        "title": "무슨 일이에요?",
+        "lines": [
+          "변동형 주택담보대출 금리의 기준인 코픽스가 올랐어요.",
+          "11월 코픽스는 3.84%로 3개월 연속 상승했어요.",
+          "2023년 12월 이후 가장 높은 수준이에요."
+        ]
+      },
+      {
+        "title": "얼마나 올랐나요?",
+        "lines": [
+          "전달보다 0.12%포인트 올라 3.84%가 됐어요.",
+          "9월 0.25%p, 10월 0.19%p에 이어 계속 올랐어요.",
+          "변동형 대출을 쓴다면 이자 부담이 늘 수 있어요."
+        ]
+      }
+    ],
+    "why_it_matters": "변동형 주담대를 쓰고 있다면 내 적용 금리와 이자 부담을 은행 앱에서 확인해 보세요.",
+    "caption_intro": "변동형 주담대 금리가 오르는데, 내 이자는 괜찮을까요?",
+    "hashtags": [
+      "#주택담보대출",
+      "#코픽스",
+      "#변동형대출"
+    ],
+    "reel": {
+      "hook": [
+        "변동형 대출 쓰는 분",
+        "이자 또 오른다고요?"
+      ],
+      "beats": [
+        "코픽스 3.84%, 3개월 연속 상승",
+        "전달보다 0.12%포인트 올라",
+        "2023년 12월 이후 최고 수준"
+      ],
+      "takeaway": "내 주담대 금리를 은행 앱에서 확인",
+      "scenes": [
+        {
+          "say": "변동형 대출 쓰는 분, 이자 또 올라요.",
+          "caption": [
+            "변동형 대출 쓰면",
+            "이자 또 오름"
+          ],
+          "search": "apartment buildings"
+        },
+        {
+          "say": "은행 대출 기준인 코픽스가 3개월째 올랐어요.",
+          "caption": [
+            "코픽스 3개월 연속",
+            "3.84%로 최고치"
+          ],
+          "search": "money coins"
+        },
+        {
+          "say": "11월 3.84%, 한 달 만에 또 올랐어요.",
+          "caption": [
+            "0.12%포인트 상승",
+            "2023년 이후 최고"
+          ],
+          "search": "office workers"
+        },
+        {
+          "say": "내 주담대 금리, 은행 앱에서 확인해 보세요.",
+          "caption": [
+            "은행 앱에서",
+            "내 금리 확인"
+          ],
+          "search": "woman smartphone"
+        }
+      ],
+      "catch": {
+        "say": "이거 모르면 이자 손해예요.",
+        "caption": [
+          "모르면 손해",
+          "주담대 이자"
+        ]
+      }
+    },
+    "source_name": "동아일보",
+    "source_url": "https://www.donga.com/news/Economy/article/all/20261215/135204564/1",
+    "source_title": "변동형 주담대 금리 더 오른다…코픽스, 2년 11개월 만에 ‘최고’",
+    "focus": "finance_benefit"
+  },
+  "caption": "변동형 대출 금리, 3개월째 상승\n변동형 주담대 금리가 오르는데, 내 이자는 괜찮을까요?\n\n✔ 무슨 일이에요?\n✔ 얼마나 올랐나요?\n💡 변동형 주담대를 쓰고 있다면 내 적용 금리와 이자 부담을 은행 앱에서 확인해 보세요.\n\n📌 저장해 두면 나중에 다시 볼 수 있어요. 궁금해할 친구에게도 보내 주세요.\n\n출처: 동아일보\nAI의 도움을 받아 요약했어요.\n\n#주택담보대출 #코픽스 #변동형대출 #재테크 #경제뉴스",
+  "warnings": [],
+  "cards": [
+    "card_1.jpg",
+    "card_2.jpg",
+    "card_3.jpg",
+    "card_4.jpg"
+  ],
+  "cost_usd": 0.0062311,
+  "reel": {
+    "status": "pending",
+    "video": "reel.mp4",
+    "cover": "reel_cover.jpg",
+    "style": "v3",
+    "clips": [
+      {
+        "id": 12751,
+        "url": "https://cdn.pixabay.com/video/2017/11/04/12751-241674238_medium.mp4",
+        "page": "https://pixabay.com/videos/id-12751/",
+        "start": 1.8,
+        "match": "full"
+      },
+      {
+        "id": 138315,
+        "url": "https://cdn.pixabay.com/video/2022/11/09/138315-769163810_medium.mp4",
+        "page": "https://pixabay.com/videos/id-138315/",
+        "start": 4.05,
+        "match": "full"
+      },
+      {
+        "id": 93550,
+        "url": "https://cdn.pixabay.com/video/2021/10/27/93550-640240281_tiny.mp4",
+        "page": "https://pixabay.com/videos/id-93550/",
+        "start": 1.35,
+        "match": "full"
+      },
+      {
+        "id": 212637,
+        "url": "https://cdn.pixabay.com/video/2024/05/19/212637_medium.mp4",
+        "page": "https://pixabay.com/videos/id-212637/",
+        "start": 1.95,
+        "match": "full"
+      }
+    ]
+  },
+  "status": "generated",
+  "history": [
+    {
+      "status": "generated",
+      "at": "2026-12-15T07:31:56.063397+00:00",
+      "note": ""
+    }
+  ],
+  "telegram_message_id": 989,
+  "keyboard_message_id": 990
+}
